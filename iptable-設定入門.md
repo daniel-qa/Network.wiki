@@ -1,8 +1,8 @@
-* 如果做了WEB服务器,开启80端口.
+* 如果做了WEB服务器,开启80端口.( ACCEPT )
 ```
 [root@tp ~]# iptables -A INPUT -p tcp --dport 80 -j ACCEPT
 ```
-* 减少不安全的端口连接
+* 减少不安全的端口连接 ( DROP )
 ```
 [root@tp ~]# iptables -A OUTPUT -p tcp --sport 31337 -j DROP
 [root@tp ~]# iptables -A OUTPUT -p tcp --dport 31337 -j DROP
