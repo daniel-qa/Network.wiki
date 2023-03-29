@@ -1,4 +1,7 @@
-###iptable 設定入門
+你在這裡看到的似乎是正確的——在 Ubuntu 20.04 中，沒有iptables這樣的服務。您可能想要確保已安裝的唯一附加包是iptables-persistent，它應該添加對保存iptables規則和在啟動時加載它們的支持。
+
+
+### iptable 設定入門
 
 　　一般來說，如果您的防火牆是設在 Linux 本機上面，並且您的 Linux 本機並沒有啟用 NAT 的功能，那麼您只需要考慮 filter 這個 table 的 INPUT 與 OUTPUT 這兩條鏈就可以了！簡化的很多喔！但是如果有 NAT 的功能，那麼 nat table 的 PREROUTING 與 POSTROUTING 還有 filter table 的 FORWARD 就得需要好好的設定一番了！
 
