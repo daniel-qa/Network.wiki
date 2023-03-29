@@ -1,4 +1,4 @@
-你在這裡看到的似乎是正確的——在 Ubuntu 20.04 中，沒有iptables這樣的服務。您可能想要確保已安裝的唯一附加包是iptables-persistent，它應該添加對保存iptables規則和在啟動時加載它們的支持。
+你在這裡看到的似乎是正確的——在 Ubuntu 20.04 中，沒有iptables這樣的服務。您可能想要確保已安裝的唯一附加包是 **iptables-persistent**，它應該添加對保存iptables規則和在啟動時加載它們的支持。
 
 
 ### iptable 設定入門
