@@ -28,6 +28,8 @@ Trace complete.
 ```
 若成到完成，則會顯示 Trace complete.
 
+以及如果最終目標的 IP 地址出現在輸出中，這表明 traceroute 已經成功追蹤到了目標主機。
+
 * 失敗範例
 ```
 traceroute to iestw.habook.com (203.74.121.35), 30 hops max, 60 byte packets
