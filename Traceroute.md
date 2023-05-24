@@ -41,7 +41,7 @@ traceroute to iestw.habook.com (203.74.121.35), 30 hops max, 60 byte packets
 
 * Ex: tracerout Taiwan Google 
 
- traceroute www.google.com.tw
+> traceroute www.google.com.tw
 
 ```
 traceroute to www.google.com.tw (142.251.170.94), 30 hops max, 60 byte packets
