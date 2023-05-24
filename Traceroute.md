@@ -12,6 +12,7 @@ traceroute 提供了對於評估網絡性能和排除故障非常有用的信息
 
 
 * 正常範例
+> traceroute www.example.com
 ```
 Tracing route to www.example.com [192.0.2.123]
 over a maximum of 30 hops:
