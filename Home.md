@@ -6,7 +6,7 @@
 https://hackmd.io/@howkii-studio/learn/https%3A%2F%2Fhackmd.io%2F%40howkii-studio%2Fnetwork101
 
 
-* [OSI 七層模型]()
+* [OSI 七層模型](https://github.com/daniel-qa/Network/wiki/OSI-%E4%B8%83%E5%B1%A4%E6%A8%A1%E5%9E%8B)
 
 * [ICMP](https://www.netadmin.com.tw/netadmin/zh-tw/technology/111381F2995A4AB48672E965F63133AE)
 
