@@ -40,6 +40,9 @@ traceroute to iestw.habook.com (203.74.121.35), 30 hops max, 60 byte packets
 則不會有 Trace complete.
 
 * Ex: tracerout Taiwan Google 
+
+ traceroute www.google.com.tw
+
 ```
 traceroute to www.google.com.tw (142.251.170.94), 30 hops max, 60 byte packets
  1  _gateway (192.168.1.254)  0.744 ms  1.123 ms  0.666 ms
