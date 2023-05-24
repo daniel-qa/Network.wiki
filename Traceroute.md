@@ -9,3 +9,34 @@ traceroute 提供了對於評估網絡性能和排除故障非常有用的信息
 需要注意的是，traceroute 的結果受到網絡拓撲、防火牆設置和路由器配置等因素的影響。因此，在分析 traceroute 結果時，需要考慮到這些因素可能引起的變化。
 
 總結而言，traceroute 是一種用於追蹤網絡數據包路徑的工具，提供了有關數據包在網絡中的中間節點和延遲的信息，並被廣泛用於網絡故障排除和性能評估。
+
+
+* 正常範例
+```
+Tracing route to www.example.com [192.0.2.123]
+over a maximum of 30 hops:
+
+  1     1 ms    <1 ms    <1 ms  192.168.1.1
+  2     5 ms     4 ms     3 ms  10.0.0.1
+  3    10 ms    12 ms    11 ms  203.0.113.1
+  4    15 ms    13 ms    14 ms  203.0.113.254
+  5    18 ms    19 ms    20 ms  198.51.100.1
+  6    25 ms    24 ms    23 ms  198.51.100.254
+  7    30 ms    30 ms    29 ms  192.0.2.123
+
+Trace complete.
+```
+若成到完成，則會顯示 Trace complete.
+
+* 失敗範例
+```
+traceroute to iestw.habook.com (203.74.121.35), 30 hops max, 60 byte packets
+ 1  192.168.1.254 (192.168.1.254)  0.517 ms  1.445 ms  0.979 ms
+ 2  mail.habook.com.tw (203.74.121.36)  2997.508 ms !H  2997.633 ms !H  2997.638 ms !H
+```
+
+則不會有 Trace complete.
+
+* 中間訊息
+
+某些回應時間可能為星號（*），表示該節點未響應或丟棄了 traceroute 封包。
