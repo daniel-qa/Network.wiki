@@ -1,4 +1,4 @@
-* [網管實務]()
+* [網管實務](https://github.com/daniel-qa/Network/wiki/%E7%B6%B2%E7%AE%A1%E5%AF%A6%E5%8B%99)
 
 * [網路安全架構](https://github.com/daniel-qa/Network/wiki/%E7%B6%B2%EF%A4%B7%E5%AE%89%E5%85%A8%E6%9E%B6%E6%A7%8B)
 
