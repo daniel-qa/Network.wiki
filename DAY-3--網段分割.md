@@ -71,3 +71,5 @@
 10.10.10.10/32 表示只有一個IP位置，也就是指定是哪個IP。
 0.0.0.0/0 表示為全部網段。 
 ```
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%B6%B2%E6%AE%B5.png?raw=true)
