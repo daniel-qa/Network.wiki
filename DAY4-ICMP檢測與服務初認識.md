@@ -1,7 +1,7 @@
 接著要來介紹一下Service ，網際網路上的Service有相當的多，
 稍後我們會來單認識一下HTTP、HTTPS、FTP、DHCP、DNS...等服務，
 
-但我們現在要先來認識一下ICMP (Internet Control Message Protocol)
+但我們現在要先來認識一下 **ICMP (Internet Control Message Protocol)**
 他可用來進行網路環境狀況的除錯之用，我們最常使用的ping也是需要由ICMP進行，
 
 在那之前我們要先確定網卡有啟用，且有取得IP(圖中是192.168.0.118)
