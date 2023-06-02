@@ -48,3 +48,5 @@ EX: **172.16.1.0 /24** 代表網段內可以用的IP位置由 **172.16.1.1 → 1
 **最終仍會達到目的地。**
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/GW-Layer3.png?raw=true)
+
+一般的設備都僅能設定GW，反正不知道的都往GW丟過去就對了。
