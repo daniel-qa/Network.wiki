@@ -104,7 +104,7 @@ iptables -t filter -A INPUT -m state --state NEW,INVALID -j DROP
 (也可能是TIMEOUT要重新連線)
 
 然後最後我們要記得做一件事情，就是**如果沒有符合上面規則的，我們通常都是直接DROP掉。**
-這樣才比較安全。
+**這樣才比較安全。**
 ```
 #iptables -t filter -A INPUT -j DROP
 ```
