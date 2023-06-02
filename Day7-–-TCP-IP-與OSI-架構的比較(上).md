@@ -52,6 +52,6 @@ Day7 – TCP/IP 與OSI 架構的比較(上)
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Switch-HUB3.png?raw=true)
 
-▲ **switch會挑選自己要找的人，減少碰撞發生，降至為0**
+▲ **switch會挑選自己要找的人，減少碰撞發生，降至為0**<BR>
 //**每個 switch 的 port 都是一個碰撞領域(Collision domain)**
 **但此碰撞領域中都ONLY一個設備，所以不會發生碰撞。**
