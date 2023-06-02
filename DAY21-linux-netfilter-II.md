@@ -29,7 +29,7 @@ net.ipv4.ip_forward = 1
 #sysctl -p
 ```
 
-**NAT模式**與我們進行防火牆連線限制的是在**不同的type當中**，從-t後面帶的nat可以看的出來
+**NAT模式**與我們**進行防火牆連線限制**的是在**不同的type當中**，從-t後面帶的nat可以看的出來
 ```
 iptables -t nat -P PREROUTING ACCEPT
 iptables -t nat -P POSTROUTING ACCEPT
