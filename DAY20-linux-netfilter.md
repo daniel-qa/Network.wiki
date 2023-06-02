@@ -111,3 +111,14 @@ iptables -t filter -A INPUT -m state --state NEW,INVALID -j DROP
 
 這樣就完成了一個簡單的連線限制了，但是這樣是非常陽春的，它還有很多功能可以去用。
 例如限制封包進出量，以其他限制等等。
+
+**要查看netfilter目前的運作狀況可以下指令**
+```
+#service iptables status
+#iptables -L -
+```
+當然這些設定檔執行的狀況都都可以存log下來。
+
+netfilter的功能真的很多，光這個套件的運用就可以獨立寫成一本書籍了，
+
+有興趣的人可以深入去看看它的操作。
