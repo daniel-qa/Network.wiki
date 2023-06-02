@@ -16,5 +16,5 @@ Day8 – TCP/IP 與OSI 架構的比較(中)
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%B6%B2%E8%B7%AF%20IP2.png?raw=true)
 
-IP 我們說簡單點就是給你的一個可以連上網路的位置，當你沒有IP你就不能上網。
+IP 我們說簡單點就是給你的一個可以連上網路的位置，當你沒有IP你就不能上網。<BR>
 對於使用者端他們知道這樣就夠了。
