@@ -19,9 +19,9 @@ Cisco 設備的基本操作認識
 
 我捫現在先來看到比較不複雜的執行模式，<br>
 **在其中他有兩個階層User Mode 以及Privilege Mode，** <br>
-在User Mode的兩端我捫可以看到**console & VTY兩種連線的方法**， <br>
-Console就是直接用console線接到switch上，在現場直接對他進行設定操作的方式，
-當然幾乎所有設備一開始都得要先使用console進去設定，不然你根本沒辦法操作它，
+在**User Mode的兩端**我捫可以看到**console & VTY兩種連線的方法**， <br>
+Console就是直接用console線接到switch上，在現場直接對他進行設定操作的方式， <br>
+當然**幾乎所有設備一開始都得要先使用console進去設定，不然你根本沒辦法操作它，**
 
 另外就是VTY了，這邊是指說我們透過網路連線的方式去連接到switch設備，
 這個是非常重要的，如果今天switch是裝機在高雄機房，而你的辦公室在台北，
