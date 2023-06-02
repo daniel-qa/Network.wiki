@@ -34,9 +34,9 @@ DAY9 - TCP/IP 與OSI 架構的比較(下)
 
 **現在市面上防火牆有許多不同的廠牌，但以階層來看就會發現大多分為兩種。**
 
-* 一、Layer 4 防火牆 (Transport)
+**一、Layer 4 防火牆 (Transport)**
 
-* 二、Layer 7 防火牆 (Applicatio)
+**二、Layer 7 防火牆 (Applicatio)**
 
 後面我們會介紹一些防火牆操作時，會看到他的內部結構，
 這邊先了解一下，這兩個東西到底有甚麼差別?
