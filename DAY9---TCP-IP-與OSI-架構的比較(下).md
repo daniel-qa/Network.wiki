@@ -18,6 +18,7 @@ DAY9 - TCP/IP 與OSI 架構的比較(下)
 假設我們要存取WEB服務，<br>
 **在架構裡面，他就會被拆解成這樣去看**: <br>
 
+***
 **Application :WEB (HTTP / HTTPS)**
 
 **Transport: TCP – 80**
@@ -25,3 +26,4 @@ DAY9 - TCP/IP 與OSI 架構的比較(下)
 **Internet : IP位置多少**
 
 **Network Access: 封包要如何傳送**
+***
