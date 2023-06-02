@@ -58,3 +58,5 @@ DAY9 - TCP/IP 與OSI 架構的比較(下)
 也是諸多網管人員的噩夢，因為你再怎麼鎖，都很難鎖到他，
 (雖然他在很多時候也是網管的好幫手)
 因為他是透過類似瀏覽網頁的方式進行連線，印像中好像是443 port。
+
+![](https://play-lh.googleusercontent.com/kiuamHjSKvVwS2fZ9c3dgPBPLDNQhExfw_8_vWhTdFMIQp1Lnf5gl5ZPbO2R55BzBk4=w240-h480-rw)
