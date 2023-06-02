@@ -81,6 +81,10 @@ DAY20
 #iptables -t filter -A INPUT -i eth0 -s 172.16.100.143 -d 172.16.100.144 -p tcp --dport 22 -j ACCEPT
 ```
 #已連線的封包可以連入
+```
 iptables -t filter -A INPUT -m state --state ESTABLISHED,RELATED -j ACCEPT
+```
 #新連線禁止連入
+```
 iptables -t filter -A INPUT -m state --state NEW,INVALID -j DROP
+```
