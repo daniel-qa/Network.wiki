@@ -46,9 +46,9 @@ DAY9 - TCP/IP 與OSI 架構的比較(下)
 **我們都是設定針對來源或目的端的IP位置進行限制，** <br>
 **限制可以存取哪個port number (EX: TCP-80)，**
 
-IP限制的判斷是在Layer3階層的進行，
-Port number 的判斷限制就是在我們上面說的Layer 4(Transport)進行。
-因為只有在Layer 4的地方才能夠判斷TCP / UDP 。
+**IP限制的判斷是在Layer3階層的進行，**<br>
+**Port number 的判斷限制就是在我們上面說的Layer 4(Transport)進行。**<br>
+因為只有**在Layer 4的地方才能夠判斷TCP / UDP** 。
 
 這時候就會有人發現，Layer 4就可以針對服務去進行是否封鎖判斷了，
 那我們要Layer 7防火牆幹嘛?
