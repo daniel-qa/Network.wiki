@@ -14,3 +14,17 @@ iptables -t filter -A INPUT -p tcp -m limit --limit 25/m --limit-burst 100 -m st
 ```
 iptables -t filter -A INPUT -p tcp -m limit --limit 25/m --limit-burst 100 -m state --state NEW -m tcp --dport 443 -j ACCEPT
 ```
+
+再來就**簡單說明一下NAT的功能**，**以及proxy的方法**(proxy可以與明天介紹的proxy相互使用) <br>
+在做這件事情之前我們要**記得去將forward功能打開**
+```
+#vim /etc/sysctl.conf
+```
+修改這個設定檔當中的這個設定，將其0改成1
+```
+net.ipv4.ip_forward = 1
+```
+然後再馬上套用
+```
+#sysctl -p
+```
