@@ -42,3 +42,9 @@ iptables -t nat -P OUTPUT ACCEPT
 ```
 iptables -t nat -A POSTROUTING -s 172.16.100.0/24 -o eth0 -j MASQUERADE
 ```
+
+或者 (這邊我捫把　10.10.10.10 假設為可以連結外網的IP位址) <br>
+而這個設定就是**將我內部網段(172.16.100.0)包裝程10.10.10.10然後連線出去。**
+```
+iptables -t nat -A POSTROUTING -s 172.16.100.0/24 -o eth0 -j SNAT --to-source 10.10.10.10
+```
