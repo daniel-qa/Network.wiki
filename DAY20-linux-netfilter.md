@@ -48,3 +48,15 @@ DAY20
 **第一件事要要記住，防火牆規則這種東西，是 first match，** <br>
 **也就是說當它比對到相對應的規則後就會直接使用這個規則，不會在管後面到底有沒有甚麼限制。**
 
+不管裡面有沒有東西，都先把這邊清空掉。 (關於三個表內容可以詳見鳥哥的操作)
+```
+#iptables -F -t filter
+#iptables -t filter -X
+#iptables -F -t mangle
+#iptables -t mangle -X
+#iptables -F -t nat
+#iptables -t nat -X
+```
+lo 通常視本機localhost，所以就直接開放，如此在進行自我的時候比較不會有問題
+#iptables -t filter -A INPUT -i lo -j ACCEPT
+#iptables -t filter -A OUTPUT -o lo -j ACCEPT
