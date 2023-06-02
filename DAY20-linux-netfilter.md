@@ -115,7 +115,7 @@ iptables -t filter -A INPUT -m state --state NEW,INVALID -j DROP
 **要查看netfilter目前的運作狀況可以下指令**
 ```
 #service iptables status
-#iptables -L -
+#iptables -L
 ```
 當然這些設定檔執行的狀況都都可以存log下來。
 
