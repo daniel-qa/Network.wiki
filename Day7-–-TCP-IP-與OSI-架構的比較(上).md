@@ -61,3 +61,7 @@ Day7 – TCP/IP 與OSI 架構的比較(上)
 ▲但實務上不建議如此使用，會降低效能。 
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Switch-HUB5.png?raw=true)
+
+▲廣播舉例:<br>
+賣場廣播，某台車輛擋到出入口，要某個車主去移車，<br>
+車主接收到消息會去移車，非車主的聽完廣播就算了。
