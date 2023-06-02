@@ -12,3 +12,14 @@ DAY9 - TCP/IP 與OSI 架構的比較(下)
 顧名思義這個階層就是談論到我們一般在使用的service部分，
 我們可以看到階層架構圖的最上面，
 **一些平常會使用的service都會在這邊**，**硬體裝置包括Firewall / IPS / IDS / Proxy在這**
+
+這邊要先開始講解一下這些層及架構服務的運作方法，<br>
+我們可以看到他是透過一個 U型的型態就行遶送，<br>
+假設我們要存取WEB服務，<br>
+在架構裡面，他就會被拆解成這樣去看: <br>
+```
+Application :WEB (HTTP / HTTPS)
+Transport: TCP – 80
+Internet : IP位置多少
+Network Access: 封包要如何傳送
+```
