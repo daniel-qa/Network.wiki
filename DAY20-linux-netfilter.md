@@ -62,3 +62,24 @@ DAY20
 #iptables -t filter -A INPUT -i lo -j ACCEPT
 #iptables -t filter -A OUTPUT -o lo -j ACCEPT
 ```
+
+在來這邊就可以稍微解說一下，
+```
+-i eth0 表示指定對eth0這張網卡進行篩選，也可以不指定範指全部介面。
+-s 表示限制來源端，只限制172.16.100.143
+-d 就表示目的地，若netfilter運作在一台伺服器身上，通常指的是自己伺服器本機。
+但有時候netfilter會被當成中介的存在，這時候-d是誰就要看怎麼運用了。
+-p 表示的是協定，有TCP、UDP、ICMP可以使用，若運用在DNS上就會使用udp
+-dport 這邊的dport表示是目標端的port，我們可以將它當成要連接到本機端的port號
+-j是說對於以上限制要做甚麼樣的事情，到底是ACCEPT(允許)或者DROP(拋棄)
+```
+這邊也有第三個選項REJECT(它也是拋棄的一種，但會跟你說你被我拋棄囉)
+這個通常只有在認證考試時用到，沒有人阻擋了別人還跟他說你被我阻擋了吧。
+所以下面這個範例就很明白了TCP -22表示的是SSH服務，
+只允許192.168.100.250這個IP可以透過SSH服務連結到192.168.100.1的設備。
+#iptables -t filter -A INPUT -i eth0 -s 172.16.100.143 -d 172.16.100.144 -p tcp --dport 22 -j ACCEPT
+
+#已連線的封包可以連入
+iptables -t filter -A INPUT -m state --state ESTABLISHED,RELATED -j ACCEPT
+#新連線禁止連入
+iptables -t filter -A INPUT -m state --state NEW,INVALID -j DROP
