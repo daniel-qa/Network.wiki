@@ -63,3 +63,4 @@ EX:
 今天就分享到這，明天將接著介紹DNS服務 以及TCP&UDP的差別。
 
 無線網路設備簡易架構圖如下:
+![](https://github.com/daniel-qa/Network/blob/main/PIC/NAT%20&%20DHCP.png?raw=true)
