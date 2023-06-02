@@ -47,3 +47,8 @@ Day7 – TCP/IP 與OSI 架構的比較(上)
 **我們先來看看甚麼是碰撞領域**
 這會提及到 **Broadcast / Multicast / Unicast**
 **在IPv6當中有另外的 Anycast ,這邊先不多做說明。**
+
+
+▲ switch會挑選自己要找的人，減少碰撞發生，降至為0
+//**每個 switch 的 port 都是一個碰撞領域(Collision domain)**
+**但此碰撞領域中都ONLY一個設備，所以不會發生碰撞。**
