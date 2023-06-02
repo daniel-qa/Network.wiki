@@ -60,3 +60,14 @@ DAY9 - TCP/IP 與OSI 架構的比較(下)
 因為他是透過類似瀏覽網頁的方式進行連線，印像中好像是443 port。
 
 ![](https://play-lh.googleusercontent.com/kiuamHjSKvVwS2fZ9c3dgPBPLDNQhExfw_8_vWhTdFMIQp1Lnf5gl5ZPbO2R55BzBk4=w240-h480-rw)
+
+**像這一類的服務就沒有辦法透過Layer 4防火牆去對他進行封鎖，**
+因為你**一但封鎖了443 port 相對的就是封鎖掉了連結網際網路的服務。**  <br>
+**這一類的特殊軟體都只能靠Layer 7的防火牆去進行封鎖。** <br>
+在那一類防火牆當中，**都已經有註冊了這些軟體的一些資訊**，<br>
+所以更能夠針對特定的應用軟體進行阻擋。
+
+或者就要用其發方式進行阻擋，方法在網路上倒是有蠻多的。
+
+IPS / IDS 一類入侵偵測硬體設備，因為他們也要判別一些服務類型，所以同屬這一階層。
+之後會介紹Opensource的套件 snort 的簡易介紹。
