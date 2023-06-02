@@ -65,7 +65,9 @@ EX:
 無線網路設備簡易架構圖如下:
 
 **NAT & DHCP**
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/NAT%20&%20DHCP.png?raw=true)
 
 **NAT & NAPT &DHCP**
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/NAT%20&%20NAPT%20&DHCP.png?raw=true)
