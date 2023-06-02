@@ -14,12 +14,12 @@ Cisco 設備的基本操作認識
 
 **二、Configure Mode (設定模式)**
 
-只有在這個模式下，可以進行**switch設備的相關設定，在設定當中也如圖中一樣是有在分層級的**，<br>
+只有在這個模式下，可以進行switch設備的相關設定，在設定當中也如圖中一樣是有在**分層級的**，<br>
 **甚麼東西要在哪設定都是已經先設定好的了。**
 
-我捫現在先來看到比較不複雜的執行模式，
-在其中他有兩個階層User Mode 以及Privilege Mode，
-在User Mode的兩端我捫可以看到console & VTY兩種連線的方法，
+我捫現在先來看到比較不複雜的執行模式，<br>
+**在其中他有兩個階層User Mode 以及Privilege Mode，** <br>
+在User Mode的兩端我捫可以看到**console & VTY兩種連線的方法**， <br>
 Console就是直接用console線接到switch上，在現場直接對他進行設定操作的方式，
 當然幾乎所有設備一開始都得要先使用console進去設定，不然你根本沒辦法操作它，
 
