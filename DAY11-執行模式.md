@@ -40,3 +40,40 @@ Console就是直接用console線接到switch上，在現場直接對他進行設
 才不會說有管理者很可愛的在電腦紀錄密碼，
 結果密碼被盜用直接被跳進switch設備做一些麻煩事，
 **進入privilege Mode除了可以看設定檔外**，這邊比較要知道的是**儲存與備份**這一件事情。
+
+
+**這邊簡單介紹一下這邊常用的指令: show & copy**
+```
+#show running-confg
+```
+這個指令主要是用來查看現在正在運行的switch設備的設定檔情形。
+```
+#show ip interface brief
+```
+這個指令是在顯示switch設備上每個port的連接狀況，看是不是有沒接好或者其他情形
+```
+#show vlan
+```
+查看每個vlan中有哪些port (vlan 我捫之後會介紹)
+```
+#show port-security
+```
+查看有哪些port 設定了port security ，以及有哪些port因設定port security出現了錯誤的情形
+(port security後面也會介紹到)
+
+在介紹copy 指令之前，我捫要來介紹一下running-config & startup-config的不同。
+startup-config 指的是當switch在重新開啟的時候會去讀取的地方
+所以當你希望你的設備重開後還能保有現行的設定，就要把設定存到startup-config裡面去。
+
+running-config就是現在運行的狀況，也就是我們一般連進去就是這裡，你可以在這邊調整你的設定值，若只是測試，就不要儲存，若修改完成確認無誤之後，就得要記得把它存進startup-config之中，以避免下次開機的時候還是上一次的初始值。
+#copy running-config startup-config
+這個指令是說，將running-config的設定檔 儲存到 startup-config當中。
+
+#copy running-config tftp
+這邊要另外介紹個tftp ，它的功能跟FTP很類似，也是在進行資料的傳輸，
+switch當中也接受這個協定，所以我們用上述指令，它會接續詢問我捫是要傳送到哪台的tftp去，相關資訊都設定好之後，就可以將設定檔備分到外頭去了。
+這比較像我們的異機備份。
+
+指令當然不只有這些，但cisco switch的指令，你真的會講好多天都說不完，
+所以這邊先介紹些常用的，日後若有遇到其他的會在進行補充，我們明天繼續。
+
