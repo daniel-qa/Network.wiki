@@ -57,6 +57,8 @@ DAY20
 #iptables -F -t nat
 #iptables -t nat -X
 ```
-lo 通常視本機localhost，所以就直接開放，如此在進行自我的時候比較不會有問題
+**lo 通常視本機localhost，所以就直接開放**，如此在進行自我的時候比較不會有問題
+```
 #iptables -t filter -A INPUT -i lo -j ACCEPT
 #iptables -t filter -A OUTPUT -o lo -j ACCEPT
+```
