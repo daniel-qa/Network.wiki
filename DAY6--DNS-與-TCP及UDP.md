@@ -63,4 +63,24 @@ Addresses:  2404:6800:4012:3::200e
 nslookup
 ```
 【隨後輸入server <DNS的IP位置>，再輸入網址網域名稱，就可以**用你指定的server 來查詢DNS紀錄**】
+```
+C:\Users\daniel>nslookup
+預設伺服器:  dns.hinet.net
+Address:  168.95.1.1
 
+> 8.8.8.8
+伺服器:  dns.hinet.net
+Address:  168.95.1.1
+
+名稱:    dns.google
+Address:  8.8.8.8
+
+> www.google.com
+伺服器:  dns.hinet.net
+Address:  168.95.1.1
+
+未經授權的回答:
+名稱:    www.google.com
+Addresses:  2404:6800:4012:4::2004
+          142.251.43.4
+```
