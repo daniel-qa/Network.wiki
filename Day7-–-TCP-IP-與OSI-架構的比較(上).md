@@ -67,3 +67,6 @@ Day7 – TCP/IP 與OSI 架構的比較(上)
 車主接收到消息會去移車，非車主的聽完廣播就算了。
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Switch-HUB6.png?raw=true)
+
+▲群撥舉例:<br>
+開視訊只讓某兩個人觀看。
