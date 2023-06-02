@@ -2,16 +2,18 @@ Day7 – TCP/IP 與OSI 架構的比較(上)
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Day7%20%E2%80%93%20TCP-IP%20%E8%88%87OSI%20%E6%9E%B6%E6%A7%8B%E7%9A%84%E6%AF%94%E8%BC%83(%E4%B8%8A).png?raw=true)
 
-大家如果有上過計算機概論課程的話，或多或少都會聽到老師介紹OSI七層架構，
+**大家如果有上過計算機概論課程的話，或多或少都會聽到老師介紹OSI七層架構，**
 但是在學校階段，OSI七層架構聽起來就真的是比較陌生一些，
 
 因為沒有辦法實際了解到到底是在做甚麼，而出了社會之後，
 這些東西又用再哪裡 ，這邊就稍微分類來做個介紹。
 
-右邊是我們常聽到的OSI七層架構。對應到左邊的TCP/IP架構。
-其實也就是將其進行分類。
-Data Link & Physical 一同歸類在Network Acces 階層。
-Application & Presentation & Session 歸類在 Applicatiom 階層。
+右邊是**我們常聽到的OSI七層架構。對應到左邊的TCP/IP架構。**
+**其實也就是將其進行分類。**
+
+**Data Link & Physical 一同歸類在Network Acces 階層。**
+
+**Application & Presentation & Session 歸類在 Applicatiom 階層。**
 
 我們這邊要來介紹一下:
 先看到 Physical階層，HUB被分類在這個階層當中。
