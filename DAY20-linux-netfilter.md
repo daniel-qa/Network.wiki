@@ -18,10 +18,13 @@ DAY20
 #vim /etc/sysconfig/selinux //將其中enable 修改成disabled 後再重新開機就不會在啟用了。
 ```
 若是希望現在就關閉它，可以使用指令
+```
 #setenforce 0
+```
 要啟用則是將0改成 1
 然後再透過指令去確認它現在的運作狀況
+```
 #getenforce
-
-關於SElinux操作大概先論述到這裡，
-來進入今天的主題netfilter
+```
+關於SElinux操作大概先論述到這裡，<br>
+來**進入今天的主題netfilter**
