@@ -46,13 +46,6 @@ nslookup 網址網域名稱
 像下圖設定，預設使用這個工具查詢時，他會透過你本機端設定的DNS 伺服器去進行。
 
 ```
-這邊簡單介紹一下使用方法
-若是想要直接查詢網址的IP位置，可以用
-
-nslookup 網址網域名稱
-像下圖設定，預設使用這個工具查詢時，他會透過你本機端設定的DNS 伺服器去進行。
-
-```
 C:\Users\daniel>nslookup google.com
 伺服器:  dns.hinet.net
 Address:  168.95.1.1
