@@ -28,3 +28,23 @@ DAY20
 ```
 關於SElinux操作大概先論述到這裡，<br>
 來**進入今天的主題netfilter**
+
+有在運用 linux 系統的人對它一定不陌生，我捫**許多的存取限制，NAT功能大多都是由它達成的。**
+
+在CentoOS6 當中要**啟用netfilter很簡單，可以將其當作一個服務來操作就好**
+```
+#service iptables start
+#chkconfig iptables on
+```
+在CentOS7版，因為服務都被包進systemctl當中，所以都是透過它進行調整。
+```
+#systemctl start iptables
+#systemctl enable iptables
+```
+**netfilter 的操作指令是 iptables**，它可以在我捫的CLI介面直接直行，程序會馬上被套用。<br>
+但我捫大多時候是使用shellscript的方式去進行它，<br>
+看你是要寫在iptables的設定當中，或者另外寫一個shell出來讓它開機時載入都可以。<br>
+我們這邊拿個簡單的範例來說明iptables的防火牆功能。<br>
+**第一件事要要記住，防火牆規則這種東西，是 first match，** <br>
+**也就是說當它比對到相對應的規則後就會直接使用這個規則，不會在管後面到底有沒有甚麼限制。**
+
