@@ -44,6 +44,6 @@ Day7 – TCP/IP 與OSI 架構的比較(上)
 
 **為什麼會有這樣的狀況發生? 來討論一下理論面。**
 
-我們先來看看**甚麼是碰撞領域**
-**這會提及到 Broadcast / Multicast / Unicast**
+**我們先來看看甚麼是碰撞領域**
+這會提及到 **Broadcast / Multicast / Unicast**
 **在IPv6當中有另外的 Anycast ,這邊先不多做說明。**
