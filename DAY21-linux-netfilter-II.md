@@ -37,7 +37,7 @@ iptables -t nat -P OUTPUT ACCEPT
 ```
 
 **那NAT最一般的用法就是下列這個方法**，只要是172.16.100.0/24網段的請幫我進行NAT的動作。<br>
-這邊是用 MASQUERADE，它會將 172.16.100.0/24 偽裝成eth0上的IP位置，然後連線出去。<br>
+這邊是用 **MASQUERADE**，**它會將 172.16.100.0/24 偽裝成eth0上的IP位置，然後連線出去**。<br>
 這個是最簡單的方法。
 ```
 iptables -t nat -A POSTROUTING -s 172.16.100.0/24 -o eth0 -j MASQUERADE
