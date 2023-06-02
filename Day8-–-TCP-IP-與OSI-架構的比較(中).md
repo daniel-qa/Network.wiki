@@ -11,3 +11,5 @@ Day8 – TCP/IP 與OSI 架構的比較(中)
 
  
 大家最常看到IP的地方，應該就是下圖所示，或者是用command line叫出來的東西。
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%B6%B2%E8%B7%AF%20IP.png?raw=true)
