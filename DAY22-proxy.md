@@ -83,3 +83,5 @@ DAY - 22
 這邊有http_access allow localnet，表示說允許剛剛我們定義的網段進行存取
 
 再第60行的地方我們可以看到squid的port是運用TCP - 3128
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/squid-conf2.png?raw=true)
