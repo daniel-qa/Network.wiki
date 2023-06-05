@@ -19,3 +19,5 @@ DAY - 22
 一般上網運作模式
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E4%B8%80%E8%88%AC%E4%B8%8A%E7%B6%B2.png?raw=true)
+
+透過prxoy 上網的運作模式：
