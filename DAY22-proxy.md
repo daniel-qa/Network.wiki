@@ -72,6 +72,6 @@ DAY - 22
 設定squid的設定檔，位置在/etc/squid/squid.conf
 ```
 #vim /etc/squid/squid.conf
-``
+```
 可以看到他把網段定義在 localnet ，這邊都可以先用#註解掉
 設定成我們要的網段內容。
