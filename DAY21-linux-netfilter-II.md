@@ -64,7 +64,11 @@ iptables -t nat -A POSTROUTING -s 172.16.100.0/24 -o eth0 -j SNAT --to-source 10
 那該怎麼處理?
 
 那這種時候就是使用 **DNAT** 了。它的指令跟 SNAT 使用方法幾乎類似。
-在　netfilter的判別下，下面指令是說，凡是要連接我eth0 TCP-80的人，
-我將幫它導向到172.16.100.10這台主機的TCP-80過去。
+在　netfilter的判別下，下面指令是說，
+
+凡是要連接我 **eth0 TCP-80**的人，我將幫它導向到**172.16.100.10這台主機的TCP-80**過去。
+
 就這樣簡單一行就可以處理好了，當然也不一定要80導向80，也可以導向不同的PORT號
+```
 iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 80 -j DNAT --to-destination 172.16.100.10:80
+```
