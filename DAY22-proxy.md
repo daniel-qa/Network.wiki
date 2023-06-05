@@ -13,3 +13,5 @@ DAY - 22
 而 **proxy上網方式**則會是**在LAN端，多一台proxy的伺服器**，我們**透過那台proxy伺服器去連接到網站**。
 
 架構：
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/Proxy%E4%B8%8A%E7%B6%B2.png?raw=true)
