@@ -48,3 +48,22 @@ iptables -t nat -A POSTROUTING -s 172.16.100.0/24 -o eth0 -j MASQUERADE
 ```
 iptables -t nat -A POSTROUTING -s 172.16.100.0/24 -o eth0 -j SNAT --to-source 10.10.10.10
 ```
+
+當然 **NAT** 又會區分 **SNAT** 與 **DNAT**兩種
+
+**SNAT** 是**讓內部NAT到外部去能夠存取網際網路**。
+
+**DNAT** 就是反過來，**讓外面的人可以連接進來我們內部的伺服器**。
+
+初期的時候有說過內部IP以及外部IP的不同。
+接著我們也有討論到LAN、WAN以及DMZ區
+
+我們假設一個情境，一家公司僅使用Netfilter的這台伺服器做為外部的防火牆設備，
+平常僅供內部使用是沒有問題的，
+但今天突然要開放外部能夠連接到我們放置於DMZ區的伺服器(該伺服器也是使用私有IP)。
+那該怎麼處理?
+那這種時候就是使用DNAT了。它的指令跟SNAT使用方法幾乎類似。
+在　netfilter的判別下，下面指令是說，凡是要連接我eth0 TCP-80的人，
+我將幫它導向到172.16.100.10這台主機的TCP-80過去。
+就這樣簡單一行就可以處理好了，當然也不一定要80導向80，也可以導向不同的PORT號
+iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 80 -j DNAT --to-destination 172.16.100.10:80
