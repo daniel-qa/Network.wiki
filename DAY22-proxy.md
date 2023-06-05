@@ -85,3 +85,17 @@ DAY - 22
 再第60行的地方我們可以看到squid的port是運用TCP - 3128
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/squid-conf2.png?raw=true)
+
+若只是要簡單的設定的話，其實只要將最前面的網段，修改成自己的網段後，<br>
+啟用伺服器服務就可以了，若是有其他比較深入的需求或想要了解其運作方法，<br>
+我非常建議大家去看一下鳥哥！！<br>
+真的會收穫非常的多。
+
+下面是鳥歌內關於squid的設定及介紹網址。 <br>
+http://linux.vbird.org/linux_server/0420squid.php
+
+在鳥哥的文章當中有提到sarg這個套件，他可以與squid一起始用，<br>
+他可以從squid的快取當中，擷取出誰讀取了哪些網站的紀錄，<br>
+然後就是跑出一份報表交給主管啦~
+
+關於squid的部份，我們就先簡單談到這邊，
