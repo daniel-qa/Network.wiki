@@ -87,7 +87,7 @@ iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 80 -j DNAT --to-destination
 
 下面的指令是說，**只要是透過我eth1連接進來要存取TCP-80的人**，
 
-全部幫我**重新導向到TCP-3128**去吧，就這樣你就完成了proxy的導向工作。
+全部幫我**重新導向到TCP-3128**去吧，就這樣你就**完成了proxy的導向工作**。
 
 ```
 iptables -t nat -A PREROUTING -i eth1 -p tcp --dport 80 -j REDIRECT --to-ports 3128
