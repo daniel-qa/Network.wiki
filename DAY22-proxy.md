@@ -67,7 +67,7 @@ DAY - 22
 安裝proxy server
 ```
 #yum install squid
-``
+```
 
 設定squid的設定檔，位置在/etc/squid/squid.conf
 ```
