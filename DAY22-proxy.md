@@ -75,3 +75,5 @@ DAY - 22
 ```
 可以看到他把網段定義在 localnet ，這邊都可以先用#註解掉
 設定成我們要的網段內容。
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/squid-conf.png?raw=true)
