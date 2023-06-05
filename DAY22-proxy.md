@@ -15,3 +15,6 @@ DAY - 22
 架構：
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Proxy%E4%B8%8A%E7%B6%B2.png?raw=true)
+
+一般上網運作模式
+
