@@ -61,3 +61,17 @@ DAY - 22
 當然現在也有很多人透過 VPN 連接到國外，使用國外的IP進行一些網路行為，<br>
 例如：**取得國外限定的貼圖**，**或者尚未在國內開服的遊戲**...等。
 兩者都是很方便的網路服務，就看大家如何使用他了。
+
+下面我們來介紹，**在linux環境底下安裝squid套件(Proxy)**
+
+安裝proxy server
+```
+#yum install squid
+``
+
+設定squid的設定檔，位置在/etc/squid/squid.conf
+```
+#vim /etc/squid/squid.conf
+``
+可以看到他把網段定義在 localnet ，這邊都可以先用#註解掉
+設定成我們要的網段內容。
