@@ -21,3 +21,5 @@ DAY - 22
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E4%B8%80%E8%88%AC%E4%B8%8A%E7%B6%B2.png?raw=true)
 
 透過prxoy 上網的運作模式：
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/%E9%80%8F%E9%81%8Eprxoy%20%E4%B8%8A%E7%B6%B2%E7%9A%84%E9%81%8B%E4%BD%9C%E6%A8%A1%E5%BC%8F.png?raw=true)
