@@ -72,3 +72,21 @@ iptables -t nat -A POSTROUTING -s 172.16.100.0/24 -o eth0 -j SNAT --to-source 10
 ```
 iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 80 -j DNAT --to-destination 172.16.100.10:80
 ```
+
+**Netfilter 的 NAT **其實可以幫我們很多忙，除了內部連網際網路，或者外部連接DMZ區的伺服器之外，
+
+它更可以**結合squid套件**幫助我們**進行proxy的功能**。
+
+當今天把squid套件安裝並設定啟用後，TCP-3128 port也啟用了。
+
+因為我們想用 proxy這個套件的帶來的功能(明天會談到)，
+所以想把內部要連接網際網路的需求全部導向proxy伺服器去。
+這時候也只要使用DNAT就可以簡單幫你辦到。
+
+下面的指令是說，只要是透過我eth1連接進來要存取TCP-80的人啊，
+全部幫我重新導向到TCP-3128去吧，就這樣你就完成了proxy的導向工作。
+iptables -t nat -A PREROUTING -i eth1 -p tcp --dport 80 -j REDIRECT --to-ports 3128
+
+netfiter說難不難，說簡單也沒簡單到哪去，只要你邏輯能夠清楚，只細想一下總是會有辦法的。
+
+明天就離開netfiter套件，來簡單的介紹一下其他網管的好朋友，proxy的套件squid。
