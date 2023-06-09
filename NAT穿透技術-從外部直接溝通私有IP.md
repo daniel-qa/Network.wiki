@@ -1,4 +1,4 @@
-## NAT穿透技術 從外部直接溝通私有IP
+## NAT穿透技術 從外部直接溝通私有IP [#](https://www.netadmin.com.tw/netadmin/zh-tw/technology/9E69BC3BDD3E427C8D1DAF3272983130?page=3)
 
 
 ### IP位址的轉換過程
