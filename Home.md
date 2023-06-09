@@ -1,3 +1,5 @@
+* [NAT穿透技術 從外部直接溝通私有IP](https://github.com/daniel-qa/Network/wiki/NAT%E7%A9%BF%E9%80%8F%E6%8A%80%E8%A1%93-%E5%BE%9E%E5%A4%96%E9%83%A8%E7%9B%B4%E6%8E%A5%E6%BA%9D%E9%80%9A%E7%A7%81%E6%9C%89IP)
+
 * [網管實務](https://github.com/daniel-qa/Network/wiki/%E7%B6%B2%E7%AE%A1%E5%AF%A6%E5%8B%99)
 
 * [網路安全架構](https://github.com/daniel-qa/Network/wiki/%E7%B6%B2%EF%A4%B7%E5%AE%89%E5%85%A8%E6%9E%B6%E6%A7%8B)
