@@ -9,7 +9,7 @@
 
 ![](https://www.netadmin.com.tw/upload/news/NP141113000214111316190401.png)
 
-一開始由內部主機發起，再經由中間的 Router，透過上面的 "NAT translation table" 或 "NAT，
+一開始由內部主機發起，再經由中間的 Router，透過上面的 "NAT translation table" 或 "NAT Table，
 
 轉為規劃好的外部 IP，再將封包傳給外部主機
 
