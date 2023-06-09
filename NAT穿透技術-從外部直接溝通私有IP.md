@@ -39,3 +39,11 @@ NAT穿透技術，英文稱為 **NAT Traversal**，也可以簡稱為NAT-T。
 STURN（Session Traversal Utilities），是其中一種NAT穿透技術。
 
 STUN協定需要遠端在外部網路架設一個STUN伺服器，詳細地說，STUN協定是運作在伺服器與用戶端之間。
+
+STUN協定最初的設計初衷是**讓上層的應用程式得知目前的機器是否運作在NAT環境之中**，大致上運作步驟如下：
+
+1. 用戶端先發送一個Binding Request封包給STUN伺 服器。
+
+2. STUN伺服器把從伺服器端看到的用戶端IP位址與 埠（Port）的號碼傳回給用戶端，當作是一個success的封包。
+
+3. 最後結果以XOR運算方式來取得。
