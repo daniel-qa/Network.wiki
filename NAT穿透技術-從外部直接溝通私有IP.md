@@ -47,3 +47,8 @@ STUN協定最初的設計初衷是**讓上層的應用程式得知目前的機�
 2. STUN伺服器把從伺服器端看到的用戶端IP位址與 埠（Port）的號碼傳回給用戶端，當作是一個success的封包。
 
 3. 最後結果以XOR運算方式來取得。
+
+
+NAT穿透技術相關RFC文件
+
+![](https://www.netadmin.com.tw/upload/news/NP141113000214111316190402.png)
