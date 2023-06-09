@@ -34,7 +34,7 @@ NAT穿透技術，英文稱為 **NAT Traversal**，也可以簡稱為NAT-T。
 
 但大部分的NAT穿透技術並沒有將這些環節考慮進來，主要也是因為很難針對這些安全性的設計做特殊處理，所以**大多會在防火牆上做設定，好讓NAT穿透技術成為例外情況來處理**。
 
-## 主要的NAT穿透技術
+## 主要的NAT穿透技術  ( NAT traversal）
 
 STURN（Session Traversal Utilities），是其中一種NAT穿透技術。
 
