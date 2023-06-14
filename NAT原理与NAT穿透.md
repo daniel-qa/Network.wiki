@@ -82,7 +82,7 @@ c.端口限制圆锥型（Port Restricted Cone NAT）：
 只有外部网络中之前与内部网络中的主机在特定端口进行通信的IP地址和端口才能向该主机发送数据包。
 换句话说，一旦内部网络中的主机向外部网络发送数据包，NAT设备将为该主机建立一个映射，
 只允许来自先前在特定端口与该主机通信的外部主机通过映射的公共IP地址和端口与该主机通信。
-
+```
 ### 穿越NAT的实现
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%A9%BF%E8%B6%8ANAT%E7%9A%84%E5%AE%9E%E7%8E%B0.png?raw=true)
