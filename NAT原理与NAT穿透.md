@@ -1,3 +1,25 @@
-https://zhuanlan.zhihu.com/p/353838320
 
-[NAT原理与NAT穿透]
+[NAT原理与NAT穿透](https://zhuanlan.zhihu.com/p/353838320)
+
+
+基本型(透過 Router Table Mapping IP)的的NAT设备已经很少了。或许根本我们就没机会见到。
+
+
+
+
+### NAPT(Network Address/Port Translators)：
+
+其实这种才是我们常说的 NAT
+
+NAPT的特点是在网关时，会使用网关的 IP，但端口会选择一个和临时会话对应的临时端口。如下图：
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/NAPT(Network%20Address-Port%20Translators).png?raw=true)
+
+在客户机时 192.168.0.8:4000——6.7.8.9:8000
+
+在网关时 1.2.3.4:62000——6.7.8.9:8000
+
+服务器C 6.7.8.9:8000
+
+网关上建立保持了一个1.2.3.4:62000的会话，用于192.168.0.8:4000与6.7.8.9:8000之间的通讯。
+对于NAPT，又分了两个大的类型，差别在于，当两个内网用户同时与8000端口通信的处理方式不同：
