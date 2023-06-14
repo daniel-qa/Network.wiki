@@ -39,7 +39,7 @@ Y1在网关时 1.2.3.5:31000——6.7.8.9:8000
 
 3、 **完全圆锥型网关可以无需建立 udp隧道**，**但这种情况非常少**，要求双方均为这种类型网关的更少。
 
-4、 假如 *X1网关为Symmetric NAT**， Y1为 **Address Restricted Cone NAT** 或 **Full Cone NAT**型网关，
+4、 假如 **X1网关为Symmetric NAT**， Y1为 **Address Restricted Cone NAT** 或 **Full Cone NAT**型网关，
 
    各自建立隧道后，**A1 可通过 X1发送数据报给 Y1到 B1**(因为**Y1最多只进行IP级别的甄别**)，
 
