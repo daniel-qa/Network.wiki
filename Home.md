@@ -22,7 +22,7 @@ https://hackmd.io/@howkii-studio/learn/https%3A%2F%2Fhackmd.io%2F%40howkii-studi
 
 * [iperf](https://github.com/daniel-qa/Network/wiki/iperf) ：網路頻寬測試
 
-* [iperf](): 观察网络流速的强力工具
+* [iperf](https://github.com/daniel-qa/Network/wiki/iptraf-ng): 观察网络流速的强力工具
 
 ***
 
