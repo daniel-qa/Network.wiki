@@ -18,7 +18,7 @@ https://hackmd.io/@howkii-studio/learn/https%3A%2F%2Fhackmd.io%2F%40howkii-studi
 
 ### 網路工具
 
-* [Traceroute](https://github.com/daniel-qa/Network/wiki/Traceroute)
+* [Traceroute](https://github.com/daniel-qa/Network/wiki/Traceroute) : 網路故障排除和測試網絡連接的工具
 
 * [iperf](https://github.com/daniel-qa/Network/wiki/iperf) ：網路頻寬測試
 
