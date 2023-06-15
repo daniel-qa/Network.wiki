@@ -104,4 +104,4 @@ c.端口限制圆锥型（Port Restricted Cone NAT）：
 ```
 ### [穿越NAT的实现](https://github.com/daniel-qa/Network/wiki/%E7%A9%BF%E8%B6%8ANAT%E7%9A%84%E5%AE%9E%E7%8E%B0)
 
-> ### [UDP和TCP打洞]()
+> ### [UDP和TCP打洞](https://github.com/daniel-qa/Network/wiki/UDP%E5%92%8CTCP%E6%89%93%E6%B4%9E)
