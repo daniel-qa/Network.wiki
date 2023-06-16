@@ -49,3 +49,20 @@ socket，则不能再创建socket并绑定到8888了，这样打洞就无法成�
 8、之后，由于**网关A与网关B都增加了允许规则，所以A与B都可以向对方的外网IP和端口号发送消息**。
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/UDP%E5%92%8CTCP%E6%89%93%E6%B4%9E.png?raw=true)
+
+
+### TCP打洞技术：
+
+tcp打洞也需要NAT设备支持才行。
+tcp的打洞流程和udp的基本一样，但tcp的api决定了tcp打洞的实现过程和udp不一样。
+tcp按cs方式工作，一个端口只能用来connect或listen，所以需要使用端口重用，才能利用本地nat的端口映射关系。（设置SO_REUSEADDR，在支持SO_REUSEPORT的系统上，要设置这两个参数。）
+
+连接过程：（以udp打洞的第2种情况为例（典型情况））
+nat后的两个peer，A和B，A和B都bind自己listen的端口，向对方发起连接（connect），即使用相同的端口同时连接和等待连接。因为A和B发出连接的顺序有时间差，假设A的syn包到达B的nat时，B的syn包还没有发出，那么B的nat映射还没有建立，会导致A的连接请求失败（连接失败或无法连接，如果nat返回RST或者icmp差错，api上可能表现为被RST；有些nat不返回信息直接丢弃syn包（反而更好）），（应用程序发现失败时，不能关闭socket，closesocket（）可能会导致NAT删除端口映射；隔一段时间（1-2s）后未连接还要继续尝试）；但后发B的syn包在到达A的nat时，由于A的nat已经建立的映射关系，B的syn包会通过A的nat，被nat转给A的listen端口，从而进去三次握手，完成tcp连接。
+
+从应用程序角度看，连接成功的过程可能有两种不同表现：（以上述假设过程为例）
+1、连接建立成功表现为A的connect返回成功。即A端以TCP的同时打开流程完成连接。
+2、A端通过listen的端口完成和B的握手，而connect尝试持续失败，应用程序通过accept获取到连接，最终放弃connect（这时可closesocket(conn_fd)）。
+多数Linux和Windows的协议栈表现为第2种。
+
+但有一个问题是，建立连接的client端，其connect绑定的端口号就是主机listen的端口号，或许这个peer后续还会有更多的这种socket。虽然理论上说，socket是一个五元组，端口号是一个逻辑数字，传输层能够因为五元组的不同而区分开这些socket，但是是否存在实际上的异常，还有待更多观察。
