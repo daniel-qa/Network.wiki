@@ -47,3 +47,5 @@ socket，则不能再创建socket并绑定到8888了，这样打洞就无法成�
 7、用户B发送一条消息，这时用户A就可以接收到B的消息，而且**网关B也增加了允许规则**
 
 8、之后，由于**网关A与网关B都增加了允许规则，所以A与B都可以向对方的外网IP和端口号发送消息**。
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/UDP%E5%92%8CTCP%E6%89%93%E6%B4%9E.png?raw=true)
