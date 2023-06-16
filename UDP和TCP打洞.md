@@ -57,7 +57,7 @@ tcp打洞也 **需要 NAT设备支持**才行。
 
 **tcp 的打洞流程和 udp的基本一样**，**但 tcp的 api 决定了 tcp 打洞的实现过程和udp不一样。**
 
-tcp按cs方式工作，一个端口只能用来connect或listen，所以需要使用端口重用，才能利用本地nat的端口映射关系。
+**tcp** 按cs方式工作，**一个端口只能用来 connect 或 listen**，所以**需要使用端口重用**，**才能利用本地nat的端口映射关系**。
 
 （设置SO_REUSEADDR，在支持SO_REUSEPORT的系统上，要设置这两个参数。）
 
