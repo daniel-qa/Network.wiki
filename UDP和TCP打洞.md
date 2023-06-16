@@ -69,9 +69,7 @@ nat 后的两个 peer，A和B，A 和 B都 bind 自己 listen的端口，向对�
 
 会导致A的连接请求失败（连接失败或无法连接，如果nat返回RST或者icmp差错，api上可能表现为被RST；有些 nat不返回信息直接丢弃syn包（反而更好）），
 
-（应用程序发现失败时，不能关闭socket，closesocket（）可能会导致NAT删除端口映射；
-
-隔一段时间（1-2s）后未连接还要继续尝试）；
+（应用程序发现失败时，不能关闭socket，closesocket（）可能会导致NAT删除端口映射；隔一段时间（1-2s）后未连接还要继续尝试）；
 
 但后发B的syn包在到达A的nat时，由于A的nat已经建立的映射关系，B的syn包会通过A的nat，被nat转给A的listen端口，从而进去三次握手，完成tcp连接。
 
