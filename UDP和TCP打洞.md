@@ -80,4 +80,6 @@ nat 后的两个 peer，A和B，A 和 B都 bind 自己 listen的端口，向对�
 2、**A 端通过l isten 的端口完成和 B 的握手**，**而 connect尝试持续失败**，应用程序通过 accept 获取到连接，**最终放弃 connect**（这时可closesocket(conn_fd)）。
 多数Linux和Windows的协议栈表现为第2种。
 
-但有一个问题是，建立连接的client端，其connect绑定的端口号就是主机listen的端口号，或许这个peer后续还会有更多的这种socket。虽然理论上说，socket是一个五元组，端口号是一个逻辑数字，传输层能够因为五元组的不同而区分开这些socket，但是是否存在实际上的异常，还有待更多观察。
+但有一个问题是，建立连接的client端，其 connect绑定的端口号就是主机listen的端口号，或许这个peer后续还会有更多的这种socket。
+
+虽然理论上说，**socket是一个五元组**，端口号是一个逻辑数字，**传输层能够因为五元组的不同而区分开这些socket**，但是是否存在实际上的异常，还有待更多观察。
