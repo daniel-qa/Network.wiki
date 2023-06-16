@@ -59,7 +59,7 @@ tcp打洞也 **需要 NAT设备支持**才行。
 
 **tcp** 按cs方式工作，**一个端口只能用来 connect 或 listen**，所以**需要使用端口重用**，**才能利用本地nat的端口映射关系**。
 
-（设置SO_REUSEADDR，在支持SO_REUSEPORT的系统上，要设置这两个参数。）
+（设置 **SO_REUSEADDR**，在支持 **SO_REUSEPORT**的系统上，要设置这两个参数。）
 
 连接过程：（以udp打洞的第2种情况为例（典型情况））
 nat后的两个peer，A和B，A和B都bind自己listen的端口，向对方发起连接（connect），即使用相同的端口同时连接和等待连接。因为A和B发出连接的顺序有时间差，假设A的syn包到达B的nat时，B的syn包还没有发出，那么B的nat映射还没有建立，会导致A的连接请求失败（连接失败或无法连接，如果nat返回RST或者icmp差错，api上可能表现为被RST；有些nat不返回信息直接丢弃syn包（反而更好）），（应用程序发现失败时，不能关闭socket，closesocket（）可能会导致NAT删除端口映射；隔一段时间（1-2s）后未连接还要继续尝试）；但后发B的syn包在到达A的nat时，由于A的nat已经建立的映射关系，B的syn包会通过A的nat，被nat转给A的listen端口，从而进去三次握手，完成tcp连接。
