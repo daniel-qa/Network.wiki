@@ -73,8 +73,10 @@ nat 后的两个 peer，A和B，A 和 B都 bind 自己 listen的端口，向对�
 
 但后发 **B的syn包在到达 A的 nat时**，由于**A 的nat已经建立的映射关系，B 的 syn包会通过 A 的 nat，被nat转给A的listen端口**，**从而进去三次握手，完成tcp连接**。
 
-从应用程序角度看，连接成功的过程可能有两种不同表现：（以上述假设过程为例）
+从应用程序角度看，**连接成功的过程可能有两种不同表现**：（以上述假设过程为例）
+
 1、连接建立成功表现为A的connect返回成功。即A端以TCP的同时打开流程完成连接。
+
 2、A端通过listen的端口完成和B的握手，而connect尝试持续失败，应用程序通过accept获取到连接，最终放弃connect（这时可closesocket(conn_fd)）。
 多数Linux和Windows的协议栈表现为第2种。
 
