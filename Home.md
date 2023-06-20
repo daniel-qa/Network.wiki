@@ -1,4 +1,4 @@
-* 鳥哥的伺服器篇
+* 鳥哥的伺服器篇 [#](https://linux.vbird.org/linux_server/centos6/0120intranet.php)
 
 第二章、基礎網路概念
 
