@@ -1,5 +1,7 @@
 ### Nmap
 
+[9 個常見的 Nmap 通訊埠掃描情境](https://hack543.com/nmap-tutorial/)
+
 * 扫描该网络段上的所有主机
 ```
 nmap -sn 192.168.1.0/24
