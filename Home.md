@@ -1,6 +1,6 @@
 * 鳥哥的伺服器篇 [#](https://linux.vbird.org/linux_server/centos6/0120intranet.php)
 
-第二章、基礎網路概念
+[第二章、基礎網路概念](https://github.com/daniel-qa/Network/wiki/%E7%AC%AC%E4%BA%8C%E7%AB%A0%E3%80%81%E5%9F%BA%E7%A4%8E%E7%B6%B2%E8%B7%AF%E6%A6%82%E5%BF%B5)
 
 第三章、區域網路架構簡介
 
