@@ -2,4 +2,4 @@
 
 * [Router 設置概念](https://github.com/daniel-qa/Network/wiki/Router-%E8%A8%AD%E7%BD%AE%E6%A6%82%E5%BF%B5)
 
-* [網管基礎分類]()
+* [網管基礎分類](https://github.com/daniel-qa/Network/wiki/%E7%B6%B2%E7%AE%A1%E5%9F%BA%E6%9C%AC%E5%88%86%E9%A1%9E)
