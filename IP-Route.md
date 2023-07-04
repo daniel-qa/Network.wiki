@@ -9,6 +9,11 @@ default via 192.168.0.254 dev enp3s0 proto dhcp src 192.168.0.212 metric 100
 192.168.0.254 dev enp3s0 proto dhcp scope link src 192.168.0.212 metric 100
 ```
 
+```
+default via 192.168.0.254 dev enp3s0 proto dhcp src 192.168.0.212 metric 100：
+```
+> 代表 default route 是 192.168.0.254, 封包數據並經由network interface enp3s0 ，流向目標ip為 192.168.0.212
+
 * 參數說明
 ```
 dev：指定用于发送数据包的网络接口设备。
