@@ -27,7 +27,7 @@ https://hackmd.io/@howkii-studio/learn/https%3A%2F%2Fhackmd.io%2F%40howkii-studi
 
 ### 網路工具
 
-* [ip route]()
+* [IP Route](https://github.com/daniel-qa/Network/wiki/IP-Route)
 
 * [Nmap](https://github.com/daniel-qa/Network/wiki/Nmap) : 檢查網路設備
 
