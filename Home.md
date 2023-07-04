@@ -29,7 +29,7 @@ https://hackmd.io/@howkii-studio/learn/https%3A%2F%2Fhackmd.io%2F%40howkii-studi
 
 * [IP Route](https://github.com/daniel-qa/Network/wiki/IP-Route) :Linux 系统上显示路由表，包括目标网络、网关、接口和度量等相关信息。
 
- It shows the configured network routes, including the destination network, gateway, interface, and metric.
+                                     network routes, destination network, gateway, interface, and metric.
 
 * [Nmap](https://github.com/daniel-qa/Network/wiki/Nmap) : 檢查網路設備
 
