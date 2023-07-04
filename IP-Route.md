@@ -9,7 +9,7 @@ default via 192.168.0.254 dev enp3s0 proto dhcp src 192.168.0.212 metric 100
 192.168.0.254 dev enp3s0 proto dhcp scope link src 192.168.0.212 metric 100
 ```
 
-* 說明
+* 說明1:
 ```
 default via 192.168.0.254 dev enp3s0 proto dhcp src 192.168.0.212 metric 100：
 ```
