@@ -24,7 +24,7 @@ default via 192.168.0.254 dev enp3s0 proto dhcp src 192.168.0.212 metric 100：
 
 dev enp3s0 表示该子网接口的名称为 enp3s0，这可能是你的网络接口卡的名称，用于连接到网络。
 
-proto kernel 表示该路由是由内核自动生成的。
+proto kernel 表示该**路由是由内核自动生成**的。
 
 scope link 表示该路由只适用于本地链路上的通信。
 
