@@ -23,8 +23,8 @@
 
 由第二章的 TCP/UDP 表頭資料中，就知道 port 佔用 16 個位元，因此一般主機會有 65536 個 port，而這些 port 又分成兩個部分，以 port 1024 作區隔：
 
-* * 只有 root 才能啟動的保留的 port：
+> * 只有 root 才能啟動的保留的 port：
 **在小於 1024 的埠口，都是需要以 root 的身份才能啟動的**，這些 port 主要是用於一些常見的通訊服務，在 Linux 系統下，常見的協定與 port 的對應是記錄在 /etc/services 裡面的。
 
-大於 1024 用於 client 端的 port：
-在大於 1024 以上的 port 主要是作為 client 端的軟體啟動的 port 。
+> * 大於 1024 用於 client 端的 port：
+在大於 1024 以上的 port 主要是**作為 client 端的軟體啟動的 port** 。
