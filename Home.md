@@ -6,7 +6,7 @@
 
 第四章、連上 Internet
 
-[第七章、網路安全與主機基本防護：限制埠口, 網路升級與 SELinux]()
+[第七章、網路安全與主機基本防護：限制埠口, 網路升級與 SELinux](https://github.com/daniel-qa/Network/wiki/%E7%AC%AC%E4%B8%83%E7%AB%A0%E3%80%81%E7%B6%B2%E8%B7%AF%E5%AE%89%E5%85%A8%E8%88%87%E4%B8%BB%E6%A9%9F%E5%9F%BA%E6%9C%AC%E9%98%B2%E8%AD%B7%EF%BC%9A%E9%99%90%E5%88%B6%E5%9F%A0%E5%8F%A3,-%E7%B6%B2%E8%B7%AF%E5%8D%87%E7%B4%9A%E8%88%87-SELinux)
 
 
 ***
