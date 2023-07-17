@@ -171,3 +171,5 @@ Host is up (0.00026s latency).
 MAC Address: 00:0C:6E:85:D5:69 (Asustek Computer)
 Nmap done: 256 IP addresses (3 hosts up) scanned in 3.81 seconds
 ```
+
+看到否？鳥哥的**環境當中有三部主機活著吶 (Host is up)**！並且**該 IP 所對應的 MAC 也會被記錄下來**， 很不錯吧！如果你還想要將各個主機的啟動的 port 作一番偵測的話，那就得要使用：
