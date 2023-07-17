@@ -104,3 +104,38 @@ SIGKILL信号是一种强制性的措施，建议在正常情况下尽量避免�
 可以先尝试使用kill命令发送其他信号（如kill -15 <PID>，表示发送终止信号SIGTERM）给进程，让进程有机会进行清理工作。
 只有在无效或进程出现问题无法响应时，才考虑使用SIGKILL强制终止。
 ```
+
+* **nmap**
+
+如果你要偵測的設備並沒有可讓你登入的作業系統時，那該怎麼辦？舉例來說，你想要瞭解一下公司的網路印表機是否有開放某些協定時， 那該如何處理啊？現在你知道 [netstat](https://linux.vbird.org/linux_server/centos6/0210network-secure.php#netstat) 可以用來查閱本機上面的許多監聽中的通訊協定， 那例如網路印表機這樣的非本機的設備，要如何查詢啊？呵呵！用 nmap 就對了！
+
+nmap ([註1](https://linux.vbird.org/linux_server/centos6/0210network-secure.php#ps1))的軟體說明之名稱為：『Network exploration tool and security / port scanner』，顧名思義， 這個東西是被系統管理員用來管理系統安全性查核的工具！他的具體描述當中也提到了， nmap 可以經由程式內部自行定義的幾個 port 對應的指紋資料，來查出該 port 的服務為何，所以我們也可以藉此瞭解我們主機的 port 到底是幹嘛用的！在 CentOS 裡頭是有提供 nmap 的， 如果你沒有安裝，那麼就使用 yum 去安裝他吧！
+
+```
+[root@www ~]# nmap [掃瞄類型] [掃瞄參數] [hosts 位址與範圍]
+選項與參數：
+[掃瞄類型]：主要的掃瞄類型有底下幾種：
+    -sT：掃瞄 TCP 封包已建立的連線 connect() ！
+    -sS：掃瞄 TCP 封包帶有 SYN 標籤的資料
+    -sP：以 ping 的方式進行掃瞄
+    -sU：以 UDP 的封包格式進行掃瞄
+    -sO：以 IP 的協定 (protocol) 進行主機的掃瞄
+[掃瞄參數]：主要的掃瞄參數有幾種：
+    -PT：使用 TCP 裡頭的 ping 的方式來進行掃瞄，可以獲知目前有幾部電腦存活(較常用)
+    -PI：使用實際的 ping (帶有 ICMP 封包的) 來進行掃瞄
+    -p ：這個是 port range ，例如 1024-, 80-1023, 30000-60000 等等的使用方式
+[Hosts 位址與範圍]：這個有趣多了，有幾種類似的類型
+    192.168.1.100  ：直接寫入 HOST IP 而已，僅檢查一部；
+    192.168.1.0/24 ：為 C Class 的型態，
+    192.168.*.*　　：嘿嘿！則變為 B Class 的型態了！掃瞄的範圍變廣了！
+    192.168.1.0-50,60-100,103,200 ：這種是變形的主機範圍啦！很好用吧！
+
+# 範例一：使用預設參數掃瞄本機所啟用的 port (只會掃瞄 TCP)
+[root@www ~]# yum install nmap
+[root@www ~]# nmap localhost
+PORT    STATE SERVICE
+22/tcp  open  ssh
+25/tcp  open  smtp
+111/tcp open  rpcbind
+# 在預設的情況下，nmap 僅會掃瞄 TCP 的協定喔！
+```
