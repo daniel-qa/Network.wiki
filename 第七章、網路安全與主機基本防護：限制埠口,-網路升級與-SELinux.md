@@ -80,3 +80,15 @@ Proto Recv-Q Send-Q Local Address       Foreign Address     State
 tcp        0     52 192.168.1.100:22    192.168.1.101:2162  ESTABLISHED
 ```
 從上面的資料來看，我的**本地端伺服器 (Local Address, 192.168.1.100) 目前僅有一條已建立的連線，那就是與 192.168.1.101 那部主機連接的連線，並且連線方線是由對方連接到我主機的 port 22 來取用我伺服器的服務**吶！
+
+* **刪除已建立或在監聽當中的連線：**
+
+如果想要將已經建立，或者是正在監聽當中的網路服務關閉的話，最簡單的方法當然就是找出該連線的 PID， 然後將他 kill 掉即可啊！例如下面的範例：
+```
+[root@www ~]# netstat -tunp
+Active Internet connections (w/o servers)
+Proto Recv-Q Send-Q Local Address    Foreign Address     State       PID/P name
+tcp        0     52 192.168.1.100:22 192.168.1.101:2162  ESTABLISHED 1342/0
+```
+如上面的範例，我們可以找出來該連線是由 sshd 這個程式來啟用的，並且他的 PID 是 1342， 希望你不要心急的用 [killall](https://linux.vbird.org/linux_basic/0440processcontrol.php#killall) 這個指令，否則容易刪錯人 (因為你的主機裡面可能會有多個 sshd 存在)， 應該要使用 [kill](https://linux.vbird.org/linux_basic/0440processcontrol.php#kill) 這個指令才對喔！
+[root@www ~]# kill -9 1342
