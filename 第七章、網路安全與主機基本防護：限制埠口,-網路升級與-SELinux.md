@@ -79,4 +79,4 @@ Active Internet connections (w/o servers)
 Proto Recv-Q Send-Q Local Address       Foreign Address     State
 tcp        0     52 192.168.1.100:22    192.168.1.101:2162  ESTABLISHED
 ```
-從上面的資料來看，我的本地端伺服器 **(Local Address, 192.168.1.100) 目前僅有一條已建立的連線，那就是與 192.168.1.101 那部主機連接的連線，並且連線方線是由對方連接到我主機的 port 22 來取用我伺服器的服務**吶！
+從上面的資料來看，我的**本地端伺服器 (Local Address, 192.168.1.100) 目前僅有一條已建立的連線，那就是與 192.168.1.101 那部主機連接的連線，並且連線方線是由對方連接到我主機的 port 22 來取用我伺服器的服務**吶！
