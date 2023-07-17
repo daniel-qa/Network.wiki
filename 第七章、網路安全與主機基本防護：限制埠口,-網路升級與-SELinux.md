@@ -91,4 +91,6 @@ Proto Recv-Q Send-Q Local Address    Foreign Address     State       PID/P name
 tcp        0     52 192.168.1.100:22 192.168.1.101:2162  ESTABLISHED 1342/0
 ```
 如上面的範例，我們可以找出來該連線是由 sshd 這個程式來啟用的，並且他的 PID 是 1342， 希望你不要心急的用 [killall](https://linux.vbird.org/linux_basic/0440processcontrol.php#killall) 這個指令，否則容易刪錯人 (因為你的主機裡面可能會有多個 sshd 存在)， 應該要使用 [kill](https://linux.vbird.org/linux_basic/0440processcontrol.php#kill) 這個指令才對喔！
+```
 [root@www ~]# kill -9 1342
+```
