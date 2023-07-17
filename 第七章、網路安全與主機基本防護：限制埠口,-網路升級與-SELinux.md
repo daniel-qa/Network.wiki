@@ -143,3 +143,14 @@ PORT    STATE SERVICE
 -sn：僅執行主機發現，不對主機進行端口掃描。
 nmap -sn 192.168.0.0/24
 ```
+
+nmap 的用法很簡單吶！就直接在指令後面接上 IP 或者是主機名稱即可。不過，在**預設的情況下 nmap 僅會幫你分析 TCP 這個通訊協定而已**，像上面這個例子的輸出結果。但優點是順道也將開啟該埠口的服務也列出來了， 真是好！ ^_^！那如果想要**同時分析 TCP/UDP 這兩個常見的通訊協定**呢？可以這樣做：
+```
+# 範例二：同時掃瞄本機的 TCP/UDP 埠口
+[root@www ~]# nmap -sTU localhost
+PORT    STATE SERVICE
+22/tcp  open  ssh
+25/tcp  open  smtp
+111/tcp open  rpcbind
+111/udp open  rpcbind  <==會多出 UDP 的通訊協定埠口！
+```
