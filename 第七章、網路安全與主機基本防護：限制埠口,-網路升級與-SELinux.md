@@ -64,3 +64,11 @@ tcp        0      0 127.0.0.1:25     0.0.0.0:*          LISTEN
 ```
 上面說明了我的主機至少有啟動 port 111, 22, 25 等，而且觀察各連線介面，**可發現 25 為 TCP 埠口，但只針對 lo 內部迴圈測試網路提供服務，網際網路是連不到該埠口的**。至於 port 22 則有提供網際網路的連線功能。
 
+列出已連線的網路連線狀態：
+```
+[root@www ~]# netstat -tun
+Active Internet connections (w/o servers)
+Proto Recv-Q Send-Q Local Address       Foreign Address     State
+tcp        0     52 192.168.1.100:22    192.168.1.101:2162  ESTABLISHED
+```
+從上面的資料來看，我的本地端伺服器 (Local Address, 192.168.1.100) 目前僅有一條已建立的連線，那就是與 192.168.1.101 那部主機連接的連線，並且連線方線是由對方連接到我主機的 port 22 來取用我伺服器的服務吶！
