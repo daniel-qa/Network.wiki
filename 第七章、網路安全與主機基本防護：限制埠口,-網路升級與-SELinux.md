@@ -139,3 +139,7 @@ PORT    STATE SERVICE
 111/tcp open  rpcbind
 # 在預設的情況下，nmap 僅會掃瞄 TCP 的協定喔！
 ```
+```
+-sn：僅執行主機發現，不對主機進行端口掃描。
+namp -sn 192.168.0.0/24
+```
