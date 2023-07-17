@@ -155,3 +155,19 @@ PORT    STATE SERVICE
 111/tcp open  rpcbind
 111/udp open  rpcbind  <==會多出 UDP 的通訊協定埠口！
 ```
+嘿嘿！與前面的範例比較一下，你會發現這次多了幾個 UDP 的埠口，這樣分析好多了！然後， 如果你**想要瞭解一下到底有幾部主機活在你的網路當中**時，則可以這樣做：
+
+```
+# 範例三：透過 ICMP 封包的檢測，分析區網內有幾部主機是啟動的
+[root@www ~]# nmap -sP 192.168.1.0/24
+Starting Nmap 5.21 ( http://nmap.org ) at 2011-07-20 17:05 CST
+Nmap scan report for www.centos.vbird (192.168.1.100)
+Host is up.
+Nmap scan report for 192.168.1.101 <==這三行講的是 192.168.101 的範例！
+Host is up (0.00024s latency).
+MAC Address: 00:1B:FC:58:9A:BB (Asustek Computer) 
+Nmap scan report for 192.168.1.254
+Host is up (0.00026s latency).
+MAC Address: 00:0C:6E:85:D5:69 (Asustek Computer)
+Nmap done: 256 IP addresses (3 hosts up) scanned in 3.81 seconds
+```
