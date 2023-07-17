@@ -52,4 +52,15 @@
 **nmap**：透過網路的偵測軟體輔助，**可偵測非本機上的其他網路主機**，但有違法之虞。
 見他的大頭王！怎麼使用 nmap 會違法？由於 nmap 的功能太強大了，所以很多 cracker 會直接以他來偵測別人的主機，這個時候就可能造成違法啦！只要你使用 nmap 的時候不要去偵測別人的電腦主機，那麼就不會有問題啦！底下我們分別來說一說這兩個寶貝吧！
 
+列出在監聽的網路服務：
+```
+[root@www ~]# netstat -tunl
+ctive Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address    Foreign Address    State
+tcp        0      0 0.0.0.0:111      0.0.0.0:*          LISTEN
+tcp        0      0 0.0.0.0:22       0.0.0.0:*          LISTEN
+tcp        0      0 127.0.0.1:25     0.0.0.0:*          LISTEN
+....(底下省略)....
+```
+上面說明了我的主機至少有啟動 port 111, 22, 25 等，而且觀察各連線介面，可發現 25 為 TCP 埠口，但只針對 lo 內部迴圈測試網路提供服務，網際網路是連不到該埠口的。至於 port 22 則有提供網際網路的連線功能。
 
