@@ -46,4 +46,4 @@ https://hackmd.io/@howkii-studio/learn/https%3A%2F%2Fhackmd.io%2F%40howkii-studi
 
 ### [網路設備](https://github.com/daniel-qa/Network/wiki/%E7%B6%B2%E8%B7%AF%E8%A8%AD%E5%82%99)
 
-> * [路由器]()
+> * [路由器](https://github.com/daniel-qa/Network/wiki/%E8%B7%AF%E7%94%B1%E5%99%A8)
