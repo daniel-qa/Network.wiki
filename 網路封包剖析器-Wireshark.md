@@ -38,3 +38,25 @@ wireshark 啓動後，wireshark 處於**抓包狀態中**。
 說明：數據包列表區中不同的協議使用了不同的顏色區分。協議顏色標識定位在菜單欄 View 
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshark3.jpg?raw=true)
+
+## WireShark 主要分爲這幾個界面
+
+1. Display Filter(顯示過濾器)， 用於設置過濾條件進行數據包列表過濾。菜單路徑：Analyze --> Display Filters。
+
+
+2. Packet List Pane(數據包列表)， 顯示捕獲到的數據包，每個數據包包含編號，時間戳，源地址，目標地址，協議，長度，以及數據包信息。不同協議的數據包使用了不同的顏色區分顯示。
+
+
+3. Packet Details Pane(數據包詳細信息), 在數據包列表中選擇指定數據包，在數據包詳細信息中會顯示數據包的所有詳細信息內容。數據包詳細信息面板是最重要的，用來查看協議中的每一個字段。各行信息分別爲
+
+（1）Frame:   物理層的數據幀概況
+
+（2）Ethernet II: 數據鏈路層以太網幀頭部信息
+
+（3）Internet Protocol Version 4: 互聯網層 IP 包頭部信息
+
+（4）Transmission Control Protocol:  傳輸層 T 的數據段頭部信息，此處是 TCP
+
+（5）Hypertext Transfer Protocol:  應用層的信息，此處是 HTTP 協議
+
+
