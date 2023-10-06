@@ -43,6 +43,7 @@ wireshark 啓動後，wireshark 處於**抓包狀態中**。
 
 1. Display Filter(顯示過濾器)， 用於設置過濾條件進行數據包列表過濾。菜單路徑：Analyze --> Display Filters。
 
+![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshark4.jpg?raw=true)
 
 2. Packet List Pane(數據包列表)， 顯示捕獲到的數據包，每個數據包包含編號，時間戳，源地址，目標地址，協議，長度，以及數據包信息。不同協議的數據包使用了不同的顏色區分顯示。
 
