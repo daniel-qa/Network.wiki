@@ -32,3 +32,6 @@ wireshark 啓動後，wireshark 處於**抓包狀態中**。
 表示**只顯示 ICPM 協議且源主機 IP 或者目的主機 IP 爲 119.75.217.26 的數據包**。
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshark2.jpg?raw=true)
+
+
+說明：數據包列表區中不同的協議使用了不同的顏色區分。協議顏色標識定位在菜單欄 View 
