@@ -81,3 +81,7 @@ wireshar 工具中**自帶了兩種類型的過濾器**，學會使用這兩種�
 如何使用？可以在抓取數據包前設置如下。
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshark8.jpg?raw=true)
+
+**ip host 60.207.246.216 and icmp** 
+
+表示只捕獲主機 IP 爲 60.207.246.216 的 ICMP 數據包。獲取結果如下：
