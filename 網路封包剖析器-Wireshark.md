@@ -77,3 +77,7 @@ wireshar 工具中**自帶了兩種類型的過濾器**，學會使用這兩種�
 用於在**抓取數據包前設置**。
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshark7.jpg?raw=true)
+
+如何使用？可以在抓取數據包前設置如下。
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshark8.jpg?raw=true)
