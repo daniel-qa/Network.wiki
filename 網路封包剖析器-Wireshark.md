@@ -95,5 +95,6 @@ wireshar 工具中**自帶了兩種類型的過濾器**，學會使用這兩種�
 
 執行 ping www.huawei.com 獲取的數據包列表如下
 
+![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshark10.jpg?raw=true)
 
 p.s 過濾網址: dns.qry.name == "example.com"
