@@ -16,6 +16,8 @@ https://www.readfog.com/a/1651887414906556416
 
   點擊 Start。啓動抓包。
 
+![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshark1.jpg?raw=true)
+
 wireshark 啓動後，wireshark 處於**抓包狀態中**。
 
 
@@ -28,3 +30,5 @@ wireshark 啓動後，wireshark 處於**抓包狀態中**。
 **ip.addr == 119.75.217.26 and icmp** 
 
 表示**只顯示 ICPM 協議且源主機 IP 或者目的主機 IP 爲 119.75.217.26 的數據包**。
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshark2.jpg?raw=true)
