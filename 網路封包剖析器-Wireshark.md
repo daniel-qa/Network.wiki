@@ -62,3 +62,17 @@ wireshark 啓動後，wireshark 處於**抓包狀態中**。
 
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshark6.jpg?raw=true)
+
+
+### Wireshark 過濾器設置
+
+初學者使用 wireshark 時，將會得到大量的冗餘數據包列表，以至於很難找到自己自己抓取的數據包部分。
+
+wireshar 工具中**自帶了兩種類型的過濾器**，學會使用這兩種過濾器會幫助我們在大量的數據中迅速找到我們需要的信息。
+
+（1）**抓包過濾器**
+
+捕獲過濾器的菜單欄路徑爲 **Capture --> Capture Filters**。
+
+用於在**抓取數據包前設置**。
+
