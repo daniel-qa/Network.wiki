@@ -61,3 +61,4 @@ wireshark 啓動後，wireshark 處於**抓包狀態中**。
 （5）Hypertext Transfer Protocol:  應用層的信息，此處是 HTTP 協議
 
 
+![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshark6.jpg?raw=true)
