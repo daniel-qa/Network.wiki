@@ -36,3 +36,5 @@ wireshark 啓動後，wireshark 處於**抓包狀態中**。
 ### Wireshakr 抓包界面
 
 說明：數據包列表區中不同的協議使用了不同的顏色區分。協議顏色標識定位在菜單欄 View 
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshark3.jpg?raw=true)
