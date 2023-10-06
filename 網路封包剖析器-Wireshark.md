@@ -16,4 +16,4 @@ https://www.readfog.com/a/1651887414906556416
 
   點擊 Start。啓動抓包。
 
-wireshark 啓動後，wireshark 處於抓包狀態中。
+wireshark 啓動後，wireshark 處於**抓包狀態中**。
