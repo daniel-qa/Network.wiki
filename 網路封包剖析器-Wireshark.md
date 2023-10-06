@@ -97,4 +97,8 @@ wireshar 工具中**自帶了兩種類型的過濾器**，學會使用這兩種�
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshark10.jpg?raw=true)
 
+觀察上述獲取的數據包列表，含有大量的無效數據。這時可以通過設置顯示器過濾條件進行提取分析信息。
+
+**ip.addr == 211.162.2.183 and icmp**。並進行過濾。
+
 p.s 過濾網址: dns.qry.name == "example.com"
