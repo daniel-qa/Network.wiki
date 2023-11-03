@@ -4,6 +4,9 @@
 
  [Cisco Networking Academy](https://www.netacad.com/zh-hans)
 
+Juniper 學習和認證中心（Juniper Learning and Certification Center）：Juniper 網絡也提供免費和付費課程，專注於其設備和技術。
+
+Coursera：Coursera 提供了各種網絡和網絡安全相關的課程，由不同大學和機構提供。您可以瀏覽課程，找到適合您需求的。
 
 ***
 
