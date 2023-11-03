@@ -8,6 +8,8 @@ Juniper 學習和認證中心（Juniper Learning and Certification Center）：J
 
 Coursera：Coursera 提供了各種網絡和網絡安全相關的課程，由不同大學和機構提供。您可以瀏覽課程，找到適合您需求的。
 
+https://www.coursera.org/?utm_campaign=4900736&utm_content=b2c&utm_medium=partners&utm_source=impact
+
 ***
 
 * 鳥哥的伺服器篇 [#](https://linux.vbird.org/linux_server/centos6/0120intranet.php)
