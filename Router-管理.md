@@ -15,6 +15,15 @@
 
 ### 專業名詞
 
+
+* **WINS（Windows Internet Name Service）服务器**：
+WINS是Microsoft Windows操作系统中用于解析NetBIOS名称的服务。
+它的作用是将NetBIOS名称转换为IP地址，以便在Windows网络中进行通信。NetBIOS名称通常用于本地网络中的计算机和共享资源之间的通信。
+WINS服务器维护了NetBIOS名称到IP地址的映射表，以支持Windows计算机之间的名称解析。
+
+在现代网络中，DNS已成为主要的名称解析协议，用于解析互联网上的域名。WINS通常用于旧版的Windows网络，而在现代网络中，通常不再需要它。如果您正在管理一个较新的网络或使用Windows操作系统的较新版本，主要的关注点应该是配置和维护DNS服务器，以确保域名解析正常工作。
+
+
 * **Multihoming**
 
 內送流量備援容錯機制(Multihoming)，亦作多重主目錄，是[網際網路連線](https://zh.wikipedia.org/w/index.php?title=%E4%BA%92%E8%81%AF%E7%B6%B2%E9%80%A3%E7%B7%9A&action=edit&redlink=1)的一種[容錯機制](https://zh.wikipedia.org/w/index.php?title=%E5%AE%B9%E9%8C%AF%E6%A9%9F%E5%88%B6&action=edit&redlink=1)，用以提高[IP](https://zh.wikipedia.org/wiki/%E7%BD%91%E9%99%85%E5%8D%8F%E8%AE%AE)網路上對網際網路連線的可靠度。這個機制一般只用在客戶端，而不會用在[網際網路供應商](https://zh.wikipedia.org/wiki/%E4%BA%92%E8%81%AF%E7%B6%B2%E4%BE%9B%E6%87%89%E5%95%86)(ISP)，
