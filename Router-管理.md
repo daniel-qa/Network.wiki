@@ -29,7 +29,7 @@
 ### 專業名詞
 
 
-* [Routing]()
+* [Routing](https://github.com/daniel-qa/Network/wiki/Routing)
 
 * **WINS（Windows Internet Name Service）服务器**：
 
