@@ -29,6 +29,8 @@
 ### 專業名詞
 
 
+* [Routing]()
+
 * **WINS（Windows Internet Name Service）服务器**：
 
 **WINS 是 Microsoft Windows操作系统中用于 解析NetBIOS名称的服务**。
