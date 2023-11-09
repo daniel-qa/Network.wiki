@@ -6,7 +6,7 @@
 
 1. **NAT / 路由** : 讓內網電腦的 IP 透過管制條例 **NAT 成外部網路介面位址**、以本身位址連上網際網路。
 
-2. [透通橋接模式(Transparent Bridge Mode)](https://github.com/daniel-qa/Network/wiki/%E9%80%8F%E9%80%9A%E6%A9%8B%E6%8E%A5%E6%A8%A1%E5%BC%8F(Transparent-Bridge-Mode)) : 允許內網電腦根據所採用的閘道位址，透過管制條例以本身 IP 位址，和位於特定網路介面的設備溝通，透明桥接模式可以在网络设备之间建立一个透明的桥接连接，使设备可以自由通信，并提高网络的安全性和可靠性。
+2. [透通橋接模式(Transparent Bridge Mode)](https://github.com/daniel-qa/Network/wiki/%E9%80%8F%E9%80%9A%E6%A9%8B%E6%8E%A5%E6%A8%A1%E5%BC%8F(Transparent-Bridge-Mode)) : 允許內網電腦根據所採用的閘道位址，**透過管制條例以本身 IP 位址，和位於特定網路介面的設備溝通，透明桥接模式可以在网络设备之间建立一个透明的桥接连接**，使设备可以自由通信，并提高网络的安全性和可靠性。
 
   
 
