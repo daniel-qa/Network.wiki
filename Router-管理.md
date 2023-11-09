@@ -27,6 +27,7 @@
 
 ### 專業名詞
 
+* [IPv4預設閘道（Default Gateway）]()通常是網路上的路由器或交換機，它用來將本地網路中的數據傳送到其他網路或互聯網上。預設閘道的IP地址通常是本地網路中一個具有路由功能的設備的IP地址。如果你使用路由器，它的IP地址很可能就是你的預設閘道。
 
 * [Routing](https://github.com/daniel-qa/Network/wiki/Routing)
 
