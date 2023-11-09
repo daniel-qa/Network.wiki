@@ -1,5 +1,4 @@
-* IPv4預設閘道（Default Gateway）
-
+### IPv4預設閘道（Default Gateway）
 
 IPv4預設閘道（Default Gateway）通常是網路上的路由器或交換機，它用來將本地網路中的數據傳送到其他網路或互聯網上。
 
