@@ -10,7 +10,7 @@
 
 3. **[透通路由模式(Transparent Routing)](https://github.com/daniel-qa/Network/wiki/%E9%80%8F%E9%80%9A%E8%B7%AF%E7%94%B1%E6%A8%A1%E5%BC%8F(Transparent-Routing))** : 以本身 IP 位址連上網際網路。
 
-> 以有沒有改變IP位置，和真實IP位置能到達的裝置作辯別。
+> 用改變IP位置(NAT)，和真實IP位置能到達的裝置(網路介面)，及直接使用IP位置作區分。
 
 
 
