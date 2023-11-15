@@ -17,7 +17,7 @@
 
 
 ### 專業名詞
-
+* [Class C]()
 * [IPv4預設閘道（Default Gateway）](https://github.com/daniel-qa/Network/wiki/IPv4%E9%A0%90%E8%A8%AD%E9%96%98%E9%81%93%EF%BC%88Default-Gateway%EF%BC%89)
 
 * [Routing](https://github.com/daniel-qa/Network/wiki/Routing)
