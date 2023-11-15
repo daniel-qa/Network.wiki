@@ -13,15 +13,6 @@
 > 用改變IP位置(NAT)，和真實IP位置能到達的裝置(網路介面)，及直接使用IP位置作區分。
 
 
-
-
-
-
-
-
-
-
-
 ***
 
 
@@ -31,16 +22,8 @@
 
 * [Routing](https://github.com/daniel-qa/Network/wiki/Routing)
 
-* **WINS（Windows Internet Name Service）服务器**：
-```
-WINS 是 Microsoft Windows操作系统中用于 解析NetBIOS名称的服务。
+* [**WINS（Windows Internet Name Service）服务器**](https://github.com/daniel-qa/Network/wiki/WINS%EF%BC%88Windows-Internet-Name-Service%EF%BC%89%E6%9C%8D%E5%8A%A1%E5%99%A8)：
 
-它的作用是将NetBIOS名称转换为IP地址，以便在Windows网络中进行通信。
-
-NetBIOS名称通常用于本地网络中的计算机和共享资源之间的通信。
-
-DNS已成为主要的名称解析协议。WINS通常用于旧版的Windows网络，而在现代网络中，通常不再需要它。
-```
 * **NTP**
 ```
  是网络时间协议（Network Time Protocol）的缩写，用于同步网络内计算机和设备的时钟。NTP 的默认端口是 UDP 端口 123。
