@@ -41,6 +41,10 @@ NetBIOS名称通常用于本地网络中的计算机和共享资源之间的通�
 
 DNS已成为主要的名称解析协议。WINS通常用于旧版的Windows网络，而在现代网络中，通常不再需要它。
 
+* NTP
+```
+ 是网络时间协议（Network Time Protocol）的缩写，用于同步网络内计算机和设备的时钟。NTP 的默认端口是 UDP 端口 123。
+```
 
 * **Multihoming**
 
