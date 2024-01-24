@@ -27,7 +27,7 @@ OSI 模型的七個抽象層從頂部到底部可定義如下：
 
 ![](https://cf-assets.www.cloudflare.com/slt3lc6tev37/19L86neKKT8srUkOSe4rf7/ff4c91c94a1790651df7b48433913f59/osi_model_presentation_layer_6.png)
 
-該層主要負責準備資料以供應用程式層使用；換言之，第 6 層可使資料呈現給需要消費的應用程式。呈現層負責轉譯、[加密](https://www.cloudflare.com/learning/ssl/what-is-encryption/)和壓縮資料。
+**該層主要負責準備資料以供應用程式層使用**；換言之，第 6 層可使資料呈現給需要消費的應用程式。呈現層負責轉譯、[加密](https://www.cloudflare.com/learning/ssl/what-is-encryption/)和壓縮資料。
 
 兩個通訊裝置在通訊時可能使用不同的編碼方式，因此第 6 層負責將傳入資料轉譯至接收裝置的應用程式層能夠理解的語法。
 
