@@ -77,3 +77,19 @@ TCP 與 IP 結合使用，以維持傳送方和目標之間的連接，並確保
 由於 IPv4 中可能地址總數的大小限制，人們開發了一種更新的通訊協定。
 這種更新的通訊協定被稱為 IPv6，其提供更多可用的位址，並越來越多地得到應用。
 ```
+
+### Network-layer [#](https://www.cloudflare.com/zh-tw/learning/network-layer/what-is-the-network-layer/)
+
+```
+什麼是網路層？
+
+網路到網路的連接使網際網路成爲可能。「網路層」是互聯網通信過程的一部分，這是連接發生的地方，通過在不同網路之間來回發送資料包來進行通信。
+
+```
+
+### OSI [#](https://www.cloudflare.com/zh-tw/learning/ddos/glossary/open-systems-interconnection-model-osi/)
+
+```
+什麼是 OSI 模型？
+
+```
