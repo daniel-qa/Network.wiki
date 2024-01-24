@@ -88,7 +88,7 @@ TCP 與 IP 結合使用，以維持傳送方和目標之間的連接，並確保
 
 ```
 
-### OSI [#](https://www.cloudflare.com/zh-tw/learning/ddos/glossary/open-systems-interconnection-model-osi/)
+### [OSI](https://github.com/daniel-qa/Network/wiki/%E4%BB%80%E9%BA%BC%E6%98%AF-OSI-%E6%A8%A1%E5%9E%8B%EF%BC%9F) [#](https://www.cloudflare.com/zh-tw/learning/ddos/glossary/open-systems-interconnection-model-osi/)
 
 
 什麼是 OSI 模型？
