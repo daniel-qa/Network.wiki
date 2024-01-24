@@ -49,10 +49,8 @@ ICMP 是無連線的通訊協定， 並不使用 TCP 或 UDP 之類的傳輸通�
 
 [網際網路通訊協定 (IP)](https://www.cloudflare.com/learning/network-layer/internet-protocol/) 是網際網路的**位址系統，具有將資訊[封包](https://www.cloudflare.com/learning/network-layer/what-is-a-packet/)從源裝置傳送到目標裝置的核心功能**。
 
-IP 是（Internet Protocol）縮寫。
-
 ```
-IP 是建立網路連線的主要方式，它奠定了網際網路的基礎。
+IP 是建立網路連線的主要方式，它奠定了網際網路的基礎。（Internet Protocol）
 
 IP 不處理封包排序或錯誤檢查。
 這種功能需要另一種通訊協定，通常是傳輸控制通訊協定 (TCP)。
