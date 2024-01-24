@@ -22,3 +22,15 @@ OSI 模型的七個抽象層從頂部到底部可定義如下：
 這是唯一一個直接與來自使用者的資料進行互動的層。軟體應用程式類似於網頁瀏覽器，電子郵件用戶端依靠此應用程式層初始化通訊。但應該明確的是，用戶端軟體應用程式不是應用程式層的一部分；相反，應用程式層負責通訊協定和資料操作，軟體依靠這些來為使用者呈現有意義的資料。
 
 應用程式層通訊協定包括 [HTTP](https://www.cloudflare.com/learning/ddos/glossary/hypertext-transfer-protocol-http/) 及 [SMTP](https://www.cloudflare.com/learning/email-security/what-is-smtp/)（簡易郵件傳輸通訊協定是支援[電子郵件](https://www.cloudflare.com/learning/email-security/what-is-email/)通訊的通訊協定之一）。
+
+6. 呈現層
+
+![](https://cf-assets.www.cloudflare.com/slt3lc6tev37/19L86neKKT8srUkOSe4rf7/ff4c91c94a1790651df7b48433913f59/osi_model_presentation_layer_6.png)
+
+該層主要負責準備資料以供應用程式層使用；換言之，第 6 層可使資料呈現給需要消費的應用程式。呈現層負責轉譯、[加密](https://www.cloudflare.com/learning/ssl/what-is-encryption/)和壓縮資料。
+
+兩個通訊裝置在通訊時可能使用不同的編碼方式，因此第 6 層負責將傳入資料轉譯至接收裝置的應用程式層能夠理解的語法。
+
+如果裝置透過加密連線進行通訊，第 6 層將負責在傳送者終端新增加密以及在接受者終端解碼，以便它能呈現帶有未加密、可讀取資料的應用程式層。
+
+最後，呈現層也負責壓縮其從應用程式層接收到的資料，然後將其傳送至第 5 層。這可將傳輸的資料量降到最低，協助改善通訊速度和效率。
