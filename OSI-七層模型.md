@@ -32,8 +32,7 @@
 总的来说，**端口的概念和使用是在应用层中定义和实现的，属于OSI模型的第七层**。
 
 
-### ICMP
-ICMP：[網際網路控制訊息通訊協定 (ICMP)](https://www.cloudflare.com/learning/ddos/glossary/internet-control-message-protocol-icmp/) 
+### ICMP [#](https://www.cloudflare.com/learning/ddos/glossary/internet-control-message-protocol-icmp/)
 
 ```
 ICMP會處理錯誤報告和測試。
