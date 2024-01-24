@@ -90,9 +90,10 @@ TCP 與 IP 結合使用，以維持傳送方和目標之間的連接，並確保
 
 ### OSI [#](https://www.cloudflare.com/zh-tw/learning/ddos/glossary/open-systems-interconnection-model-osi/)
 
-```
+
 什麼是 OSI 模型？
-開放式系統互相連線 (OSI) 模型是由國際阻止為實現標準化而建立的一種概念模型，它能使各種通訊系統使用標準[通訊協定](https://www.cloudflare.com/learning/network-layer/what-is-a-protocol/)進行通訊。通俗來說，OSI 為不同的電腦系統建立了一個能夠互相通訊的標準。
+
+開放式系統互相連線 (OSI) 模型是由國際阻止為實現標準化而建立的一種概念模型，
+它能使各種通訊系統使用標準[通訊協定](https://www.cloudflare.com/learning/network-layer/what-is-a-protocol/)進行通訊。通俗來說，OSI 為不同的電腦系統建立了一個能夠互相通訊的標準。
 
 我們可以將 OSI 模型視為電腦網路的一種通用語言。它建立在將通訊系統拆分為七個抽象層這一概念的基礎之上，每一層都堆疊在最後一層之上。
-```
