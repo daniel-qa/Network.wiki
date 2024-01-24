@@ -77,4 +77,4 @@ OSI 模型的七個抽象層從頂部到底部可定義如下：
 
 ![](https://cf-assets.www.cloudflare.com/slt3lc6tev37/1HQ1W5P4XAinIdM37DTu4U/900ccdceda346baf03ce8b9f977d2974/osi_model_physical_layer_1.png)
 
-該層包括資料傳輸中涉及的實體設備，例如纜線和[開關](https://www.cloudflare.com/learning/network-layer/what-is-a-network-switch/)。該層還可使資料轉換為位元流，即由 1 和 0 組成的字串。兩個裝置的實體層還必須在訊號慣例上取得一致意見，以便 1 能與兩個裝置上的 0 區分開來。
+**該層包括資料傳輸中涉及的實體設備，例如纜線和[開關](https://www.cloudflare.com/learning/network-layer/what-is-a-network-switch/)。該層還可使資料轉換為位元流，即由 1 和 0 組成的字串**。兩個裝置的實體層還必須在訊號慣例上取得一致意見，以便 1 能與兩個裝置上的 0 區分開來。
