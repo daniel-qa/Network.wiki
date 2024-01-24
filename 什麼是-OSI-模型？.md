@@ -15,7 +15,7 @@ OSI 模型的每一層均處理特定作業，並與其上下的層進行通訊�
 
 OSI 模型的七個抽象層從頂部到底部可定義如下：
 
-7. 應用程式層
+## 7. 應用程式層
 
 ![](https://cf-assets.www.cloudflare.com/slt3lc6tev37/2rcDKpr4WLqoyAZ7GDKkyJ/7cab96402de7ac5465b86e617da3da4e/osi_model_application_layer_7.png)
 
@@ -23,7 +23,7 @@ OSI 模型的七個抽象層從頂部到底部可定義如下：
 
 應用程式層通訊協定包括 [HTTP](https://www.cloudflare.com/learning/ddos/glossary/hypertext-transfer-protocol-http/) 及 [SMTP](https://www.cloudflare.com/learning/email-security/what-is-smtp/)（簡易郵件傳輸通訊協定是支援[電子郵件](https://www.cloudflare.com/learning/email-security/what-is-email/)通訊的通訊協定之一）。
 
-6. 呈現層
+## 6. 呈現層
 
 ![](https://cf-assets.www.cloudflare.com/slt3lc6tev37/19L86neKKT8srUkOSe4rf7/ff4c91c94a1790651df7b48433913f59/osi_model_presentation_layer_6.png)
 
