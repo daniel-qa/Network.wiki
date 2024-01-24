@@ -47,7 +47,12 @@ ICMP 是無連線的通訊協定， 並不使用 TCP 或 UDP 之類的傳輸通�
 ```
 什麼是 IP 和 TCP？
 
-[網際網路通訊協定 (IP)](https://www.cloudflare.com/learning/network-layer/internet-protocol/) 是網際網路的位址系統，具有將資訊[封包](https://www.cloudflare.com/learning/network-layer/what-is-a-packet/)從源裝置傳送到目標裝置的核心功能。IP 是建立網路連線的主要方式，它奠定了網際網路的基礎。IP 不處理封包排序或錯誤檢查。這種功能需要另一種通訊協定，通常是傳輸控制通訊協定 (TCP)。
+[網際網路通訊協定 (IP)](https://www.cloudflare.com/learning/network-layer/internet-protocol/) 是網際網路的位址系統，具有將資訊[封包](https://www.cloudflare.com/learning/network-layer/what-is-a-packet/)從源裝置傳送到目標裝置的核心功能。
+
+IP 是建立網路連線的主要方式，它奠定了網際網路的基礎。
+
+IP 不處理封包排序或錯誤檢查。
+這種功能需要另一種通訊協定，通常是傳輸控制通訊協定 (TCP)。
 
 TCP / IP 關係類似於通過郵件向某人傳送寫在拼圖上的訊息。寫好訊息后，拼圖被拆分成碎片。然後，每片碎片都可以通過不同的郵政路線運送，部分路線比其他需要更長時間。當拼圖碎片經過不同路線到達後，它們的順序可能是錯誤的。IP 確保碎片到達它們的目的地位址。TCP 可以被認爲是另一邊的拼圖組裝者，可將拼圖按正確的順序組裝在一起，要求重新傳送缺失的碎片，並讓傳送者知道拼圖已經收到。TCP 在第一塊拼圖碎片傳送之前到最後一塊拼圖傳送之後保持與傳送方的連接。
 
