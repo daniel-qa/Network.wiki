@@ -57,6 +57,10 @@ OSI 模型的七個抽象層從頂部到底部可定義如下：
 
 ![](https://cf-assets.www.cloudflare.com/slt3lc6tev37/3g2Hv0frHsql5SFauJL5EG/d8cede7b6a780e63413bd86de9eee7f9/osi_model_network_layer_3.png)
 
-[網路層](https://www.cloudflare.com/learning/network-layer/what-is-the-network-layer/)負責促成兩個不同網路之間的資料傳輸。如果兩個裝置的通訊在同一個網路上，將無需網路層。網路層在傳送者的裝置中將傳輸層中的區段分解為較小的單元（又稱[封包](https://www.cloudflare.com/learning/network-layer/what-is-a-packet/)），並在接收裝置中重組這些封包。網路層還能為資料尋找達到其目的地的最佳實體路徑；這又稱[路由傳送](https://www.cloudflare.com/learning/network-layer/what-is-routing/)。
+**[網路層](https://www.cloudflare.com/learning/network-layer/what-is-the-network-layer/)負責促成兩個不同網路之間的資料傳輸。**
+
+**如果兩個裝置的通訊在同一個網路上，將無需網路層**。
+
+**網路層在傳送者的裝置中將傳輸層中的區段分解為較小的單元（又稱[封包](https://www.cloudflare.com/learning/network-layer/what-is-a-packet/)），並在接收裝置中重組這些封包。網路層還能為資料尋找達到其目的地的最佳實體路徑；這又稱[路由傳送](https://www.cloudflare.com/learning/network-layer/what-is-routing/)**。
 
 網路層通訊協定包括 IP、網 [際網路控制訊息通訊協定 (ICMP)](https://www.cloudflare.com/learning/ddos/glossary/internet-control-message-protocol-icmp/)、網 [際網路群組訊息通訊協定 (IGMP)](https://www.cloudflare.com/learning/network-layer/what-is-igmp/)和 [IPsec](https://www.cloudflare.com/learning/network-layer/what-is-ipsec/) 套件。
