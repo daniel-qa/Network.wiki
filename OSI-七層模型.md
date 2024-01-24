@@ -33,7 +33,11 @@
 
 
 ### ICMP
-```
+ICMP：[網際網路控制訊息通訊協定 (ICMP)](https://www.cloudflare.com/learning/ddos/glossary/internet-control-message-protocol-icmp/) 會處理錯誤報告和測試。ICMP 
 
+ICMP：網際網路控制訊息通訊協定 (ICMP) 會處理錯誤報告和測試。
 
+ICMP 是無連線的通訊協定， 並不使用 TCP 或 UDP 之類的傳輸通訊協定。
+相反，ICMP 封包是僅透過 IP 傳送的。開發人員和網路工程師使用 ICMP 執行 ping 和 traceroute 功能。
+一般而言，一次只需要傳送一個 ICMP 封包。
 ```
