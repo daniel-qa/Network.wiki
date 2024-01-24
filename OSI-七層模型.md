@@ -79,7 +79,7 @@ TCP 與 IP 結合使用，以維持傳送方和目標之間的連接，並確保
 由於 IPv4 中可能地址總數的大小限制，人們開發了一種更新的通訊協定。
 這種更新的通訊協定被稱為 IPv6，其提供更多可用的位址，並越來越多地得到應用。
 ```
-### UDP/IP [#](https://www.cloudflare.com/zh-tw/learning/ddos/glossary/user-datagram-protocol-udp/)
+### [UDP/IP](https://github.com/daniel-qa/Network/wiki/%E4%BB%80%E9%BA%BC%E6%98%AF%E4%BD%BF%E7%94%A8%E8%80%85%E8%B3%87%E6%96%99%E5%8C%85%E9%80%9A%E8%A8%8A%E5%8D%94%E5%AE%9A-(UDP-IP)%EF%BC%9F) [#](https://www.cloudflare.com/zh-tw/learning/ddos/glossary/user-datagram-protocol-udp/)
 
 
 
