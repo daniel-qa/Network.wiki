@@ -64,3 +64,9 @@ OSI 模型的七個抽象層從頂部到底部可定義如下：
 **網路層在傳送者的裝置中將傳輸層中的區段分解為較小的單元（又稱[封包](https://www.cloudflare.com/learning/network-layer/what-is-a-packet/)），並在接收裝置中重組這些封包。網路層還能為資料尋找達到其目的地的最佳實體路徑；這又稱[路由傳送](https://www.cloudflare.com/learning/network-layer/what-is-routing/)**。
 
 網路層通訊協定包括 IP、網 [際網路控制訊息通訊協定 (ICMP)](https://www.cloudflare.com/learning/ddos/glossary/internet-control-message-protocol-icmp/)、網 [際網路群組訊息通訊協定 (IGMP)](https://www.cloudflare.com/learning/network-layer/what-is-igmp/)和 [IPsec](https://www.cloudflare.com/learning/network-layer/what-is-ipsec/) 套件。
+
+## 2. 資料連結層
+
+![](https://cf-assets.www.cloudflare.com/slt3lc6tev37/3TLHavXiotb9ayyZFKECf3/9456d1c431cd71ceea7f4b407f076f11/data_link_layer_osi_model.png)
+
+資料連結層與網路層極為相似，只是資料連結層可促成同一網路上的兩個裝置之間的資料傳輸。資料連結層從網路層中獲取封包，並將其分解為更小的部分（又稱框架）。與網路層類似，資料連結層也負責內部網路通訊中的流量控制和錯誤控制（傳輸層僅執行網際網路通訊的控制和錯誤控制）。
