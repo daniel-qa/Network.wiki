@@ -86,4 +86,4 @@ TCP 與 IP 結合使用，以維持傳送方和目標之間的連接，並確保
 
 ### [Network-layer](https://github.com/daniel-qa/Network/wiki/Network%E2%80%90layer) [#](https://www.cloudflare.com/zh-tw/learning/network-layer/what-is-the-network-layer/)
 
-### [路由]() [#](https://www.cloudflare.com/zh-tw/learning/network-layer/what-is-routing/)
+### [路由](https://github.com/daniel-qa/Network/wiki/%E8%B7%AF%E7%94%B1) [#](https://www.cloudflare.com/zh-tw/learning/network-layer/what-is-routing/)
