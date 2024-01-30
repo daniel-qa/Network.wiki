@@ -3,7 +3,7 @@
 ### [Router 管理](https://github.com/daniel-qa/Network/wiki/Router-%E7%AE%A1%E7%90%86)
 
 > - [分配IP位置](https://github.com/daniel-qa/Network/wiki/%E5%88%86%E9%85%8DIP%E4%BD%8D%E7%BD%AE)
-> - [取得公用IP的方式]()
+> - [取得公用IP的方式](https://github.com/daniel-qa/Network/wiki/%E5%8F%96%E5%BE%97%E5%85%AC%E7%94%A8IP%E7%9A%84%E6%96%B9%E5%BC%8F)
 
 * 線上資源
 
