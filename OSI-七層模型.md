@@ -1,5 +1,8 @@
 ![What is OSI Model](https://github.com/daniel-qa/Network/blob/main/OSI%20Model/What%20is%20OSI%20Model.jpg?raw=true)
 
+
+![](https://raw.githubusercontent.com/daniel-qa/Network/dcb8645f8fefc035528333bd0a573d2a69136338/PIC/osi-model-7-layers.svg)
+
 ### [OSI](https://github.com/daniel-qa/Network/wiki/%E4%BB%80%E9%BA%BC%E6%98%AF-OSI-%E6%A8%A1%E5%9E%8B%EF%BC%9F) [#](https://www.cloudflare.com/zh-tw/learning/ddos/glossary/open-systems-interconnection-model-osi/)
 
 
