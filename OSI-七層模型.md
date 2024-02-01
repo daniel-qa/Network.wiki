@@ -2,7 +2,9 @@
 
 ![What is OSI Model](https://github.com/daniel-qa/Network/blob/main/OSI%20Model/What%20is%20OSI%20Model.jpg?raw=true)
 
-* [OSI參考圖片](https://github.com/daniel-qa/Network/wiki/%E4%BB%80%E9%BA%BC%E6%98%AF-OSI-%E6%A8%A1%E5%9E%8B%EF%BC%9F) [#](https://www.cloudflare.com/zh-tw/learning/ddos/glossary/open-systems-interconnection-model-osi/)
+* [OSI參考圖片](https://github.com/daniel-qa/Network/raw/main/OSI%20Model/What%20is%20OSI%20Model.jpg?raw=true)(https://github.com/daniel-qa/Network/wiki/%E4%BB%80%E9%BA%BC%E6%98%AF-OSI-%E6%A8%A1%E5%9E%8B%EF%BC%9F) 
+
+**OSI model** [#](https://www.cloudflare.com/zh-tw/learning/ddos/glossary/open-systems-interconnection-model-osi/)
 
 
 * 数据报（datagram）:
