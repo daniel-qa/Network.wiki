@@ -6,7 +6,7 @@ Class D (Mulitcasting使用) & Class E (Research研究使用)
 實務上應該不會用到，這邊就先不提及)
 ```
 
-* 一般IP位址是由 **Network ID (N)+ Hosts ID(H)**所組成
+* 一般IP位址是由 **Network ID** (N)+ **Hosts ID**(H)所組成
 ```
 Class A (0 - 127) N.H.H.H
 
