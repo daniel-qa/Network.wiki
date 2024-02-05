@@ -1,6 +1,6 @@
 # 取得公用IP的方式
 
-* **host**
+* **host 指令**
 ```
 host www.google.com
 ```
