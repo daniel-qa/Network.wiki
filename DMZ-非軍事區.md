@@ -47,7 +47,10 @@ DMZ中的伺服器本身就是要給外界提供服務的，所以[外網](https
 
 ## DMZ安全規則制定
 
-安全規則集是安全策略的技術實現，一個可靠、高效的安全規則集是實現一個成功、安全的[防火牆](https://www.newton.com.tw/wiki/%E9%98%B2%E7%81%AB%E7%89%86)的非常關鍵的一步。如果防火牆規則集配置錯誤，再好的防火牆也只是擺設。在建立規則集時必須注意規則次序，因為防火牆大多以順序方式檢查信息包，同樣的規則，以不同的次序放置，可能會完全改變防火牆的運轉情況。如果信息包經過每一條規則而沒有發現匹配，這個信息包便會被拒絕。一般來說，通常的順序是，較特殊的規則在前，較普通的規則在後，防止在找到一個特殊規則之前一個普通規則便被匹配，避免防火牆被配置錯誤。
+安全規則集是安全策略的技術實現，一個可靠、高效的安全規則集是實現一個成功、安全的[防火牆](https://www.newton.com.tw/wiki/%E9%98%B2%E7%81%AB%E7%89%86)的非常關鍵的一步。如果防火牆規則集配置錯誤，再好的防火牆也只是擺設。
+
+**在建立規則集時必須注意規則次序，因為防火牆大多以順序方式檢查信息包，同樣的規則，以不同的次序放置，可能會完全改變防火牆的運轉情況。如果信息包經過每一條規則而沒有發現匹配，這個信息包便會被拒絕。一般來說，通常的順序是，較特殊的規則在前，較普通的規則在後，防止在找到一個特殊規則之前一個普通規則便被匹配，避免防火牆被配置錯誤**。
+
 DMZ安全規則指定了非軍事區內的某一[主機](https://www.newton.com.tw/wiki/%E4%B8%BB%E6%A9%9F)（IP位址）對應的[安全策略](https://www.newton.com.tw/wiki/%E5%AE%89%E5%85%A8%E7%AD%96%E7%95%A5)。由於DMZ區內放置的伺服器主機將提供公共服務，其地址是公開的，可以被外部網的用戶訪問，所以正確設定DMZ區安全規則對保證網路安全是十分重要的。
 FireWall可以根據[數據包](https://www.newton.com.tw/wiki/%E6%95%B8%E6%93%9A%E5%8C%85)的地址、協定和連線埠進行[訪問控制](https://www.newton.com.tw/wiki/%E8%A8%AA%E5%95%8F%E6%8E%A7%E5%88%B6)。它將每個連線作為一個數據流，通過規則表與連線表共同配合，對網路連線和會話的當前狀態進行分析和監控。其用於過濾和監控的[IP](https://www.newton.com.tw/wiki/IP/224599)包信息主要有：源IP位址、目的IP位址、協定類型（IP、[ICMP](https://www.newton.com.tw/wiki/ICMP)、[TCP](https://www.newton.com.tw/wiki/TCP/33012)、[UDP](https://www.newton.com.tw/wiki/UDP)）、源TCP/UDP連線埠、目的TCP/UDP連線埠、ICMP[報文](https://www.newton.com.tw/wiki/%E5%A0%B1%E6%96%87)類型域和代碼域、碎片包和其他標誌位（如[SYN](https://www.newton.com.tw/wiki/SYN)、[ACK](https://www.newton.com.tw/wiki/ACK)位）等。
 為了讓DMZ區的套用伺服器能與[區域網路](https://www.newton.com.tw/wiki/%E5%8D%80%E5%9F%9F%E7%B6%B2%E8%B7%AF)中DB伺服器（服務連線埠4004、使用[TCP](https://www.newton.com.tw/wiki/TCP/33012)協定）通信，需增加DMZ區安全規則， 這樣一個基於DMZ的安全套用服務便配置好了。其他的套用服務可根據[安全策略](https://www.newton.com.tw/wiki/%E5%AE%89%E5%85%A8%E7%AD%96%E7%95%A5)逐個配置。
