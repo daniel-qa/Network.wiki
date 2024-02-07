@@ -5,4 +5,6 @@
 防火牆主要由**服務訪問規則、驗證工具、[包過濾](https://www.newton.com.tw/wiki/%E5%8C%85%E9%81%8E%E6%BF%BE)和[套用網關](https://www.newton.com.tw/wiki/%E5%A5%97%E7%94%A8%E7%B6%B2%E9%97%9C)4個[部分](https://www.newton.com.tw/wiki/%E9%83%A8%E5%88%86)組成**，防火牆就是一個位於[計算機](https://www.newton.com.tw/wiki/%E8%A8%88%E7%AE%97%E6%A9%9F)和它所連線的[網路](https://www.newton.com.tw/wiki/%E7%B6%B2%E8%B7%AF)之間的[軟體](https://www.newton.com.tw/wiki/%E8%BB%9F%E9%AB%94)或[硬體](https://www.newton.com.tw/wiki/%E7%A1%AC%E9%AB%94)。該計算機流入流出的所有[網路通信](https://www.newton.com.tw/wiki/%E7%B6%B2%E8%B7%AF%E9%80%9A%E4%BF%A1)和[數據包](https://www.newton.com.tw/wiki/%E6%95%B8%E6%93%9A%E5%8C%85)均要經過此防火牆。
 在網路中，所謂“[防火牆](https://www.newton.com.tw/wiki/%E9%98%B2%E7%81%AB%E7%89%86)”，是指一種將[內部網](https://www.newton.com.tw/wiki/%E5%85%A7%E9%83%A8%E7%B6%B2)和公眾訪問網（如Internet）分開的方法，它實際上是一種[隔離技術](https://www.newton.com.tw/wiki/%E9%9A%94%E9%9B%A2%E6%8A%80%E8%A1%93)。防火牆是在兩個網路通訊時執行的一種[訪問控制](https://www.newton.com.tw/wiki/%E8%A8%AA%E5%95%8F%E6%8E%A7%E5%88%B6)尺度，
 
-它能**允許你“同意”的人和數據進入你的網路，同時將你“不同意”的人和數據拒之門外**，最大限度地阻止網路中的[黑客](https://www.newton.com.tw/wiki/%E9%BB%91%E5%AE%A2)來訪問你的網路。換句話說，如果不通過防火牆，公司內部的人就無法訪問Internet，Internet上的人也無法和公司內部的人進行通信。
+它能**允許你“同意”的人和數據進入你的網路，同時將你“不同意”的人和數據拒之門外**，最大限度地阻止網路中的[黑客](https://www.newton.com.tw/wiki/%E9%BB%91%E5%AE%A2)來訪問你的網路。
+
+換句話說，**如果不通過防火牆，公司內部的人就無法訪問Internet，Internet上的人也無法和公司內部的人進行通信**。
