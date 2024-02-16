@@ -14,7 +14,7 @@
 
 
 
-* [管制條例]()
+* [管制條例](https://github.com/daniel-qa/Network/wiki/%E7%AE%A1%E5%88%B6%E6%A2%9D%E4%BE%8B)
 
 ***
 
