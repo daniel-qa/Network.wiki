@@ -6,4 +6,6 @@
 ```
 nslookup www.baidu.com
 
+nslookup 103.235.46.40
+
 ```
