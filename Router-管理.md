@@ -1,6 +1,6 @@
 ## Router 管理
 
-### [查 IP 方法]()
+### [查 IP 方法](https://github.com/daniel-qa/Network/wiki/%E6%9F%A5-IP-%E6%96%B9%E6%B3%95)
 
 ### 內部網路介面模式
 
