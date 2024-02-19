@@ -8,3 +8,10 @@ nslookup www.baidu.com
 
 nslookup 103.235.46.40
 ```
+
+## 查詢防火牆的管制條例
+
+```
+
+
+```
