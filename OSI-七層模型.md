@@ -46,7 +46,7 @@ ICMP 是無連線的通訊協定， 並不使用 TCP 或 UDP 之類的傳輸通�
 一般而言，一次只需要傳送一個 ICMP 封包。
 ```
 
-### TCP/IP [#](https://www.cloudflare.com/zh-tw/learning/ddos/glossary/tcp-ip/)
+### [TCP/IP](https://github.com/daniel-qa/Network/wiki/TCP-IP) [#](https://www.cloudflare.com/zh-tw/learning/ddos/glossary/tcp-ip/)
 
 
 * 什麼是 IP 和 TCP？
