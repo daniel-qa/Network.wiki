@@ -3,4 +3,6 @@
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Hub,Switch,Router%20%E4%BB%8B%E7%B4%B9.png?raw=true)
 
 
-Hub,Switch 用在同一個網段，Router 用來切割網段
+- Hub,Switch 用在同一個網段，Router 用來切割網段
+
+- 同一個網段，就是用同一個廣播
