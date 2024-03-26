@@ -6,3 +6,5 @@
 - Hub,Switch 用在同一個網段，Router 用來切割網段
 
 - 同一個網段，就是用同一個廣播
+
+- SWITCH 會學習來源 MAC, HUB 不會
