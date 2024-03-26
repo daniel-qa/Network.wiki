@@ -1,5 +1,7 @@
 # TCP/IP
 
+![](https://github.com/daniel-qa/Network/blob/main/PIC/TCP-IP%E6%A8%A1%E5%9E%8B.png?raw=true)
+
 * 什麼是 IP 和 TCP？
 
 [網際網路通訊協定 (IP)](https://www.cloudflare.com/learning/network-layer/internet-protocol/) 是網際網路的**位址系統，具有將資訊[封包](https://www.cloudflare.com/learning/network-layer/what-is-a-packet/)從源裝置傳送到目標裝置的核心功能**。
