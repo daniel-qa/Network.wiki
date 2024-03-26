@@ -8,7 +8,7 @@
 * Tracert www.hinet.net
 
 ```
-每一個 Router 會測三次，並分別列出時間
+每一個 Router 會測三次，並分別列出時間; 可以由時間判斷出網路慢是卡在哪個 Router
 
 第一個耀點, 可以推測為 HiNet 的 VDSL
 
