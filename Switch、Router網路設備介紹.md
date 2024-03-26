@@ -7,6 +7,6 @@
 
 - 同一個網段，就是用同一個廣播
 
-- SWITCH 會學習來源 MAC, HUB 不會
+- SWITCH 會學習來源 MAC, HUB 不會; Switch 會把 MAC 記錄下來，下次封包就可以直接送
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Switch%20%E8%A8%98%E9%8C%84%20MAC.png?raw=true)
