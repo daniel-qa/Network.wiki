@@ -8,7 +8,9 @@
 * Tracert www.hinet.net
 
 ```
-第一個耀點
+第一個耀點, 可以推測為 HiNet 的數據機
+
+最後一個躍點，連接到中華電信的機房
 
 ```
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/tracert%20%E8%BF%BD%E8%B9%A4.png?raw=true)
