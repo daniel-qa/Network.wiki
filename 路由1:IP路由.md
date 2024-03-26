@@ -7,4 +7,8 @@
 
 * Tracert www.hinet.net
 
+```
+第一個耀點
+
+```
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/tracert%20%E8%BF%BD%E8%B9%A4.png?raw=true)
