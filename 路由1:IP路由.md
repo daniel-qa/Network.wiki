@@ -1,3 +1,10 @@
 # 路由1:IP路由
 
+第三層加 IP, 第二層加 MAC
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/OSI%E7%AC%AC%E4%B8%89%E5%B1%A4%E5%92%8C%E7%AC%AC%E4%BA%8C%E5%B1%A4.png?raw=true)
+
+
+Tracert www.hinet.net
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/tracert%20%E8%BF%BD%E8%B9%A4.png?raw=true)
