@@ -8,7 +8,9 @@
 * Tracert www.hinet.net
 
 ```
-第一個耀點, 可以推測為 HiNet 的數據機
+每一個 Router 會測三次，並分別列出時間
+
+第一個耀點, 可以推測為 HiNet 的 VDSL
 
 最後一個躍點，連接到中華電信的機房
 
