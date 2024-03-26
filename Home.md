@@ -19,6 +19,12 @@ Coursera：Coursera 提供了各種網絡和網絡安全相關的課程，由不
 https://www.coursera.org/?utm_campaign=4900736&utm_content=b2c&utm_medium=partners&utm_source=impact
 
 ***
+# 網路紮根概念
+
+* [Switch、Router網路設備介紹]()
+
+
+***
 
 * 鳥哥的伺服器篇 [#](https://linux.vbird.org/linux_server/centos6/0120intranet.php)
 
