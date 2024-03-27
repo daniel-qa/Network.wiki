@@ -31,3 +31,5 @@
 每一台 Router 都有路由表，可以查一下台 Router
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/IP%E5%B0%81%E5%8C%85%E5%82%B3%E9%80%81.png?raw=true)
+
+左邊的電腦，要傳到右下 5.100 的電腦，傳輸的過程，5.100 的IP都不會變，但每經過一個 Router，就會換一個新的目的 MAC
