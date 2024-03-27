@@ -16,3 +16,10 @@
 
 ```
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/tracert%20%E8%BF%BD%E8%B9%A4.png?raw=true)
+
+
+* ifconfig
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/ifconfig.png?raw=true)
+
+子網路遮罩為 255.255.255.0，則 192.168.1 開頭的 ip 為同一個網段，直接傳輸，不需經過 Router
