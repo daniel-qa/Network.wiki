@@ -29,3 +29,5 @@
 廣播只能廣播同一個網段的Router, 問到之後，再把1.1的MAC封裝到第二層的目的MAC，再透過網路線送出去
 
 每一台 Router 都有路由表，可以查一下台 Router
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/IP%E5%B0%81%E5%8C%85%E5%82%B3%E9%80%81.png?raw=true)
