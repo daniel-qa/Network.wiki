@@ -44,3 +44,21 @@
 
 目的 Port 是遠端的 FTP port (21)
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%AC%AC4%E5%B1%A4%E8%A1%A8%E9%A0%AD.png?raw=true)
+
+* 第567層表頭
+
+輸入USER
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%AC%AC567%E5%B1%A4%E8%A1%A8%E9%A0%AD-USER.png?raw=true)
+
+需要PASS
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%AC%AC567%E5%B1%A4%E8%A1%A8%E9%A0%AD-%20Password%20required.png?raw=true)
+
+輸入密碼
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%AC%AC567%E5%B1%A4%E8%A1%A8%E9%A0%AD-%20Password.png?raw=true)
+
+登入失敗 503
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%AC%AC567%E5%B1%A4%E8%A1%A8%E9%A0%AD-%20Login%20incorrect.png?raw=true)
