@@ -40,4 +40,7 @@
 
 * 第4層表頭
 
+來源 Port 是本機的服務 port (命令提示終端)
+
+目的 Port 是遠端的 FTP port (21)
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%AC%AC4%E5%B1%A4%E8%A1%A8%E9%A0%AD.png?raw=true)
