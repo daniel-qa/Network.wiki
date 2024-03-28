@@ -4,6 +4,8 @@
 
 
 
-* 
+* Wireshark Capture Option
+
+選擇抓取哪一張網卡
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshare-Capture-Options.png?raw=true)
