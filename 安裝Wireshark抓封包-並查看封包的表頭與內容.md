@@ -19,3 +19,10 @@
 搜尋 ftp, 可以看到 USER 和 PASS 的資訊
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshare-%E6%90%9C%E5%B0%8B%E5%B0%81%E5%8C%85.png?raw=true)
+
+* 顯示表頭
+
+顯示2,3,4,567層的表頭，以及來源 MAC和目的 MAC
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/%E9%A1%AF%E7%A4%BA2,3,4,567%E5%B1%A4%E7%9A%84%E8%A1%A8%E9%A0%AD.png?raw=true)
+
