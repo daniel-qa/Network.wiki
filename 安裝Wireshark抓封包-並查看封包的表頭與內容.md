@@ -37,3 +37,7 @@
 來源 IP 是本機的IP，目的IP是 FTP 的 IP
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%AC%AC3%E5%B1%A4%E8%A1%A8%E9%A0%AD.png?raw=true)
+
+* 第4層表頭
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%AC%AC4%E5%B1%A4%E8%A1%A8%E9%A0%AD.png?raw=true)
