@@ -9,3 +9,7 @@
 選擇抓取哪一張網卡
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshare-Capture-Options.png?raw=true)
+
+* 停止抓封包
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshare-%E5%81%9C%E6%AD%A2%E6%8A%93%E5%B0%81%E5%8C%85.png?raw=true)
