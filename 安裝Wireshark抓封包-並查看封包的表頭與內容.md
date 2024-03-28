@@ -1,1 +1,3 @@
 # 安裝Wireshark抓封包 並查看封包的表頭與內容
+
+![](https://github.com/daniel-qa/Network/raw/main/PIC/%E5%B0%81%E5%8C%85%E8%A1%A8%E9%A0%AD%E8%88%87%E8%B3%87%E6%96%99%E5%85%A7%E5%AE%B9.png?raw=true)
