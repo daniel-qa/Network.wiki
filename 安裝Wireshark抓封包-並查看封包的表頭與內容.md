@@ -24,7 +24,7 @@
 
 顯示2,3,4,567層的表頭，以及來源 MAC和目的 MAC
 
-來源 MAC 是我的網卡的NAC，目的 MAC 是我的 Router 的 MAC
+來源 MAC 是我的網卡的NAC，目的 MAC 是我的 Router 的 MAC，目的 IP 才是丟到 Internet 上的 FTP Server
 
 ( FTP:567)
 
