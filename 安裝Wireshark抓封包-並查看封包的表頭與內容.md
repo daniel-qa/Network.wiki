@@ -16,4 +16,6 @@
 
 * 搜尋封包
 
+可以看到 USER 和 PASS 的資訊
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Wireshare-%E6%90%9C%E5%B0%8B%E5%B0%81%E5%8C%85.png?raw=true)
