@@ -2,8 +2,8 @@
 
 * 第2層表頭 ( Data Link )
 
-來源 MAC 是本機
+來源 MAC 是本機的 MAC
 
-目的 MAC 是 FTP 的 MAC ; 由於是內網，屬於同一個網段，故不需經過 Router (的 MAC)
+目的 MAC 是 FTP Server 的 MAC ; 由於是內網，屬於同一個網段，故不需經過 Router (的 MAC)
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E9%80%A3%E7%B7%9A%E5%85%A7%E9%83%A8FTP-%E7%AC%AC2%E5%B1%A4%E8%A1%A8%E9%A0%AD%E7%9A%84MAC.png?raw=true)
