@@ -13,3 +13,10 @@
 來源 IP 是本機的IP，目 IP是 FTP Server 的 IP
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E9%80%A3%E7%B7%9A%E5%85%A7%E9%83%A8FTP-%E7%AC%AC3%E5%B1%A4%E8%A1%A8%E9%A0%AD%E7%9A%84MAC.png?raw=true)
+
+* 第4層表頭 ( TRANSPORT Layer )
+
+來源 Port 是本機的服務 port (命令提示終端)
+
+目的 Port 是遠端的 FTP Server port (21)
+
