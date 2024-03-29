@@ -27,6 +27,8 @@ https://www.coursera.org/?utm_campaign=4900736&utm_content=b2c&utm_medium=partne
 
 * [安裝Wireshark抓封包 並查看封包的表頭與內容](https://github.com/daniel-qa/Network/wiki/%E5%AE%89%E8%A3%9DWireshark%E6%8A%93%E5%B0%81%E5%8C%85-%E4%B8%A6%E6%9F%A5%E7%9C%8B%E5%B0%81%E5%8C%85%E7%9A%84%E8%A1%A8%E9%A0%AD%E8%88%87%E5%85%A7%E5%AE%B9)
 
+* [認識雙絞線與光纖]()
+
 # [網路偵測](https://github.com/daniel-qa/Network/wiki/%E7%B6%B2%E8%B7%AF%E5%81%B5%E6%B8%AC)
 
 ***
