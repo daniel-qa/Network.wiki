@@ -27,6 +27,7 @@
 來源 MAC 是我的網卡的NAC，目的 MAC 是我的 Router 的 MAC，目的 IP 才是丟到 Internet 上的 FTP Server
 
 ( FTP:567)
+* 第2層表頭
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E9%A1%AF%E7%A4%BA2,3,4,567%E5%B1%A4%E7%9A%84%E8%A1%A8%E9%A0%AD.png?raw=true)
 
