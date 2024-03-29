@@ -29,6 +29,8 @@ https://www.coursera.org/?utm_campaign=4900736&utm_content=b2c&utm_medium=partne
 
 * [認識雙絞線與光纖](https://github.com/daniel-qa/Network/wiki/%E8%AA%8D%E8%AD%98%E9%9B%99%E7%B5%9E%E7%B7%9A%E8%88%87%E5%85%89%E7%BA%96)
 
+* [認識IPv4](https://github.com/daniel-qa/Network/wiki/%E8%AA%8D%E8%AD%98IPv4)
+
 # [網路偵測](https://github.com/daniel-qa/Network/wiki/%E7%B6%B2%E8%B7%AF%E5%81%B5%E6%B8%AC)
 
 ***
