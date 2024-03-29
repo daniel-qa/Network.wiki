@@ -1,6 +1,6 @@
 # 安裝Wireshark抓封包 並查看封包的表頭與內容
 
-* [抓取連線內部FTP的封包]()
+* [抓取連線內部FTP的封包](https://github.com/daniel-qa/Network/wiki/%E6%8A%93%E5%8F%96%E9%80%A3%E7%B7%9A%E5%85%A7%E9%83%A8FTP%E7%9A%84%E5%B0%81%E5%8C%85)
 
 ***
 
