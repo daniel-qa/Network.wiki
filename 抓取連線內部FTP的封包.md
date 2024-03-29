@@ -7,3 +7,9 @@
 目的 MAC 是 FTP Server 的 MAC ; 由於是內網，屬於同一個網段，故不需經過 Router (的 MAC)
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E9%80%A3%E7%B7%9A%E5%85%A7%E9%83%A8FTP-%E7%AC%AC2%E5%B1%A4%E8%A1%A8%E9%A0%AD%E7%9A%84MAC.png?raw=true)
+
+* 第3層表頭 ( Network Transer)
+
+來源 IP 是本機的IP，目 IP是 FTP Server 的 IP
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/%E9%80%A3%E7%B7%9A%E5%85%A7%E9%83%A8FTP-%E7%AC%AC3%E5%B1%A4%E8%A1%A8%E9%A0%AD%E7%9A%84MAC.png?raw=true)
