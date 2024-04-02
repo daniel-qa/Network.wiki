@@ -13,6 +13,8 @@
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/IP%E4%BD%8D%E7%BD%AE%E7%9A%84%E7%B5%90%E6%A7%8B.png?raw=true)
 
 
-* 怎麼找到 Router :  預設閘道
+* 怎麼找到 Router IP :  找到預設閘道
+
+預設閘道，就是 Router 的 IP
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E9%A0%90%E8%A8%AD%E9%96%98%E9%81%93.png?raw=true)
