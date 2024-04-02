@@ -17,6 +17,6 @@
 
 預設閘道，就是 Router 的 IP
 
- 電腦會先去找 ARP 的 cach, 有沒有 1.1 的 MAC, 沒有的話，再發 ARP 廣播去問
+ 電腦會先去找 ARP 的 cach, 有沒有 1.1 的 MAC, 沒有的話，再發 ARP 廣播去問到 1.1 的 MAC，再封裝第二層，目的的 MAC
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E9%A0%90%E8%A8%AD%E9%96%98%E9%81%93.png?raw=true)
