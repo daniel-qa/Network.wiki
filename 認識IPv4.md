@@ -10,9 +10,10 @@
 
  前三碼和不同，就是和我不同的網段，我就把封包丟到 Router,由 Router 幫我傳到不同的網段
 
+ subnet mask (**SM**)，有下面三種表達形式
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/IP%E4%BD%8D%E7%BD%AE%E7%9A%84%E7%B5%90%E6%A7%8B.png?raw=true)
 
-subnet mask (SM)，有上面三種表達形式
 
 
 * 怎麼找到 Router IP :  找到預設閘道
