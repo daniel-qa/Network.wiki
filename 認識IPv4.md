@@ -39,6 +39,6 @@
 OSPF 動態路由
 
 
-* 特定IP
+* 特殊 IP
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%89%B9%E6%AE%8AIP.png?raw=true)
