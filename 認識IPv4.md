@@ -32,4 +32,6 @@
 
 * Multicast 定址廣播
 
+它的目的地是傳給特定幾個人
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Multicast%20%E5%AE%9A%E5%9D%80%E5%BB%A3%E6%92%AD%EF%BC%8CClass%20D.png?raw=true)
