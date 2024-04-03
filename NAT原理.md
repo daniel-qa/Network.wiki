@@ -4,4 +4,6 @@
 
 這三個範圍的網段，Internet 沒有用，任何人要用，都可以拿去用
 
+ISP 的路由器，會擋掉私有 IP 的封包，不會傳到 Internet
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%A7%81%E6%9C%89IP.png?raw=true)
