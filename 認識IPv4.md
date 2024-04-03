@@ -41,4 +41,7 @@ OSPF 動態路由
 
 * 特殊 IP
 
+在一個網段中，第一個IP和最後一個IP不能使用
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%89%B9%E6%AE%8AIP.png?raw=true)
+
