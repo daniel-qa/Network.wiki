@@ -7,3 +7,7 @@
 ISP 的路由器，會擋掉私有 IP 的封包，不會傳到 Internet
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%A7%81%E6%9C%89IP.png?raw=true)
+
+* NAT 架構圖
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/NAT%20%E6%9E%B6%E6%A7%8B%E5%9C%96.png?raw=true)
