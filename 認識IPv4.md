@@ -28,3 +28,8 @@
 * 最常見的三種IP位址等級
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E6%9C%80%E5%B8%B8%E8%A6%8B%E7%9A%843%E7%A8%AEIP%E4%BD%8D%E5%9D%80%E7%AD%89%E7%B4%9A.png?raw=true)
+
+
+* Multicast 定址廣播
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/Multicast%20%E5%AE%9A%E5%9D%80%E5%BB%A3%E6%92%AD%EF%BC%8CClass%20D.png?raw=true)
