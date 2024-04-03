@@ -45,3 +45,4 @@ OSPF 動態路由
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%89%B9%E6%AE%8AIP.png?raw=true)
 
+1.0 不是 IP, 它是代表一個網段，1.255 是這個網段的廣播封包
