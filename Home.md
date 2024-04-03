@@ -31,7 +31,7 @@ https://www.coursera.org/?utm_campaign=4900736&utm_content=b2c&utm_medium=partne
 
 * [認識IPv4](https://github.com/daniel-qa/Network/wiki/%E8%AA%8D%E8%AD%98IPv4)
 
-* [NAT原理]() 
+* [NAT原理](https://github.com/daniel-qa/Network/wiki/NAT%E5%8E%9F%E7%90%86) 
 
 # [網路偵測](https://github.com/daniel-qa/Network/wiki/%E7%B6%B2%E8%B7%AF%E5%81%B5%E6%B8%AC)
 
