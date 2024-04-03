@@ -37,3 +37,8 @@
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Multicast%20%E5%AE%9A%E5%9D%80%E5%BB%A3%E6%92%AD%EF%BC%8CClass%20D.png?raw=true)
 
 OSPF 動態路由
+
+
+* 特定IP
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/%E7%89%B9%E6%AE%8AIP.png?raw=true)
