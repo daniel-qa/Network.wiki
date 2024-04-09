@@ -1,5 +1,4 @@
-# 什麼是 Traceroute？
-
+# 什麼是 Traceroute？ [#](https://www.cloudflare.com/zh-tw/learning/network-layer/what-is-mtr/)
 
 **Traceroute 是用來診斷網路路徑中問題的工具**。
 
