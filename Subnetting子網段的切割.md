@@ -13,4 +13,6 @@
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E5%88%87%E5%89%B2%E5%AD%90%E7%B6%B2%E6%AE%B5-2%E9%80%B2%E4%BD%8DMASK.png?raw=true)
 
 
+* 我買了一台 Router，四台 SWITCH 做4個網段的切割
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E5%88%87%E5%89%B2%E5%AD%90%E7%B6%B2%E6%AE%B53.png?raw=true)
