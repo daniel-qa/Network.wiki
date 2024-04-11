@@ -17,4 +17,8 @@
 
 C Class 的網路，切4個網段，每個網段分配64個IP (保留前面2個 bit 做網段判斷)
 
+網段的開頭，為 64 的數
+
+0 , 64 , 128 , 192
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E5%88%87%E5%89%B2%E5%AD%90%E7%B6%B2%E6%AE%B53.png?raw=true)
