@@ -15,4 +15,6 @@
 
 * 我買了一台 Router，四台 SWITCH 做4個網段的切割
 
+C Class 的網路，切4個網段，每個網段分配64個IP
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E5%88%87%E5%89%B2%E5%AD%90%E7%B6%B2%E6%AE%B53.png?raw=true)
