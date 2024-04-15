@@ -22,3 +22,5 @@ C Class 的網路，切4個網段，每個網段分配64個IP (保留前面2個 
 0 , 64 , 128 , 192
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/%E5%88%87%E5%89%B2%E5%AD%90%E7%B6%B2%E6%AE%B53.png?raw=true)
+
+這裡的 submask 是前面三個 byte, 再加後面的2個 bit
