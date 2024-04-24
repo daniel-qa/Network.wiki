@@ -37,6 +37,8 @@ https://www.coursera.org/?utm_campaign=4900736&utm_content=b2c&utm_medium=partne
 
 * [Subnetting子網段的切割](https://github.com/daniel-qa/Network/wiki/Subnetting%E5%AD%90%E7%B6%B2%E6%AE%B5%E7%9A%84%E5%88%87%E5%89%B2)
 
+* [Subnetting計算]()
+
 # [網路偵測](https://github.com/daniel-qa/Network/wiki/%E7%B6%B2%E8%B7%AF%E5%81%B5%E6%B8%AC)
 
 ***
