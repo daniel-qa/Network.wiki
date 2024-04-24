@@ -26,3 +26,7 @@ C Class 的網路，切4個網段，每個網段分配64個IP (保留前面2個 
 這裡的 submask 是前面三個 byte, 再加後面的2個 bit, 最後的6個 bit 才是位置
 
 前面2個 bit,十進位值是 192 ( 128 + 64)
+
+* 前面27個 bit 
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC/Subnetting%E5%AD%90%E7%B6%B2%E6%AE%B5%E7%9A%84%E5%88%87%E5%89%B2.png?raw=true)
