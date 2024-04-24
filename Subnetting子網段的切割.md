@@ -29,6 +29,6 @@ C Class 的網路，切4個網段，每個網段分配64個IP (保留前面2個 
 
 * 前面27個 bit 
 
-255.255.255.224 也可用 /27 來表示
+255.255.255.224 也可用 /27 來表示，代表 27 個 1
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC/Subnetting%E5%AD%90%E7%B6%B2%E6%AE%B5%E7%9A%84%E5%88%87%E5%89%B2.png?raw=true)
