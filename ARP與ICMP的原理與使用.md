@@ -22,4 +22,8 @@
 
 就是把剛剛的 cache 清乾淨
 
+用 arp -a ，應該就會發現剛剛的 cache 不見了
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC2/ARP%E7%9A%84%E5%B7%A5%E4%BD%9C-%E6%93%8D%E4%BD%9C%E6%8C%87%E4%BB%A4-ARP-D.png?raw=true)
+
 
