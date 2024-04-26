@@ -9,3 +9,9 @@
 如果目的MAC和我不同網段，就會詢問 Router 的 MAC，再封裝第二層的 MAC
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/ARP%E7%9A%84%E5%B7%A5%E4%BD%9C-%E6%93%8D%E4%BD%9C%E6%8C%87%E4%BB%A4.png?raw=true)
+
+* arp -a  
+
+```
+查看 ARP 的 Cache
+``
