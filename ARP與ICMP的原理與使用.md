@@ -12,8 +12,11 @@
 
 * arp -a  
 
+查看 ARP 的 Cache
+
+看它查過哪些IP，得到哪些MAC
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/ARP%E7%9A%84%E5%B7%A5%E4%BD%9C-%E6%93%8D%E4%BD%9C%E6%8C%87%E4%BB%A4-ARP-A.png?raw=true)
 
-```
-查看 ARP 的 Cache
-``
+
+
