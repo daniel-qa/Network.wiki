@@ -1,3 +1,9 @@
 # ARP與ICMP的原理與使用
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/ARP%E7%9A%84%E5%B7%A5%E4%BD%9C.png?raw=true)
+
+第三層封裝來源IP和目的IP，
+
+第二層記錄來源MAC和目的MAC，
+
+如果目的MAC和我不同網段，則詢問 Router
