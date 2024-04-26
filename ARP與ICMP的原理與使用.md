@@ -38,3 +38,5 @@
 ARP 與 ICMP 都在 OSI 通訊協定第三層
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/ARP%E7%9A%84%E5%B7%A5%E4%BD%9C-%E6%93%8D%E4%BD%9C%E6%8C%87%E4%BB%A4-ARP-ICMP.png?raw=true)
+
+為什麼喜歡用 ping 來測網路，因為只要 IP 有設對，剩下的就是硬體的問題，比如路由器，交換機，網路卡，網路線的問題
