@@ -49,3 +49,5 @@ ARP 與 ICMP 都在 OSI 通訊協定第三層
 第二層的表頭，有來源MAC，目的MAC， ( Ethernet) ，在第三層的內容裡面( Payload), 包含了第二層的表頭，和第三層的內容
 
 在第三層的內容裡面，包含了 ICMP 的表頭和 ICMP 的 DATA
+
+在 ICMP 表頭中重要的是這四個欄位(Type, Code, ID, SN )
