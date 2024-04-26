@@ -53,3 +53,6 @@ ARP 與 ICMP 都在 OSI 通訊協定第三層
 在 ICMP 表頭中重要的是這四個欄位(Type, Code, ID, SN )
 
 同一次 ping, 封包中，ID 的號碼會一樣，斷掉下次再 ping, 它就會換一個新的 ID
+
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC2/ARP%E7%9A%84%E5%B7%A5%E4%BD%9C-%E6%93%8D%E4%BD%9C%E6%8C%87%E4%BB%A4-ARP-ICMP3.png?raw=true)
