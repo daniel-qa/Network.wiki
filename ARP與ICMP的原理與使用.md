@@ -45,3 +45,7 @@ ARP 與 ICMP 都在 OSI 通訊協定第三層
 
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/ARP%E7%9A%84%E5%B7%A5%E4%BD%9C-%E6%93%8D%E4%BD%9C%E6%8C%87%E4%BB%A4-ARP-ICMP2.png?raw=true)
+
+第二層的表頭，有來源MAC，目的MAC， ( Ethernet) ，在第三層的內容裡面( Payload), 包含了第二層的表頭，和第三層的內容
+
+在第三層的內容裡面，包含了 ICMP 的表頭和 ICMP 的 DATA
