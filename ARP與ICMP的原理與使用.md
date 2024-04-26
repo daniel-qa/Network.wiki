@@ -6,4 +6,4 @@
 
 第二層記錄來源MAC和目的MAC，
 
-如果目的MAC和我不同網段，就會詢問 Router 的 MAC
+如果目的MAC和我不同網段，就會詢問 Router 的 MAC，再封裝第二層的 MAC
