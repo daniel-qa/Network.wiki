@@ -43,3 +43,5 @@ ARP 與 ICMP 都在 OSI 通訊協定第三層
 
 就可以避開 4 5 6 7層的干擾
 
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC2/ARP%E7%9A%84%E5%B7%A5%E4%BD%9C-%E6%93%8D%E4%BD%9C%E6%8C%87%E4%BB%A4-ARP-ICMP2.png?raw=true)
