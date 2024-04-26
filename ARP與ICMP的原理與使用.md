@@ -54,5 +54,6 @@ ARP 與 ICMP 都在 OSI 通訊協定第三層
 
 同一次 ping, 封包中，ID 的號碼會一樣，斷掉下次再 ping, 它就會換一個新的 ID
 
-
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/ARP%E7%9A%84%E5%B7%A5%E4%BD%9C-%E6%93%8D%E4%BD%9C%E6%8C%87%E4%BB%A4-ARP-ICMP3.png?raw=true)
+
+所謂 ping，就是我送一個 request 封包給對方，對方回一個 Reply 封包給我，這樣一個來回的封包，我們就稱為一對封包
