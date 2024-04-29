@@ -74,4 +74,12 @@ Destination Unreachable
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/ICMP-TYPE%203.png?raw=true)
 
+Code 0 : Network unreachable  ( 網路連不到; 有可能是Router找不到網段)
 
+Code 1 : Host unreachable ( 主機連不到;網段已經找到，但找不到那個網段裡的電腦)
+
+Code 2: Protocol unreachable ( 通訊協定連不到; 已經找到那台電腦，但防火牆把ICMP擋掉了)
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC2/ICMP-TYPE%208.png?raw=true)
+
+今天如果我們要讓人家 PING，防火牆就要開放 Echo Request, 或 ICMP TYPE 8
