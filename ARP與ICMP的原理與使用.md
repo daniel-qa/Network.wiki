@@ -123,4 +123,9 @@ type :0
 
 下一對 ping, ID  還是1， SN 加1，變 24
 
-![](https://github.com/daniel-qa/Network/blob/main/PIC2/ICMP%20%E8%A1%A8%E9%A0%AD,%20%E7%AC%AC%E4%BA%8C%E5%B0%8D%20Ping.png?raw=true)
+![](https://github.com/daniel-qa/Network/blob/main/PIC2/ICMP%20%E8%A1%A8%E9%A0%AD,%20%E7%AC%AC%E4%BA%8C%E5%B0%8D%20Ping.png?raw=true)0
+
+
+* Ping 常用來測試網路是否有通
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC2/Ping%20%E5%B8%B8%E7%94%A8%E4%BE%86%E6%B8%AC%E8%A9%A6%E7%B6%B2%E8%B7%AF%E6%98%AF%E5%90%A6%E6%9C%89%E9%80%9A.png?raw=true)
