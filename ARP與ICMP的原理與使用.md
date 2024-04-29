@@ -63,3 +63,8 @@ ARP 與 ICMP 都在 OSI 通訊協定第三層
 TYPE 是主類別，Code 是細分，大部分只有 Type, 沒有 Code，則為 0
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/ICMP-TYPE.png?raw=true)
+
+ping 時，正常會有一個 Echo Request, 和對方傳回來的 Echo Reply，
+
+如果不想讓對方 ping，防火牆可以設定擋掉 TYPE 8 , Echo Reply, 對方就沒辦法 ping 我
+
