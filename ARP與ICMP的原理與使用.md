@@ -102,3 +102,7 @@ ping 8.8.8.8
 抓 ICMP 封包第二層表頭
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/Wireshark%20%20%E6%8A%93%20ICMP%20%E5%B0%81%E5%8C%85-%20%E7%AC%AC%E4%BA%8C%E5%B1%A4%E8%A1%A8%E9%A0%AD.png?raw=true)
+
+ICMP 表頭
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC2/ICMP%20%E8%A1%A8%E9%A0%AD%20ID,SN.png?raw=true)
