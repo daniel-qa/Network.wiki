@@ -61,3 +61,5 @@ ARP 與 ICMP 都在 OSI 通訊協定第三層
  DOS 在 PING時會有4對封包，同一對封包，SN 會一樣，那下一對會加 1 
 
 TYPE 是主類別，Code 是細分，大部分只有 Type, 沒有 Code，則為 0
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC2/ICMP-TYPE.png?raw=true)
