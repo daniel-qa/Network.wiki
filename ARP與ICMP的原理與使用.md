@@ -91,4 +91,6 @@ Code 2: Protocol unreachable ( 通訊協定連不到; 已經找到那台電腦�
 
 * 用 Wireshark 抓封包
 
+ping 8.8.8.8
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/ping8888.png?raw=true)
