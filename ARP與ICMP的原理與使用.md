@@ -83,3 +83,12 @@ Code 2: Protocol unreachable ( 通訊協定連不到; 已經找到那台電腦�
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/ICMP-TYPE%208.png?raw=true)
 
 今天如果我們要讓人家 PING，防火牆就要開放 Echo Request, 或 ICMP TYPE 8
+
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC2/AWS%20%E9%98%B2%E7%81%AB%E7%89%86%EF%BC%8C%E9%96%8BICMP.png?raw=true)
+
+以 AWS ECS 防火牆為例，要打開 ICMP，Echo Request; 千萬不要整個 ICMP 都開，從安全的角度，只開需要的
+
+* 用 Wireshark 抓封包
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC2/ping8888.png?raw=true)
