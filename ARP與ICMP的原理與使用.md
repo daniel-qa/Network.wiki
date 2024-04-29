@@ -121,6 +121,6 @@ type :0
 同一次 ping , 它的 ID 都是1，下一對 PING, SN 會加1
 
 
-下一對 ping
+下一對 ping, ID  加 1，變 24
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/ICMP%20%E8%A1%A8%E9%A0%AD,%20%E7%AC%AC%E4%BA%8C%E5%B0%8D%20Ping.png?raw=true)
