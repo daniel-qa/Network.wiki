@@ -105,4 +105,9 @@ ping 8.8.8.8
 
 ICMP 表頭
 
+Echo Request
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/ICMP%20%E8%A1%A8%E9%A0%AD%20ID,SN.png?raw=true)
+
+Echo Reply
+![](https://github.com/daniel-qa/Network/blob/main/PIC2/ICMP%20%E8%A1%A8%E9%A0%AD%20reply.png?raw=true)
