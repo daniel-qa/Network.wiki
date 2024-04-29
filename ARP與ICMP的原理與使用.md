@@ -94,3 +94,5 @@ Code 2: Protocol unreachable ( 通訊協定連不到; 已經找到那台電腦�
 ping 8.8.8.8
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/ping8888.png?raw=true)
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC2/Wireshark%20%20%E6%8A%93%20ICMP%20%E5%B0%81%E5%8C%85.png?raw=true)
