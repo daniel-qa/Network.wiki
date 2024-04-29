@@ -129,3 +129,23 @@ type :0
 * Ping 常用來測試網路是否有通
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/Ping%20%E5%B8%B8%E7%94%A8%E4%BE%86%E6%B8%AC%E8%A9%A6%E7%B6%B2%E8%B7%AF%E6%98%AF%E5%90%A6%E6%9C%89%E9%80%9A.png?raw=true)
+
+* ping 127.0.0.1  
+ 
+  只會在這個電腦跑一個迴圈，不會送到網卡; ping 不通的話，代表這台電腦 TCP/IP 的軟體問題。
+
+* ping 自己網卡的 IP
+
+  ping 不通，就代表網卡的問題; 網卡也是會壞掉
+
+* ping router IP
+
+  ping router 不通，我就想再 ping 看看隔壁，假如我 ping 隔壁有通，ping router 不通，那可能就是 router 的問題
+
+* ping 8.8.8.8  ( 外部 IP)
+ 
+  假如 8.8.8.8 ping 不通，再 ping 其他外部 IP 也不通，我就會猜是 ISP 的問題，我就會打電話到中華電信去問看看，那可能是中華電信在維護中
+
+* ping www.google.com
+
+  假如 8.8.8.8 有 ping 通，我們就會再 ping 一個名稱，比如 www.google.com，假如ping 不通，可能是 DNS Server 的問題，名稱無法解析，這時候，再去解決 DNS Server 的問題。
