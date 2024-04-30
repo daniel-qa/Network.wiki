@@ -26,4 +26,6 @@ IPV6的網段，我們稱之為 Prefix, 0 可以省略不打
 
 IPV6 可以自動產生浮動IP，不需要 DHCP
 
+SLAAC
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/IPV6%20%E7%9A%84%20EUI-64%20for%20SLAAC.png?raw=true)
