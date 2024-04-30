@@ -8,3 +8,7 @@
 * IPV6 的網段分配
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/IPV6%20%E7%B6%B2%E6%AE%B5%E5%88%86%E9%85%8D.png?raw=true)
+
+<BR>
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC2/IPV6%20%E7%B6%B2%E6%AE%B5%E5%88%86%E9%85%8D2.png?raw=true)
