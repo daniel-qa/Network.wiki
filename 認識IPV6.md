@@ -21,3 +21,7 @@
 假如主機全部是0，則代表這是一個網段
 
 IPV6的網段，我們稱之為 Prefix, 0 可以省略不打
+
+* IPV6 的動態 IP
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC2/IPV6%20%E7%9A%84%20EUI-64%20for%20SLAAC.png?raw=true)
