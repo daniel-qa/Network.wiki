@@ -28,4 +28,6 @@ IPV6 可以自動產生浮動IP，不需要 DHCP
 
 SLAAC
 
+有兩種方式，一種是隨機產生，一種是與網卡組合產生
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/IPV6%20%E7%9A%84%20EUI-64%20for%20SLAAC.png?raw=true)
