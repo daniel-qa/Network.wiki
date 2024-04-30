@@ -12,3 +12,8 @@
 <BR>
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC2/IPV6%20%E7%B6%B2%E6%AE%B5%E5%88%86%E9%85%8D2.png?raw=true)
+
+
+前面的的四段，我們稱之為網段，後面這四段，我們稱之為主機
+
+/64 是 subnet mask, 可以做細切，但是不需要，因為IP範圍夠大，
