@@ -57,3 +57,9 @@ Tracert 這個工具，可以告訴我們到目的電腦，中間會經過多少
 * 網路中斷時，用 Tracert 進行 troubleshooting
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Tracert%20%E5%B7%A5%E5%85%B710-Troubleshooting.png?raw=true)
+
+第一，二台 Router 都有回傳，第三台 Router 沒有回傳，則可以判斷問題出在第二和第三台Router之間
+
+有可能是，第一台 Router 的 Router 表沒有設好，導致於它不知道如何往下丟，也有可能中間的這條線斷掉，導致無法往下傳
+
+也有可能是第三台 Router 當掉，導致無法往下傳
