@@ -45,6 +45,8 @@ https://www.coursera.org/?utm_campaign=4900736&utm_content=b2c&utm_medium=partne
 
 * [IPV6 demo](https://github.com/daniel-qa/Network/wiki/IPV6-demo)
 
+* [TRACERT工具的使用]()
+
 # [網路偵測](https://github.com/daniel-qa/Network/wiki/%E7%B6%B2%E8%B7%AF%E5%81%B5%E6%B8%AC)
 
 ***
