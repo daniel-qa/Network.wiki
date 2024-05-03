@@ -31,3 +31,8 @@ Tracert 這個工具，可以告訴我們到目的電腦，中間會經過多少
 * 第二次，TTL=2，會回傳第二個 Router 的 IP，且 會回傳比較近的 IP 
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Tracert%20%E5%B7%A5%E5%85%B74.png?raw=true)
+
+* TTL 設為1，取得第一個 Router 的 IP，TTL設為2，取得第二個 Router的 IP, 以此類推
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/Tracert%20%E5%B7%A5%E5%85%B75.png?raw=true)
+
