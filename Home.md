@@ -43,7 +43,7 @@ https://www.coursera.org/?utm_campaign=4900736&utm_content=b2c&utm_medium=partne
 
 * [認識IPV6](https://github.com/daniel-qa/Network/wiki/%E8%AA%8D%E8%AD%98IPV6)
 
-* [IPV6 demo]()
+* [IPV6 demo](https://github.com/daniel-qa/Network/wiki/IPV6-demo)
 
 # [網路偵測](https://github.com/daniel-qa/Network/wiki/%E7%B6%B2%E8%B7%AF%E5%81%B5%E6%B8%AC)
 
