@@ -49,3 +49,7 @@ Tracert 這個工具，可以告訴我們到目的電腦，中間會經過多少
 * 找到第一個Tracert icmp封包的表頭，看到 TTL 為1
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Tracert%20%E5%B7%A5%E5%85%B78-TTL%E7%82%BA1.png?raw=true)
+
+* ICMP 表頭，TTL=2，第二個 Router 的 IP
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/Tracert%20%E5%B7%A5%E5%85%B79-%E5%B0%81%E5%8C%85%E8%A1%A8%E9%A0%ADTTL%E7%82%BA2.png?raw=true)
