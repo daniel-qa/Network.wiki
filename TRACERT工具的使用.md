@@ -20,9 +20,13 @@ Tracert 這個工具，可以告訴我們到目的電腦，中間會經過多少
 
 使我們知道，是對方的 Router 慢，還是我們這邊的 Router 慢
 
-* 第一次，TTL=1，會回傳第一個 Router 的 IP，且 會回傳比較近的 IP 
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Tracert%20%E5%B7%A5%E5%85%B72.png?raw=true)
+
+* 第一次，TTL=1，會回傳第一個 Router 的 IP，且 會回傳比較近的 IP 
+
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/Tracert%20%E5%B7%A5%E5%85%B73.png?raw=true)
 
 * 第二次，TTL=2，會回傳第二個 Router 的 IP，且 會回傳比較近的 IP 
 
