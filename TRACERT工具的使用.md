@@ -36,3 +36,7 @@ Tracert 這個工具，可以告訴我們到目的電腦，中間會經過多少
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Tracert%20%E5%B7%A5%E5%85%B75.png?raw=true)
 
+
+* Tracert，以 HiNet 為例
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/Tracert%20%E5%B7%A5%E5%85%B76.png?raw=true)
