@@ -56,9 +56,15 @@ Tracert 這個工具，可以告訴我們到目的電腦，中間會經過多少
 
 * 網路中斷時，用 Tracert 進行 troubleshooting
 
+10.2 無法到達 40.2，中間每一條線，每一個設備，都有可能造成連不到 40.2
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Tracert%20%E5%B7%A5%E5%85%B710-Troubleshooting.png?raw=true)
 
-第一，二台 Router 都有回傳，第三台 Router 沒有回傳，則可以判斷問題出在第二和第三台Router之間
+我們在第一個電腦下 tracert 40.2, 第一個 Router 有回應到不了，則第一台電腦到第一個 Router 之間都是好的，
+
+假如Router 都有回傳到不到，則第二台 Router 到第一個台電腦中間都是好的
+
+第三台 Router 沒有回傳，則可以判斷問題出在第二和第三台Router之間
 
 有可能是，第一台 Router 的 Router 表沒有設好，導致於它不知道如何往下丟，也有可能中間的這條線斷掉，導致無法往下傳
 
