@@ -14,6 +14,10 @@
 
 TTL 每經過一個Router，會減一，只要大於0，Router 都會幫它傳送，如果等於 0，則會把封包傳回去來源電腦，告訴它到不了。
 
-* Tracert 命令
+* Tracert 工具
+
+Tracert 這個工具，可以告訴我們到目的電腦，中間會經過多少 Router, 每個 Router  會測三次，取平均值
+
+使我們知道，是對方的 Router 慢，還是我們這邊的 Router 慢
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Tracert%20%E5%B7%A5%E5%85%B72.png?raw=true)
