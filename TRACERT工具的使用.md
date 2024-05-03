@@ -45,3 +45,7 @@ Tracert 這個工具，可以告訴我們到目的電腦，中間會經過多少
 * 用 Wireshark 抓取 Tracert 的封包，因為 Tracert 走的是 icmp 協定，所以篩選條件輸入 icmp
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Tracert%20%E5%B7%A5%E5%85%B77-%E6%8A%93%E5%8F%96%E5%B0%81%E5%8C%85.png?raw=true)
+
+* 找到第一個Tracert icmp封包的表頭，看到 TTL 為1
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/Tracert%20%E5%B7%A5%E5%85%B78-TTL%E7%82%BA1.png?raw=true)
