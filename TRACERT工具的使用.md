@@ -11,3 +11,5 @@
 * Windows TTL 預設是 128
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Windows%20TTL.png?raw=true)
+
+TTL 每經過一個Router，會減一，只要大於0，Router 都會幫它傳送，如果等於 0，則會把封包傳回去來源電腦，告訴它到不了。
