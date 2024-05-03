@@ -23,7 +23,7 @@ Tracert 這個工具，可以告訴我們到目的電腦，中間會經過多少
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Tracert%20%E5%B7%A5%E5%85%B72.png?raw=true)
 
-* 第一次，TTL=1，會回傳第一個 Router 的 IP，且 會回傳比較近的 IP 
+* 第一次，TTL=1，到達第一個 Router時，TTL減1，TTL=0，會回傳第一個 Router 的 IP，且 會回傳比較近的 IP 
 
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Tracert%20%E5%B7%A5%E5%85%B73.png?raw=true)
