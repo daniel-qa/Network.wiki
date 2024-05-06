@@ -22,3 +22,6 @@
 - demo 抓 DNS UDP 53 port 封包
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/demo%20%E6%8A%93%20DNS%20UDP%2053%20port%20%E5%B0%81%E5%8C%85.png?raw=true)
+
+
+ipconfig /displaydns  : 訪問過什麼DNS，IP是多少
