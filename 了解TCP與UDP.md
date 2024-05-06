@@ -24,4 +24,4 @@
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/demo%20%E6%8A%93%20DNS%20UDP%2053%20port%20%E5%B0%81%E5%8C%85.png?raw=true)
 
 
-ipconfig /displaydns  : 訪問過什麼DNS，IP是多少
+ipconfig /displaydns  : 訪問過什麼DNS，IP是多少; 有訪問過，就會存在電腦的cach，下次就不用再問 DNS 了
