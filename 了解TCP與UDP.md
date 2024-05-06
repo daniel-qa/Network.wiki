@@ -47,6 +47,6 @@ ipconfig /flushdns  : 把這台電腦訪問過的 DNS cach 清掉
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/demo%20%E6%8A%93%20DNS%20UDP%2053%20port%20%E5%B0%81%E5%8C%853.png?raw=true)
 
-- 
+- DNS response query, Answer 回傳多個 IP，代表有多台電腦，有避免當機的效果
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/demo%20%E6%8A%93%20DNS%20UDP%2053%20port%20%E5%B0%81%E5%8C%854.png?raw=true)
