@@ -10,3 +10,6 @@
 1. TCP 和 UDP 都有 Port,代表連特定應用程式(服務)
 
 2. Multicast 或 Broadcast 這種一對多的傳輸，一定要用 UDP
+
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/UDP(%E4%BA%8C).png?raw=true)
