@@ -34,3 +34,8 @@ ipconfig /flushdns  : 把這台電腦訪問過的 DNS cach 清掉
 - Ping HiNet
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Ping%20HiNet.png?raw=true)
+
+
+- Wireshark-Protocol DNS 
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/Wireshark-Protocol%20DNS.png?raw=true)
