@@ -27,3 +27,5 @@
 ipconfig /displaydns  : 訪問過什麼DNS，IP是多少; 有訪問過，就會存在電腦的cach，下次就不用再問 DNS 了
 
 ipconfig /flushdns  : 把這台電腦訪問過的 DNS cach 清掉
+
+先用 flush 把 dns cache 清掉，再觀察 ping hinet 的封包狀態
