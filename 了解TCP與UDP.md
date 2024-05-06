@@ -41,3 +41,8 @@ ipconfig /flushdns  : 把這台電腦訪問過的 DNS cach 清掉
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Wireshark-Protocol%20DNS.png?raw=true)
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/demo%20%E6%8A%93%20DNS%20UDP%2053%20port%20%E5%B0%81%E5%8C%852.png?raw=true)
+
+
+- DNS Query，A 代表查詢 www.hinet.net 的 IP 是多少
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/demo%20%E6%8A%93%20DNS%20UDP%2053%20port%20%E5%B0%81%E5%8C%853.png?raw=true)
