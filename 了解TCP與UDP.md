@@ -13,3 +13,7 @@
 
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/UDP(%E4%BA%8C).png?raw=true)
+
+- C:\Windows\System32\drivers\etc
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/Services%20Port%E6%AA%94.png?raw=true)
