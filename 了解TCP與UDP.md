@@ -7,4 +7,4 @@
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/UDP(%E4%B8%80).png?raw=true)
 
-TCP 和 UDP 都有 Port,代表連特定應用程式(服務)
+1. TCP 和 UDP 都有 Port,代表連特定應用程式(服務)
