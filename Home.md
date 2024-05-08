@@ -48,6 +48,7 @@ https://www.coursera.org/?utm_campaign=4900736&utm_content=b2c&utm_medium=partne
 * [TRACERT工具的使用](https://github.com/daniel-qa/Network/wiki/TRACERT%E5%B7%A5%E5%85%B7%E7%9A%84%E4%BD%BF%E7%94%A8)
 
 * [了解TCP與UDP](https://github.com/daniel-qa/Network/wiki/%E4%BA%86%E8%A7%A3TCP%E8%88%87UDP)
+* [了解TCP與UDP（二）](https://github.com/daniel-qa/Network/wiki/%E4%BA%86%E8%A7%A3TCP%E8%88%87UDP%EF%BC%88%E4%BA%8C%EF%BC%89)
 
 # [網路偵測](https://github.com/daniel-qa/Network/wiki/%E7%B6%B2%E8%B7%AF%E5%81%B5%E6%B8%AC)
 
