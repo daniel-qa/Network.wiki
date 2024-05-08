@@ -1,1 +1,3 @@
 # 了解TCP與UDP（二）
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/TCP%20%E7%9A%84%E7%89%B9%E6%80%A7.png?raw=true)
