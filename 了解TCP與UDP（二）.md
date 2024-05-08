@@ -4,3 +4,7 @@
 - 傳送速度太快速，可以告訴對方傳慢一點
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/TCP%20%E7%9A%84%E7%89%B9%E6%80%A7.png?raw=true)
+
+- 連線導向
+
+  要先建立 TCP 連線，才會上面那些可以控制的功能
