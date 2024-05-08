@@ -8,3 +8,9 @@
 - 連線導向
 
   要先建立 TCP 連線，才會上面那些可以控制的功能
+
+- Windows Size
+
+Windows Size = 1 時，代表一次只傳一個封包
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/TCP%20%E7%9A%84%20Windows%20Size.png?raw=true)
