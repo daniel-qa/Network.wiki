@@ -14,3 +14,5 @@
 Windows Size = 1 時，代表一次只傳一個封包
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/TCP%20%E7%9A%84%20Windows%20Size.png?raw=true)
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/Windows%20Size%20%E7%82%BA3.png?raw=true)
