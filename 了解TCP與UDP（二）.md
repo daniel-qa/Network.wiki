@@ -36,3 +36,5 @@ Windows Size = 1 時，代表一次只傳一個封包
 因為連線已建立，可以用 netstat -n 查看所有連線，會看到連到 213，21 port 這台 FTP Server 的連線
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/netstat%20-n%20%E7%9A%84%E7%A4%BA%E7%AF%843.png?raw=true)
+mo 
+一條連線，一定會有來源IP，來源 Port; port 會使用 1024後的 random port; 目的 ip 212, 目是 port 21, 就是我要連它的 FTP
