@@ -30,3 +30,7 @@ Windows Size = 1 時，代表一次只傳一個封包
 可以用 **netstat -n** 來查看目前電腦的 TCP 連線
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/netstat%20-n%20%E7%9A%84%E7%A4%BA%E7%AF%84.png?raw=true)
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/netstat%20-n%20%E7%9A%84%E7%A4%BA%E7%AF%84.png?raw=true)
+
+因為連線已建立，可以用 netstat -n 查看
