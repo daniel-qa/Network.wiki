@@ -51,3 +51,7 @@ mo
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/netstat%20-n%20%E7%9A%84%E7%A4%BA%E7%AF%845.png?raw=true)
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/TCP%20%E9%80%A3%E7%B7%9A%EF%BC%8C%E4%B8%89%E5%90%91%E4%BA%A4%E6%8F%A1.png?raw=true)
+
+- TCP 連線，SYN
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/TCP%20%E9%80%A3%E7%B7%9A%EF%BC%8CSYN.png?raw=true)
