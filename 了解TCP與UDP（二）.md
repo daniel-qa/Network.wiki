@@ -18,3 +18,5 @@ Windows Size = 1 時，代表一次只傳一個封包
 當網路通暢時，設為1太沒效率，Windows Size 改設為3,一次傳3個封包，再回應一個 ACK
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Windows%20Size%20%E7%82%BA3.png?raw=true)
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/Windows%20size%203,%20lost.png?raw=true)
