@@ -19,6 +19,6 @@ Windows Size = 1 時，代表一次只傳一個封包
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Windows%20Size%20%E7%82%BA3.png?raw=true)
 
-- 在 Packet 5 有 lost 時，會再自動重傳一次，並回應 ACK
+- 在 Packet 5 有 lost 時，會再自動重傳一次，並回應 ACK 7
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Windows%20size%203,%20lost.png?raw=true)
