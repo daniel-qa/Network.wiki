@@ -41,4 +41,4 @@ mo
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/TCP%20%E9%80%A3%E7%B7%9A%EF%BC%8CRandom%20Port.png?raw=true)
 
-假如有一個 Web Server 80 port, 有三個 Client 端，  Random Port，是有可能重覆的
+假如有一個 Web Server 80 port, 有三個 Client 端來連線，  Random Port，是有可能重覆的
