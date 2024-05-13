@@ -45,4 +45,8 @@ mo
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/netstat%20-n%20%E7%9A%84%E7%A4%BA%E7%AF%844.png?raw=true)
 
+
+- 一台電腦，開三個瀏覽器
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/netstat%20-n%20%E7%9A%84%E7%A4%BA%E7%AF%845.png?raw=true)
+
