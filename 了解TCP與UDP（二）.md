@@ -24,3 +24,7 @@ Windows Size = 1 時，代表一次只傳一個封包
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Windows%20size%203,%20lost.png?raw=true)
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/TCP%20%E9%80%A3%E7%B7%9A%E7%9A%84%E5%9C%96%E7%A4%BA.png?raw=true)
+
+每一次的 TCP 連線，一定有來源 IP,來源 Port, 目的 IP,目的 Port
+
+可以用 **netstat -n** 來查看目前電腦的 TCP 連線
