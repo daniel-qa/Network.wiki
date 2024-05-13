@@ -38,3 +38,7 @@ Windows Size = 1 時，代表一次只傳一個封包
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/netstat%20-n%20%E7%9A%84%E7%A4%BA%E7%AF%843.png?raw=true)
 mo 
 一條連線，一定會有來源IP，來源 Port; port 會使用 1024後的 random port; 目的 ip 212, 目是 port 21, 就是我要連它的 FTP
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/TCP%20%E9%80%A3%E7%B7%9A%EF%BC%8CRandom%20Port.png?raw=true)
+
+假如有一個 Web Server 80 port, 有三個來源電腦，  Random Port，是有可能重覆的
