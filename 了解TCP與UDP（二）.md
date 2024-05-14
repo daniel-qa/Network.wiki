@@ -64,6 +64,8 @@ mo
 
 - TCP 中斷連線
 
-傳輸完畢，要中斷連線，必須要先跟對方說，對方說OK，對方說，我回Ok, 才算中斷連線
+傳輸完畢，要中斷連線，必須要先跟對方說，對方說OK，對方也跟我說要中斷連線，我回Ok, 才樣子雙方才會中斷連線
+
+UPD不需要做這些動作，所以 UDP 傳輸速度比較快
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/TCP%E4%B8%AD%E6%96%B7%E9%80%A3%E7%B7%9A.png?raw=true)
