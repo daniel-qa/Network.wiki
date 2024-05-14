@@ -56,4 +56,6 @@ mo
 
 透過這三個封包，協調好連線的設定條件，我們再開始連線
 
+有3個步驟，3個封包 
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/TCP%20%E9%80%A3%E7%B7%9A%EF%BC%8CSYN.png?raw=true)
