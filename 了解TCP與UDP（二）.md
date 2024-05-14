@@ -61,3 +61,7 @@ mo
 有3個步驟，3個封包 
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/TCP%20%E9%80%A3%E7%B7%9A%EF%BC%8CSYN.png?raw=true)
+
+- TCP 中斷連線
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/TCP%E4%B8%AD%E6%96%B7%E9%80%A3%E7%B7%9A.png?raw=true)
