@@ -74,3 +74,7 @@ ipconfig release ，IP 會釋放掉，網路會斷線
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/ipconfig%20renew.png?raw=true)
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/ipconfig%20renew%20%E8%A6%81%E5%88%B01%E5%80%8BIP.png?raw=true)
+
+* 用 Wireshark 的 Protocol 排序，抓 DHCP 封包
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/Wireshark%20%E6%8A%93%20DHCP%20%E5%B0%81%E5%8C%85.png?raw=true)
