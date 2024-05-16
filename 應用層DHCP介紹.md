@@ -62,3 +62,5 @@ ipconfig release ，IP 會釋放掉，網路會斷線
 * 網路卡設定自動取得 IP
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/%E7%B6%B2%E8%B7%AF%E5%8D%A1%E8%A8%AD%E5%AE%9A%E8%87%AA%E5%8B%95%E5%8F%96%E5%BE%97IP.png?raw=true)
+
+* 打開 Wireshark 開始抓網路卡的封包
