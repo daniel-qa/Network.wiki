@@ -86,3 +86,8 @@ ipconfig release ，IP 會釋放掉，網路會斷線
 因為是 DHCP Server 傳給 Client，哪一個 IP 和相關參數，因為是 DHCP Server要傳給 Client，所以我們知道 DHCP Server 用的是 UDP 67, DHCP Client 用的是 UDP 68 port 
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20Offer%20%E5%B0%81%E5%8C%85.png?raw=true)
+
+
+* DHCP Offer 封包的相關參數
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20Offer%20%E5%B0%81%E5%8C%85%E7%9A%84%E7%9B%B8%E9%97%9C%E5%8F%83%E6%95%B8.png?raw=true)
