@@ -6,4 +6,6 @@
 
 - 左邊是 DHCP Client，右邊是 DHCP Server 
 
+電腦在開機時，會透過廣播，找到 DHCP Server，並要求 ip address
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20%E9%80%9A%E8%A8%8A.png?raw=true)
