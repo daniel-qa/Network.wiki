@@ -56,3 +56,4 @@ ipconfig / renew
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20IP%20Release,%20Renew.png?raw=true)
 
+ipconfig release ，IP 會釋放掉，網路會斷線
