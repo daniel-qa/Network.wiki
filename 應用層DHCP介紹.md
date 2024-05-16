@@ -69,6 +69,6 @@ ipconfig release ，IP 會釋放掉，網路會斷線
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/ipconfig%20release.png?raw=true)
 
-* 用 ipconfig / renew 
+* 用 ipconfig / renew，重新要一個 IP
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/ipconfig%20renew.png?raw=true)
