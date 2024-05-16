@@ -78,3 +78,5 @@ ipconfig release ，IP 會釋放掉，網路會斷線
 * 用 Wireshark 的 Protocol 排序，抓 DHCP 封包
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Wireshark%20%E6%8A%93%20DHCP%20%E5%B0%81%E5%8C%85.png?raw=true)
+
+可以看到 Discover, Offer, Request, ACK，這4個DHCP 封包
