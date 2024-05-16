@@ -23,3 +23,5 @@ DCHP 收到要求，回應一個預先定義範圍內，且沒有被使用的 IP
 - Offer : 假如一台 DHCP Server 收到這個封包，就會回一個 Offer 的封包; Offer 封包內容包含我要給你什麼IP，Subnet mask,Default Gateway,DSN 等參數，還有我要租你這個IP多久
 
 - Request : 左邊的 DHCP Client 假如收到多台的 DHCP 都要租 IP給它，那它就會選擇其中一台DHCP Server 發出 Request，我就是要跟你租用這個 IP
+
+- ACK : 右邊的 DHCP Server 收到之後，就回一個 ACK 給左邊的 Client，這個 IP 就租給你
