@@ -36,4 +36,6 @@ DCHP 收到要求，回應一個預先定義範圍內，且沒有被使用的 IP
 
 我們在 Router 上面就會規劃1個 10 的網段 IP 範圍，和 20 的網段的 IP 範圍，來租 IP 給 Client 端
 
+- 左邊的電腦會不會租用到 20 這個網段的 IP 範圍? 答案是不會，因為左邊這個電腦發出的 DHCP 的廣播，只有10.1這個介面會收到，20.1這個介面是收不到的
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20%E4%BD%BF%E7%94%A8%E7%AF%84%E4%BE%8B.png?raw=true)
