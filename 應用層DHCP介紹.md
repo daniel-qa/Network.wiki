@@ -17,3 +17,5 @@
 DCHP 收到要求，回應一個預先定義範圍內，且沒有被使用的 IP,且包含 Subnet Mask, Default Gateway,DNS 相關的參數
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20%E9%80%9A%E8%A8%8A%E6%B5%81%E7%A8%8B.png?raw=true)
+
+- Discover
