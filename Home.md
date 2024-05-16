@@ -50,6 +50,7 @@ https://www.coursera.org/?utm_campaign=4900736&utm_content=b2c&utm_medium=partne
 * [了解TCP與UDP](https://github.com/daniel-qa/Network/wiki/%E4%BA%86%E8%A7%A3TCP%E8%88%87UDP)
 * [了解TCP與UDP（二）](https://github.com/daniel-qa/Network/wiki/%E4%BA%86%E8%A7%A3TCP%E8%88%87UDP%EF%BC%88%E4%BA%8C%EF%BC%89)
 * [應用層DHCP介紹](https://github.com/daniel-qa/Network/wiki/%E6%87%89%E7%94%A8%E5%B1%A4DHCP%E4%BB%8B%E7%B4%B9)
+* [應用層DNS介紹](https://github.com/daniel-qa/Network/wiki/%E6%87%89%E7%94%A8%E5%B1%A4DNS%E4%BB%8B%E7%B4%B9)
 
 # [網路偵測](https://github.com/daniel-qa/Network/wiki/%E7%B6%B2%E8%B7%AF%E5%81%B5%E6%B8%AC)
 
