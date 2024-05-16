@@ -8,4 +8,8 @@
 
 電腦在開機時，會透過廣播，找到 DHCP Server，並要求 ip address
 
+為什麼不用 TCP 點對點去找到這台 TCP Server? 
+
+假如要用 TCP 點對點，大前提，這台電腦必須要先有 IP，因為它目前沒有 IP, 所以不能用 TCP 點對對
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20%E9%80%9A%E8%A8%8A.png?raw=true)
