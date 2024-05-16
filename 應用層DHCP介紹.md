@@ -72,3 +72,5 @@ ipconfig release ，IP 會釋放掉，網路會斷線
 * 用 ipconfig / renew，重新要一個 IP
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/ipconfig%20renew.png?raw=true)
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/ipconfig%20renew%20%E8%A6%81%E5%88%B01%E5%80%8BIP.png?raw=true)
