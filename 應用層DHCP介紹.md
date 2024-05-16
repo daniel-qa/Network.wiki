@@ -48,5 +48,7 @@ DCHP 收到要求，回應一個預先定義範圍內，且沒有被使用的 IP
 
 * DEMO 抓 DHCP 封包
 
-
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/demo%E6%8A%93DHCP%E5%B0%81%E5%8C%85.png?raw=true)
+
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20IP%20Release,%20Renew.png?raw=true)
