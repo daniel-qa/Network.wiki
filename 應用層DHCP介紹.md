@@ -34,6 +34,6 @@ DCHP 收到要求，回應一個預先定義範圍內，且沒有被使用的 IP
 
 左邊的介面 IP是 10.1，右邊這個介面，IP 是 20.1
 
-我們在 Router 上面就會規劃1個 10.1 的 IP 範圍，和 20.1 的 IP 範圍
+我們在 Router 上面就會規劃1個 10 的網段 IP 範圍，和 20 的網段的 IP 範圍
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20%E4%BD%BF%E7%94%A8%E7%AF%84%E4%BE%8B.png?raw=true)
