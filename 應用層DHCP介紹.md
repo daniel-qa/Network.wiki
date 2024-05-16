@@ -28,4 +28,6 @@ DCHP 收到要求，回應一個預先定義範圍內，且沒有被使用的 IP
   
   透過這4個封包，左邊這個 DHCP Client 就可以租到一個浮動 IP
 
+- 實務上，我們不想為了DHCP 的服務還要浪費一台電腦，所以我們常常會把 DHCP 的角色設在 Router 上面
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20%E4%BD%BF%E7%94%A8%E7%AF%84%E4%BE%8B.png?raw=true)
