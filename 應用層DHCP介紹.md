@@ -50,5 +50,9 @@ DCHP 收到要求，回應一個預先定義範圍內，且沒有被使用的 IP
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/demo%E6%8A%93DHCP%E5%B0%81%E5%8C%85.png?raw=true)
 
+ipconfig / release
+
+ipconfig / renew
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20IP%20Release,%20Renew.png?raw=true)
+
