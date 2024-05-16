@@ -43,3 +43,5 @@ DCHP 收到要求，回應一個預先定義範圍內，且沒有被使用的 IP
 因為是 10.1 這個介面收到廣播，所以它會從 10 這個網段，分配1個 IP 給左邊的電腦，所以左邊的電腦就不會拿到 20 的 IP
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20%E4%BD%BF%E7%94%A8%E7%AF%84%E4%BE%8B.png?raw=true)
+
+家中如果有使用 IP 分享器，或 WIFI AP，它本身就是一台 Router，同時它還會扮演 DHCP Server 的角色
