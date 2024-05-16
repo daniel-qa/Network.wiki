@@ -27,3 +27,5 @@ DCHP 收到要求，回應一個預先定義範圍內，且沒有被使用的 IP
 - ACK : 右邊的 DHCP Server 收到之後，就回一個 ACK 給左邊的 Client，這個 IP 就租給你，它會把這個 IP Mark 起來，在租約時間之內，就不能再租給別人
   
   透過這4個封包，左邊這個 DHCP Client 就可以租到一個浮動 IP
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20%E4%BD%BF%E7%94%A8%E7%AF%84%E4%BE%8B.png?raw=true)
