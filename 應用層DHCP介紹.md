@@ -91,3 +91,7 @@ ipconfig release ，IP 會釋放掉，網路會斷線
 * DHCP Offer 封包的相關參數
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20Offer%20%E5%B0%81%E5%8C%85%E7%9A%84%E7%9B%B8%E9%97%9C%E5%8F%83%E6%95%B8.png?raw=true)
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20Offer%20%E5%B0%81%E5%8C%85%E7%9A%84%E7%9B%B8%E9%97%9C%E5%8F%83%E6%95%B82.png?raw=true)
+
+Router IP , 和兩台 DNS Server
