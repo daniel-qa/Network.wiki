@@ -1,8 +1,9 @@
 # 應用層DHCP介紹
 
-* DHCP 在 OSI 模式的第七層
+- DHCP 在 OSI 模式的第七層
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20SOI%E7%AC%AC%E4%B8%80%E5%B1%A4.png?raw=true)
 
+- 左邊是 DHCP Client，右邊是 DHCP Server 
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20%E9%80%9A%E8%A8%8A.png?raw=true)
