@@ -80,3 +80,9 @@ ipconfig release ，IP 會釋放掉，網路會斷線
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/Wireshark%20%E6%8A%93%20DHCP%20%E5%B0%81%E5%8C%85.png?raw=true)
 
 可以看到 Discover, Offer, Request, ACK，這4個DHCP 封包
+
+* 查看 Offer 封包
+
+因為是 DHCP Server 傳給 Client，哪一個 IP 和相關參數，因為是 DHCP Server要傳給 Client，所以我們知道 DHCP Server 用的是 UDP 67, DHCP Client 用的是 UDP 68 port 
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20Offer%20%E5%B0%81%E5%8C%85.png?raw=true)
