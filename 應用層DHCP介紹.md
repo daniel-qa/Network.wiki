@@ -19,3 +19,5 @@ DCHP 收到要求，回應一個預先定義範圍內，且沒有被使用的 IP
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20%E9%80%9A%E8%A8%8A%E6%B5%81%E7%A8%8B.png?raw=true)
 
 - Discover : 發出 Discover 的封包，去找有沒有 DHCP Server,可不可以給我一個 IP
+
+- Offer : 假如一台 DHCP Server 收到這個封包，就會回一個 Offer 的封包
