@@ -30,4 +30,8 @@ DCHP 收到要求，回應一個預先定義範圍內，且沒有被使用的 IP
 
 - 實務上，我們不想為了DHCP 的服務還要浪費一台電腦，所以我們常常會把 DHCP 的角色設在 Router 上面
 
+假設我們這個 Router 有兩個介面，兩個網段，這兩個網段的廣播，我們這台 Router 都會收到，
+
+左邊的介面 IP是 10.1，右邊這個介面，IP 是 20.1
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/DHCP%20%E4%BD%BF%E7%94%A8%E7%AF%84%E4%BE%8B.png?raw=true)
