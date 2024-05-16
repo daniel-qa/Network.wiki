@@ -65,6 +65,6 @@ ipconfig release ，IP 會釋放掉，網路會斷線
 
 * 打開 Wireshark 開始抓網路卡的封包
 
-* 用 ipconfig / release 釋放掉 IP
+* 用 ipconfig / release 把我的 IP釋放掉
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC3/ipconfig%20release.png?raw=true)
