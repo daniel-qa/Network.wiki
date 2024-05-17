@@ -54,3 +54,8 @@ C:\Windows\System32\drivers\etc\hosts
 * Ping 新 DNS
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/ping%20%E6%96%B0DNS.png?raw=true)
+
+
+* DNS 申請
+
+https://www.namecheap.com/
