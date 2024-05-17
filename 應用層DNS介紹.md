@@ -68,3 +68,5 @@ https://www.namecheap.com/
 * DNS Type
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/DNS%20Type.png?raw=true)
+
+CNAME，別名
