@@ -23,3 +23,6 @@ asus 必須向 com 註冊，com 必須向 tw 註註，tw 必須向 root 註冊�
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/ipconfig%20%E6%9F%A5%20DNS.png?raw=true)
 
 168.95.1.1 這台是中華電信的 DNS Server
+
+* DNS 名稱查詢過程
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/DNS%E5%90%8D%E7%A8%B1%E6%9F%A5%E8%A9%A2%E9%81%8E%E7%A8%8B.png?raw=true)
