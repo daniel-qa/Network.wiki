@@ -34,4 +34,8 @@ asus 必須向 com 註冊，com 必須向 tw 註註，tw 必須向 root 註冊�
 * Host 檔名稱解析
 
 displaydns 這個指令，可以查詢本機的 cache
+
+```
+ipconfig /displaydns
+```
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/Hosts%E6%AA%94%E5%90%8D%E7%A8%B1%E8%A7%A3%E6%9E%90.png?raw=true)
