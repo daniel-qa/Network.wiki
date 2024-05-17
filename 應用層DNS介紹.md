@@ -62,4 +62,5 @@ https://www.namecheap.com/
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/namecheap%20%E7%94%B3%E8%AB%8BDNS.png?raw=true)
 
+* namecheap DNS管理介面
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/namecheap%20DNS%E7%AE%A1%E7%90%86.png?raw=true)
