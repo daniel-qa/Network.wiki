@@ -41,4 +41,9 @@ displaydns 這個指令，可以查詢本機的 cache
 ipconfig /displaydns
 ```
 
-![](displaydns 這個指令，可以查詢本機的 cache  ``` ipconfig /displaydns ```)
+displaydns 這個指令，可以查詢本機的 cache  
+
+``` 
+ipconfig /displaydns 
+```
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/displaydns%20%E6%9F%A5%E8%A9%A2%E7%B5%90%E6%9E%9C.png?raw=true)
