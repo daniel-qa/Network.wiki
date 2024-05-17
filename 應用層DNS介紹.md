@@ -21,3 +21,5 @@ asus 必須向 com 註冊，com 必須向 tw 註註，tw 必須向 root 註冊�
 * ipconfig 查本機 DNS Server IP
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/ipconfig%20%E6%9F%A5%20DNS.png?raw=true)
+
+168.95.1.1 這台是中華電信的 DNS Server
