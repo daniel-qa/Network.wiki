@@ -11,3 +11,5 @@ DNS 在最初的設計，是階層式的架構，就不用一台一台 DNS Serve
 全世界每一家公司都有一台DNS，如果要一台一台問，就問不完了
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/DNS%20Server%20%E7%AF%84%E4%BE%8B.png?raw=true)
+
+Root 是固定的，只要找不到，就由 Root 往下一個一個問
