@@ -28,3 +28,5 @@ asus 必須向 com 註冊，com 必須向 tw 註註，tw 必須向 root 註冊�
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/DNS%E5%90%8D%E7%A8%B1%E6%9F%A5%E8%A9%A2%E9%81%8E%E7%A8%8B.png?raw=true)
 
 如果有查過的DNS，會記在 cache，如果查不到，會去找 hosts 檔，hosts 這個文字檔可以讓我們定義某一個名字 IP是多少
+
+當1 和 2 都查不到，才會去查本機自定義的中華電信 DNS Server，中華電信的 DNS Server 會去查它自己的 Database，有沒有我要問的這一台，沒有的話，再去查它自己的 cache，有沒有曾經問過這一筆，再沒有的話，再去問根，一層一層問下來
