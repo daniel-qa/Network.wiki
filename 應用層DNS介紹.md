@@ -48,3 +48,5 @@ ipconfig /displaydns
 ```
 C:\Windows\System32\drivers\etc\hosts
 ```
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/%E4%BF%AE%E6%94%B9%20hosts%20%E6%AA%94.png?raw=true)
