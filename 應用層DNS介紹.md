@@ -30,3 +30,8 @@ asus 必須向 com 註冊，com 必須向 tw 註註，tw 必須向 root 註冊�
 如果有查過的DNS，會記在 cache，如果查不到，會去找 hosts 檔，hosts 這個文字檔可以讓我們定義某一個名字 IP是多少
 
 當1 和 2 都查不到，才會去查本機自定義的中華電信 DNS Server，中華電信的 DNS Server 會去查它自己的 Database，有沒有我要問的這一台，沒有的話，再去查它自己的 cache，有沒有曾經問過這一筆，再沒有的話，再去問根，一層一層問下來
+
+* Host 檔名稱解析
+
+displaydns 這個指令，可以查詢本機的 cache
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/Hosts%E6%AA%94%E5%90%8D%E7%A8%B1%E8%A7%A3%E6%9E%90.png?raw=true)
