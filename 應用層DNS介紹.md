@@ -17,3 +17,7 @@ root 是固定的，只要找不到，就由 Root 往下一個一個問，只要
 asus 必須向 com 註冊，com 必須向 tw 註註，tw 必須向 root 註冊，每一層 DNS，都必須向它的上一層註冊，DNS 就是這種階層的架構
 
 只要透過根，我只要問4台，全世界任何任何一台，一筆我都問的到
+
+* ipconfig 查本機 DNS Server IP
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/ipconfig%20%E6%9F%A5%20DNS.png?raw=true)
