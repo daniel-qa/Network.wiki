@@ -71,5 +71,6 @@ https://www.namecheap.com/
 
 CNAME，別名
 
+NS Record，Sub Domain
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/Sub%20Domain.png?raw=true)
