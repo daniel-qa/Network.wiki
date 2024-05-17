@@ -26,3 +26,5 @@ asus 必須向 com 註冊，com 必須向 tw 註註，tw 必須向 root 註冊�
 
 * DNS 名稱查詢過程
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/DNS%E5%90%8D%E7%A8%B1%E6%9F%A5%E8%A9%A2%E9%81%8E%E7%A8%8B.png?raw=true)
+
+如果有查過的DNS，會記在 cache，如果查不到，會去找 hosts 檔，hosts 這個文字檔可以讓我們定義某一個名字 IP是多少
