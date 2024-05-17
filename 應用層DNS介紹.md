@@ -3,3 +3,7 @@
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/DNS%E5%90%8D%E7%A8%B1%E8%A7%A3%E6%9E%90.png?raw=true)
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/DNS%20%E5%9C%A8%20OSI%20%E7%AC%AC%E4%B8%83%E5%B1%A4.png?raw=true)
+
+* DNS Server 範例
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/DNS%20Server%20%E7%AF%84%E4%BE%8B.png?raw=true)
