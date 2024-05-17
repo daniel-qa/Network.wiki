@@ -12,4 +12,4 @@ DNS 在最初的設計，是階層式的架構，就不用一台一台 DNS Serve
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/DNS%20Server%20%E7%AF%84%E4%BE%8B.png?raw=true)
 
-root 是固定的，只要找不到，就由 Root 往下一個一個問
+root 是固定的，只要找不到，就由 Root 往下一個一個問，只要找四台，就可以得到答案
