@@ -64,3 +64,7 @@ https://www.namecheap.com/
 
 * namecheap DNS管理介面
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/namecheap%20DNS%E7%AE%A1%E7%90%86.png?raw=true)
+
+* DNS Type
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/DNS%20Type.png?raw=true)
