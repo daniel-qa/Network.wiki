@@ -63,3 +63,7 @@ VPN 它是一種封裝的技術;
 VPN 透過 Internet，用租費 800多，頻寬 100M，優點省錢，簡單講 VPN 就是一種封裝的技術，它在 Private IP 的表頭，前面再包了一個 Public IP 的表頭，
 
 我想比較一下前面講的 NAT, NAT 是把前面的 Private IP 換成 Public IP, NAT 它只有一個表頭，它沒有兩個表頭，
+
+* VNP Tunnel
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Tunnel.png?raw=true)
