@@ -43,3 +43,7 @@ VPN 和專線的差別，就是中間走 Internet，優點就是便宜，以中�
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Tunnel,%20Site%20to%20Site%20VPN.png?raw=true)
 
 但台北的 Private IP 要透過中華電信 ISP上Internet，ISP看到 Private IP，就直接幫你擋掉，這時候，兩邊就需要有 VPN 這種設備
+
+VPN 它是一種封裝的技術; 
+
+左邊台北 10.2 要連高雄 20.3，這兩個都是 Private IP
