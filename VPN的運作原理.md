@@ -101,7 +101,9 @@ VPN 透過封裝，就可以把 Tunnel 模擬成一條隧道，讓兩邊會通�
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20Outbound%20%E7%AC%AC%E4%BA%8C%E5%8F%B0%20VPN.png?raw=true)
 
-Inbound 有 Public IP，和 Private IP
+Inbound 前面有Public IP，後面有 Private IP
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20Inbound%20%E7%AC%AC%E4%BA%8C%E5%8F%B0%20VPN.png?raw=true)
 
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20Inbound%20%E7%AC%AC%E4%BA%8C%E5%8F%B0%20VPN%202.png?raw=true)
