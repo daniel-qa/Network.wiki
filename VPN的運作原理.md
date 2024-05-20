@@ -76,4 +76,14 @@ VPN 透過封裝，就可以把 Tunnel 模擬成一條隧道，讓兩邊會通�
 
 * Tunnel Example
 
+左邊是台北的網段，192.168.10.2，右邊是高雄的網段，192.168.30.2，兩邊都是 Private IP
+
+台北這台 VPN，這個介面 有接中華電信ISP，所以會拿到一個 Public IP, 200.100.10.2, 
+
+高雄這台 VPN，這個介面 也有接中華電信ISP，所以會拿到一個 Public IP, 200.100.20.2,
+
+左邊台北 10.2 要 ping 高雄 30.2，首先封包會先經過台北的 VPN, 台北的 VPN 會在前面封裝一個 Public IP,
+
+來源是 200.100.10.2，目的是 200.100.20.2，傳到高雄的 VPN，高雄的 VPN 會把前面的 Public IP 剖掉，剩下 Private IP, 再傳給 30.2
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/Tunnel%20Example.png?raw=true)
