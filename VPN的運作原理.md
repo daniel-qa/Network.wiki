@@ -91,3 +91,7 @@ VPN 透過封裝，就可以把 Tunnel 模擬成一條隧道，讓兩邊會通�
 * 觀察封包經過台北VPN 時的 Outbound
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20Outbound.png?raw=true)
+
+有兩個標頭，一個 Private IP, 一個 Public IP
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20Outbound%20%E8%A1%A8%E9%A0%AD.png?raw=true)
