@@ -29,4 +29,13 @@ Private的特性;只要 ISP 看到 Private IP, 就會把這個封包擋掉，所
 
 今天我們要讓台北一百台電腦和高雄一百台電腦能互通，我們常用的有兩種作法
 
+第一種，是向中華電信申請一條專線，你看圖裡真的有一條線，從台北辦公室一直串到高雄辦公室，這邊並沒有提到 Internet，所以我們全部都用 Private IP，兩邊的電腦就可以互通，
+也是因為沒有透過 Internet，所以兩邊的資料相對比較安全
+
+專線的缺點，它的價錢很貴，速度又慢，這條線的月租費，會跟這條線的速度和距離成正比
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/%E5%B0%88%E7%B7%9A%E6%9E%B6%E6%A7%8B%E5%9C%96.png?raw=true)
+
+若要省錢，我們可以使用 Site To Site VPN
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Tunnel,%20Site%20to%20Site%20VPN.png?raw=true)
