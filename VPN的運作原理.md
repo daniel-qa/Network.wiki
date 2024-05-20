@@ -124,3 +124,5 @@ Inbound 前面有Public IP，後面有 Private IP
 * 左邊這台10::2 要去 ping 這台 30::2
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20IPv6.png?raw=true)
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20IPv6%20Inbound.png?raw=true)
