@@ -97,7 +97,7 @@ VPN 透過封裝，就可以把 Tunnel 模擬成一條隧道，讓兩邊會通�
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20Outbound%20%E8%A1%A8%E9%A0%AD.png?raw=true)
 
 
-* 封包跑到高雄的 VPN，觀察 Outbound，只有 Private IP, 
+* 封包跑到高雄的 VPN，觀察 Outbound，只有 Private IP，它再把封包傳給 30.2 
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20Outbound%20%E7%AC%AC%E4%BA%8C%E5%8F%B0%20VPN.png?raw=true)
 
