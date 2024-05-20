@@ -112,3 +112,5 @@ Inbound 前面有Public IP，後面有 Private IP
 * Tunnel 就是一種封裝的技術，它可以應用在各種情況
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/Tunnel%20Example%202.png?raw=true)
+
+左邊台北是 IPv6 的網段 200.1.1.1.10::/64，右邊高雄是 IPv6 的網段 200.1.1.1.30::/64
