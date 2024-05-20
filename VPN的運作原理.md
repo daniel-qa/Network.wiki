@@ -134,3 +134,5 @@ Out bound 會在前面再包一層 IPv4 的表頭
 * 封包到第二台 VPN，觀察 Inbound 和 Outbound
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20IPv6%20%E7%AC%AC%E4%BA%8C%E5%8F%B0VPN.png?raw=true)
+
+Inbound 時，有 IPv4 和 IPv6 的表頭，Outbound 時，已經剖掉 IPv4 的表頭，只剩下 IPv6, 再把這個封包傳給30::2
