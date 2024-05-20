@@ -1,3 +1,11 @@
 # VPN的運作原理
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20%E8%99%9B%E6%93%AC%E7%B6%B2%E8%B7%AF.png?raw=true)
+
+
+* VPN 種類
+
+VPN 有兩種，一種是 Site to Site 網段對網段的 VPN，另一種叫 Remote Acccess VPN 遠端存取 VPN 
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20%E7%A8%AE%E9%A1%9E.png?raw=true)
+
