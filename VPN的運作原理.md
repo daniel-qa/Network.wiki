@@ -9,4 +9,6 @@ VPN 有兩種，一種是 Site to Site 網段對網段的 VPN，另一種叫 Rem
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20%E7%A8%AE%E9%A1%9E.png?raw=true)
 
+* 復習:私有 IP 包含
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/%E7%A7%81%E6%9C%89IP%E7%AF%84%E5%9C%8D.png?raw=true)
