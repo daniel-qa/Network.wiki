@@ -51,3 +51,15 @@ VPN 它是一種封裝的技術;
 因為這個是 Private IP, VPN 會在這個封包的前面，再封包一個 Public IP, 這樣子，這個封包才能連上 Internet, 因為 VPN 這個介面有連線中華電信 ISP，不管是固接或是撥接
 
 這個介面都會有一個 Public IP，同樣的，高雄VPN 這個介面，也有連接 ISP，它也會拿到一個 Public IP
+
+當封包要出去時，台北這台VPN，它就會用這個介面的Public IP 當來源，1.1.1.1，用高雄這個介面的 Public IP 當目的，2.2.2.2，封裝在這個封包的前面，
+
+這時候，這個封包就會有兩個表頭，前面是 Public IP, 後面是 Private IP, 當中華電信ISP收到這個封包，它看到你的目的是 2.2.2.2 這個 Public IP, 
+
+它就會往下，一直幫你傳到高雄這個 VPN，當高雄這台 VPN 收到之後，再把粉紅色這個表頭抹掉，剩下橘色這個表頭，你的目的是要到 20.3，再把這個封包丟到 20.3
+
+這樣子，我兩邊的 Private IP, 中間透過 Internet , 就可以互通
+
+VPN 透過 Internet，用租費 800多，頻寬 100M，優點省錢，簡單講 VPN 就是一種封裝的技術，它在 Private IP 的表頭，前面再包了一個 Public IP 的表頭，
+
+我想比較一下前面講的 NAT, NAT 是把前面的 Private IP 換成 Public IP, NAT 它只有一個表頭，它沒有兩個表頭，
