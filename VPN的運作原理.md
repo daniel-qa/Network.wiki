@@ -87,3 +87,7 @@ VPN 透過封裝，就可以把 Tunnel 模擬成一條隧道，讓兩邊會通�
 來源是 200.100.10.2，目的是 200.100.20.2，傳到高雄的 VPN，高雄的 VPN 會把前面的 Public IP 剖掉，剩下 Private IP, 再傳給 30.2
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/Tunnel%20Example.png?raw=true)
+
+* 觀察封包經過台北VPN 時的 Outbound
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20Outbound.png?raw=true)
