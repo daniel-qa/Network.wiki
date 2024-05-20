@@ -121,4 +121,6 @@ Inbound 前面有Public IP，後面有 Private IP
 
 這個封包就會從台北到高雄這個 Router, 高雄這台 Router 收到後，再把前面的 IPv4 的表頭剖掉，剩下 IPv6 的表頭，再傳30::2
 
+* 左邊這台10::2 要去 ping 這台 30::2
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20IPv6.png?raw=true)
