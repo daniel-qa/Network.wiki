@@ -113,4 +113,11 @@ Inbound 前面有Public IP，後面有 Private IP
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/Tunnel%20Example%202.png?raw=true)
 
-左邊台北是 IPv6 的網段 200.1.1.1.10::/64，右邊高雄是 IPv6 的網段 200.1.1.1.30::/64
+左邊台北是 IPv6 的網段 200.1.1.1.10::/64，右邊高雄是 IPv6 的網段 200.1.1.1.30::/64，但是 Internet 是走 IPv4，
+
+那我怎麼能夠讓兩邊 IPv6 的電腦互通，這時候，我們就可以用 Tunnel 封裝的技術，
+
+10::2 要傳給 20::2，這是 IPv6 的表頭，當它傳到台北的 Router, 要從這個介面出去的時候，再包一個 IPv4 的表頭，
+
+這個封包就會從台北到高雄這個 Router, 高雄這台 Router 收到後，再把前面的 IPv4 的表頭剖掉，剩下 IPv6 的表頭，再傳30::2
+
