@@ -126,3 +126,7 @@ Inbound 前面有Public IP，後面有 Private IP
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20IPv6.png?raw=true)
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20IPv6%20Inbound.png?raw=true)
+
+Out bound 會在前面再包一層 IPv4 的表頭
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20IPv6%20Outbound.png?raw=true)
