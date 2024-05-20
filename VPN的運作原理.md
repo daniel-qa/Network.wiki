@@ -130,3 +130,7 @@ Inbound 前面有Public IP，後面有 Private IP
 Out bound 會在前面再包一層 IPv4 的表頭
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20IPv6%20Outbound.png?raw=true)
+
+* 封包到第二台 VPN，觀察 Inbound 和 Outbound
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Example%20IPv6%20%E7%AC%AC%E4%BA%8C%E5%8F%B0VPN.png?raw=true)
