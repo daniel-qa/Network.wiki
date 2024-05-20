@@ -66,4 +66,5 @@ VPN 透過 Internet，用租費 800多，頻寬 100M，優點省錢，簡單講 
 
 * VNP Tunnel
 
+我們常常把 VPN 比喻成 Tunnel 隊道
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Tunnel.png?raw=true)
