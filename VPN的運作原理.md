@@ -21,4 +21,4 @@ VPN 有兩種，一種是 Site to Site 網段對網段的 VPN，另一種叫 Rem
 
 Private的特性;只要 ISP 看到 Private IP, 就會把這個封包擋掉，所以公司內部的 Private 無法連上 Internet，Internet 也無法連上公司內部的 Private IP
 
-相對，Private IP 比較安全，
+相對，Private IP 比較安全，假如你想要讓 Private IP 可以連上 Internet，就需要 NAT 這種設備
