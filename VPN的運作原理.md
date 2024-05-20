@@ -25,4 +25,6 @@ Private的特性;只要 ISP 看到 Private IP, 就會把這個封包擋掉，所
 
 * 範例-專線架構圖
 
+有兩間分公司，一間在台北，一間在高雄，內網都規劃為 192.168
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/%E5%B0%88%E7%B7%9A%E6%9E%B6%E6%A7%8B%E5%9C%96.png?raw=true)
