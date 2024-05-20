@@ -73,3 +73,7 @@ VPN 透過 Internet，用租費 800多，頻寬 100M，優點省錢，簡單講 
 VPN 透過封裝，就可以把 Tunnel 模擬成一條隧道，讓兩邊會通，因為中間會通過 Internet，比較不安全，所以它還會把傳輸中的封包加密，好比專線一樣安全
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Tunnel.png?raw=true)
+
+* Tunnel Example
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/Tunnel%20Example.png?raw=true)
