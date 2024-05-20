@@ -18,3 +18,5 @@ VPN 有兩種，一種是 Site to Site 網段對網段的 VPN，另一種叫 Rem
 256個 C，192.168.0 到 192.168.255
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/%E7%A7%81%E6%9C%89IP%E7%AF%84%E5%9C%8D.png?raw=true)
+
+Private的特性;只要 ISP 看到 Private IP, 就會把它擋掉
