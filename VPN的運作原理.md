@@ -38,4 +38,8 @@ Private的特性;只要 ISP 看到 Private IP, 就會把這個封包擋掉，所
 
 若要省錢，我們可以使用 Site To Site VPN
 
+VPN 和專線的差別，就是中間走 Internet，優點就是便宜，以中華電信的光世代，月租費800多，速度就有100M,
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20Tunnel,%20Site%20to%20Site%20VPN.png?raw=true)
+
+但台北的 Private IP 要透過中華電信 ISP上Internet，ISP看到 Private IP，就直接幫你擋掉，這時候，兩邊就需要有 VPN 這種設備
