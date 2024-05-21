@@ -7,3 +7,6 @@
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/Remote%20Access%20VPN.png?raw=true)
 
 只要我的電腦能連上 Internet,就能連到公司 VPN 的 Public IP,
+
+我要連到 200.100.6.6，我們在 VPN 上就可以設一個帳號密碼，除非你帳號密碼對，我才讓你撥通，所謂撥通，就是連通的意思
+
