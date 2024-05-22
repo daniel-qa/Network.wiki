@@ -15,3 +15,8 @@
 我們會在這台 DHCP 規劃一個內部 Private IP 的範圍，假如你的帳號密碼對，我就會從這個 Private IP 的範圍內配一個 IP 給你
 
 這時你的筆電就會多一個 IP, 192.168.3.X 的 IP
+
+假如我要去連這台 File Server 3.220，這時候，我的封包就會封裝兩個表頭，裡面是 3.X 要去連 3.220 這台 File Server, 
+
+前面的封包還要封裝 Public IP, 封包才能連上 Internet
+
