@@ -41,3 +41,9 @@ VPN 是一種封裝的技術，所以它會有兩個表頭，我在 Private IP �
 透過 Internet 的好處，除了速度快，方便，又便宜
 
 在 Internet 傳輸時，你可以決定橘色這一塊是不是要加密，粉紅色的這一塊，是不能做加密的，不然封包就無法辯識封包的來源 IP
+
+* 範例
+
+筆電 ping 公司 File Server
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/%E7%AD%86%E9%9B%BB%20ping%20%E5%85%AC%E5%8F%B8%20File%20Server.png?raw=true)
