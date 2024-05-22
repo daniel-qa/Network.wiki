@@ -76,6 +76,6 @@ VPN 連線後，觀察 ipconf, 會多一個內部 IP, 這個就是 VPN 透過 DH
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/%E7%AD%86%E9%9B%BB%20ping%20%E5%85%AC%E5%8F%B8%20File%20Server-%E9%80%A3%E7%BA%8C%20%20ping.png?raw=true)
 
-Wireshark 抓 VPN 封包，只能查看 VPN 的 Public IP, 打開封包，看不到內部 IP，因為連線時，有選擇加密
+Wireshark 抓 VPN 封包，只能查看 VPN 的 Public IP, 打開封包，看不到內部 IP，因為是在設 PPP的撥接時，我們有設需要加密
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/WireShark%20%E6%8A%93VPN%E5%B0%81%E5%8C%85.png?raw=true)
