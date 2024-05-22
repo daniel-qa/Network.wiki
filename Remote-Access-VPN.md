@@ -55,3 +55,7 @@ VPN 內容-目的主機 IP
 VPN 安全性-資料加密
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20%E5%AE%89%E5%85%A8%E6%80%A7-%E8%B3%87%E6%96%99%E5%8A%A0%E5%AF%86.png?raw=true)
+
+VPN 輸入帳密，進行連線
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20%E8%BC%B8%E5%85%A5%E5%B8%B3%E8%99%9F%E5%AF%86%E7%A2%BC%E7%99%BB%E5%85%A5VPN.png?raw=true)
