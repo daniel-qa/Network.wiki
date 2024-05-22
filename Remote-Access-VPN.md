@@ -20,5 +20,9 @@
 
 前面的封包還要封裝 Public IP, 封包才能連上 Internet,來源 5.5 是我筆電的 Public IP, 目的 6.6 是 VPN 對外的 Public IP，
 
-因為前面是 Public IP, 所以 ISP 就可以幫你連上 Internet
+因為前面是 Public IP, 所以 ISP 就可以幫你連上 Internet，幫你傳到 VPN, 
+
+VPN 到封包後，就會幫你把前面的 Public IP 剖掉，這時候，這個封包就剩下內部的 Private IP, 
+
+VPN 看到你目的 IP 是 3.220 ，就幫你把這個封包傳到 3.220 的 File Server
 
