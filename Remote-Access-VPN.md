@@ -94,3 +94,5 @@ WireShark 抓內部網路封包
 可以看明明白白，沒有加密
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/WireShark%20%E6%8A%93%E5%85%A7%E9%83%A8%E7%B6%B2%E8%B7%AF%E5%B0%81%E5%8C%85.png?raw=true)
+
+這就說明加密只有從 VPN Clinet 到 VPN Server 這段，封包在內部網路傳輸這一段是沒有加密的 
