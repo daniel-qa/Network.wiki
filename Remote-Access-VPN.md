@@ -60,6 +60,10 @@ VPN 輸入帳密，進行連線
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20%E8%BC%B8%E5%85%A5%E5%B8%B3%E8%99%9F%E5%AF%86%E7%A2%BC%E7%99%BB%E5%85%A5VPN.png?raw=true)
 
-VPN 連線後，觀察 ipconf, 會多一個內部 IP
+VPN 連線後，觀察 ipconf, 會多一個內部 IP, 這個就是 VPN 透過 DHCP 給我們公司內網的一個 Prvate IP
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20%E5%A4%96%E9%83%A8IP.png?raw=true)
+
+筆電 ping 公司 file server, 可以 Ping 通
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/%E7%AD%86%E9%9B%BB%20ping%20%E5%85%AC%E5%8F%B8%20File%20Server%20-%20Success.png?raw=true)
