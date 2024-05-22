@@ -59,3 +59,7 @@ VPN 安全性-資料加密
 VPN 輸入帳密，進行連線
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20%E8%BC%B8%E5%85%A5%E5%B8%B3%E8%99%9F%E5%AF%86%E7%A2%BC%E7%99%BB%E5%85%A5VPN.png?raw=true)
+
+VPN 連線後，觀察 ipconf, 會多一個內部 IP
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20%E5%A4%96%E9%83%A8IP.png?raw=true)
