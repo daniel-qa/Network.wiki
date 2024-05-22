@@ -44,6 +44,10 @@ VPN 是一種封裝的技術，所以它會有兩個表頭，我在 Private IP �
 
 * 範例
 
-筆電 ping 公司 File Server
+筆電 ping 公司 File Server,無法連通
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/%E7%AD%86%E9%9B%BB%20ping%20%E5%85%AC%E5%8F%B8%20File%20Server.png?raw=true)
+
+VPN 內容-目的主機 IP
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20%E5%85%A7%E5%AE%B9-%E7%9B%AE%E7%9A%84%E4%B8%BB%E6%A9%9F.png?raw=true)
