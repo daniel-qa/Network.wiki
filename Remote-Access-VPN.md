@@ -71,3 +71,7 @@ VPN 連線後，觀察 ipconf, 會多一個內部 IP, 這個就是 VPN 透過 DH
 檔案總管，連到公司 220 File Server 的 C 槽，可以進行檢視和檔案的新增/刪除/修改，剪下，貼上的操作
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/%E6%AA%94%E6%A1%88%E7%B8%BD%E7%AE%A1%EF%BC%8C%E9%80%A3%E5%88%B0%E5%85%AC%E5%8F%B8%20File%20Server.png?raw=true)
+
+連續 ping 公司 Filer Server
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/%E7%AD%86%E9%9B%BB%20ping%20%E5%85%AC%E5%8F%B8%20File%20Server-%E9%80%A3%E7%BA%8C%20%20ping.png?raw=true)
