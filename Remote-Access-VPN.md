@@ -51,3 +51,7 @@ VPN 是一種封裝的技術，所以它會有兩個表頭，我在 Private IP �
 VPN 內容-目的主機 IP
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20%E5%85%A7%E5%AE%B9-%E7%9B%AE%E7%9A%84%E4%B8%BB%E6%A9%9F.png?raw=true)
+
+VPN 安全性-資料加密
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC4/VPN%20%E5%AE%89%E5%85%A8%E6%80%A7-%E8%B3%87%E6%96%99%E5%8A%A0%E5%AF%86.png?raw=true)
