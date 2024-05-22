@@ -18,5 +18,7 @@
 
 假如我要去連這台 File Server 3.220，這時候，我的封包就會封裝兩個表頭，裡面是 3.X 要去連 3.220 這台 File Server, 
 
-前面的封包還要封裝 Public IP, 封包才能連上 Internet
+前面的封包還要封裝 Public IP, 封包才能連上 Internet,來源 5.5 是我筆電的 Public IP, 目的 6.6 是 VPN 對外的 Public IP，
+
+因為前面是 Public IP, 所以 ISP 就可以幫你連上 Internet
 
