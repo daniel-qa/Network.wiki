@@ -39,5 +39,6 @@ iptable -A FORWARD -i eth0 -o eth1 -j ACCEPT
 
 Intertnet 可以寄信給公司的 mail server
 
+和圖形介面的差別，我就可以用滑鼠來選，不用下指令
 
 
