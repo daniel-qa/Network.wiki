@@ -19,4 +19,8 @@ eth2, 這個介面，我接到公司的內部網段，這個網段會有員工�
 
 * Linux iptalbe
 
+雖然使用指令，但和圖介面的觀念是一樣的，
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/Firewall%20linux%20iptable.png?raw=true)
+
+iptable -A FORWARD -i eth0 -o eth1 -j ACCEPT
