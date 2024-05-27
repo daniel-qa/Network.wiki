@@ -35,3 +35,9 @@ iptable -A FORWARD -i eth0 -o eth1 -j ACCEPT
 
 也就是 Internet 的使用者，從防火牆連入公司 DMZ 的網段，我接受允許它可以連入
 
+這樣 Internet 的使用者可以連到公司的 web, 看到公司的網頁，
+
+Intertnet 可以寄信給公司的 mail server
+
+
+
