@@ -5,6 +5,20 @@
 
 * Firewall 範例
 
-假設 FW 是防火牆設備，我規劃3個介面，3個Port，對應到不同的網段
+假設 FW 是防火牆設備，我規劃3個介面，3個Port，對應到不同的網段，每個介面都會有一個編號;
+
+etho0 這個介面, 我透過中華電信連到 Internet
+
+eth1，這個介面，我連到公司DMZ的網段; 所以DMZ網段，就是公司機房的網段，會有 Web server, mail server, 或者 DNS Server 等等
+
+eth2, 這個介面，我接到公司的內部網段，這個網段會有員工的電腦，Filer Server,或 Databases Server 等等，
+
+因為這三個網段的互動會經過中間的防火牆，所以這個防火牆就可以控制哪一個網段和哪一個網段之間的流量，或允許通過或不允許通過
+
+
+
+
+
+
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/Firewall-%E7%A4%BA%E6%84%8F%E5%9C%96.png?raw=true)
