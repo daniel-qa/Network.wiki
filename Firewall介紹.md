@@ -15,10 +15,8 @@ eth2, 這個介面，我接到公司的內部網段，這個網段會有員工�
 
 因為這三個網段的互動會經過中間的防火牆，所以這個防火牆就可以控制哪一個網段和哪一個網段之間的流量，或允許通過或不允許通過
 
-
-
-
-
-
-
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/Firewall-%E7%A4%BA%E6%84%8F%E5%9C%96.png?raw=true)
+
+* Linux iptalbe
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC5/Firewall%20linux%20iptable.png?raw=true)
