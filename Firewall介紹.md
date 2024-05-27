@@ -23,4 +23,15 @@ eth2, 這個介面，我接到公司的內部網段，這個網段會有員工�
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/Firewall%20linux%20iptable.png?raw=true)
 
+```
 iptable -A FORWARD -i eth0 -o eth1 -j ACCEPT
+```
+
+-i : input
+
+-o : output
+
+從 eth0 這個介面，流到防火牆，再從 eth1 這個介面離開防火牆
+
+也就是 Internet 的使用者，從防火牆連入公司 DMZ 的網段，我接受允許它可以連入
+
