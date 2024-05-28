@@ -17,7 +17,7 @@ eth2, 這個介面，我接到公司的內部網段，這個網段會有員工�
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/Firewall-%E7%A4%BA%E6%84%8F%E5%9C%96.png?raw=true)
 
-* Linux iptalbe
+* Linux iptalbe ACCEPT
 
 雖然使用指令，但和圖介面的觀念是一樣的，
 
