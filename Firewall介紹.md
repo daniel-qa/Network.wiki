@@ -104,4 +104,10 @@ recent 這個參數也可以用來封鎖 portscan 的攻擊行為，recent 的�
 
 * **iptable string 的用法**
 
+string 這個參數，可以讓我們比對封包應用層的內容，比如我不讓員工連 playboy 的網站，但是其他網站可以連，
+
+在這種情況，我們就不能拒絕 TCP 80 port，不僅 playboy，其他網站都不能連，這時候，我們就可以過濾封包應用層的資料內容
+
+只要有 playboy 這個關鍵字，我就把他擋掉，除此之外，我也可以限制員工
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/iptable%20string%20%E7%9A%84%E7%94%A8%E6%B3%95.png?raw=true)
