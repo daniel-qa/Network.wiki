@@ -136,6 +136,22 @@ connlimit 這個參數，可以限制某個IP或IP網段，同時最大的連線
 
 * **iptable connbytes 的用法**
 
-connbytes 這個參數，可以讓我們限制下載單一檔案的大小
+connbytes 這個參數，可以讓我們限制下載單一檔案的大小，比如，一個檔案不超過 100 MB，這樣子，我就可以限制使用者下載大型的電影檔
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/iptable%20connbytes%20%E7%9A%84%E7%94%A8%E6%B3%95.png?raw=true)
+
+* **防火牆IPS**
+
+除此之外，防火牆還會有許多額外的參數，額外的功能，可以搭配使用，有些防火牆還可以讓您決定是否加入 IPS 的功能，
+
+IPS 是入侵防禦系統的縮寫 (Intrusion Prevention System)，它會比對封包的內容，是否有特定的關鍵字，
+
+像早期的病毒 Core??,它的封包內容就會有 Core?? 這個關鍵字
+
+它只要有看到這個關鍵字，它就把他檔掉，這樣子，病毒就無法通過防火牆
+
+因為隨時都會有新的病毒，所以它就會定期的上網，更新最新的特徵資料庫，因為隨時都會更新最新的特徵資料庫，
+
+所以這台防火牆還可以做到主動防禦
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC5/%E9%98%B2%E7%81%AB%E7%89%86%20IPS.png?raw=true)
