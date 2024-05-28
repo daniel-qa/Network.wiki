@@ -122,4 +122,18 @@ string 這個參數，可以讓我們比對封包應用層的內容，比如我�
 
 * **iptable connlimit 的用法**
 
+connlimit 這個參數，可以限制某個IP或IP網段，同時最大的連線數量，因為駭客有時會利用彊屍電腦建立大量的連線，耗光您所有的電腦資源，
+
+這樣子，正常的使用者就無法連入，達到 DOS，或者 DDOS 的攻擊，這時候我們就可以限制同一個來源IP，最多給你兩個連線
+
+這樣子，他就無法大量連線，進行 DOS 或者 DDOS 的攻擊，視需要，我們還可以搭配 port number 21 port, 
+
+意思是，同一個ip，最多只能連兩個FTP，到我的FTP Server，當然也可以設定其他的 port
+
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/iptable%20connlimit%20%E7%9A%84%E7%94%A8%E6%B3%95.png?raw=true)
+
+
+* **iptable connbytes 的用法**
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC5/iptable%20connbytes%20%E7%9A%84%E7%94%A8%E6%B3%95.png?raw=true)
