@@ -48,5 +48,19 @@ Intertnet 可以寄信給公司的 mail server
 iptable -A FORWARD -i eth1 -o eth2 -j DROP
 ```
 
+這個流量由 eth1 進入防火牆，由 eth2 離開防火牆，也就是DMZ這個網段的電腦，透過這台防火牆，要連入內部網段的電腦，
+
+當它經過防火牆，防火牆就會把它擋掉，拒絕通過，
+
+那為什麼要擋掉? 因為這台 web 讓 Internet 可以連入，就有被攻破的風險，沒有沒有漏洞的軟體，只要這台web被發現漏洞，被駭客入侵，
+
+假如防火牆沒有擋掉的話，駭客就可以用這台 WEB 當跳板，經過這台防火牆，連入公司內部的網段，這樣他就可以連到 Databases, File Server
+
+或者員工的電腦來竊取資料，所以我們在建置一台防火牆之前，一定要對這些基本觀念很清楚
+
+不然設定的規格就是有漏洞的規則
+
+
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/Firewall%20linux%20iptable%20Drop.png?raw=true)
 
