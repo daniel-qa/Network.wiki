@@ -42,3 +42,7 @@ Intertnet 可以寄信給公司的 mail server
 和圖形介面的差別，我就可以用滑鼠來選，不用下指令
 
 
+* Linux iptable Drop
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC5/Firewall%20linux%20iptable%20Drop.png?raw=true)
+
