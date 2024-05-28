@@ -65,4 +65,6 @@ iptable -A FORWARD -i eth1 -o eth2 -j DROP
 
 * -i eth0 -o eth1, 基本上，我會接受 ( -j ACCEPT)
 
+Internet 上的使用者，要連到 DMZ 的電腦，基面上我會接受
+
  ![](https://github.com/daniel-qa/Network/raw/main/PIC5/Firewall-%E7%A4%BA%E6%84%8F%E5%9C%96.png?raw=true)
