@@ -108,6 +108,18 @@ string 這個參數，可以讓我們比對封包應用層的內容，比如我�
 
 在這種情況，我們就不能拒絕 TCP 80 port，不僅 playboy，其他網站都不能連，這時候，我們就可以過濾封包應用層的資料內容
 
-只要有 playboy 這個關鍵字，我就把他擋掉，除此之外，我也可以限制員工
+只要有 playboy 這個關鍵字，我就把他擋掉，除此之外，我也用在允許員工連上Internet下載MP3檔案，因為他要下載某一個MP3的檔案
+
+一定會向網站發出一個要求的封包，我要跟你要求某一個MP3的檔案，那在那要求的封包的內容，就會有那個檔案的關鍵字，
+
+那我們就可以過濾有 MP3 這個關鍵字，我就擋掉，這樣子，他就無法下載 XXX.MP3的檔案
+
+同樣這個方法，你也可以限制其他類型的檔案
+
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/iptable%20string%20%E7%9A%84%E7%94%A8%E6%B3%95.png?raw=true)
+
+
+* **iptable connlimit 的用法**
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC5/iptable%20connlimit%20%E7%9A%84%E7%94%A8%E6%B3%95.png?raw=true)
