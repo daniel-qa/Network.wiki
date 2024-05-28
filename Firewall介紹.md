@@ -136,4 +136,6 @@ connlimit 這個參數，可以限制某個IP或IP網段，同時最大的連線
 
 * **iptable connbytes 的用法**
 
+connbytes 這個參數，可以讓我們限制下載單一檔案的大小
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/iptable%20connbytes%20%E7%9A%84%E7%94%A8%E6%B3%95.png?raw=true)
