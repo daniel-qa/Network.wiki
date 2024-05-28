@@ -60,7 +60,9 @@ iptable -A FORWARD -i eth1 -o eth2 -j DROP
 
 不然設定的規格就是有漏洞的規則
 
-
-
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/Firewall%20linux%20iptable%20Drop.png?raw=true)
 
+
+* -i eth0 -o eth1, 基本上，我會接受 ( -j ACCEPT)
+
+ ![](https://github.com/daniel-qa/Network/raw/main/PIC5/Firewall-%E7%A4%BA%E6%84%8F%E5%9C%96.png?raw=true)
