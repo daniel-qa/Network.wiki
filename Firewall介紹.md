@@ -68,3 +68,8 @@ iptable -A FORWARD -i eth1 -o eth2 -j DROP
 Internet 上的使用者，要連到 DMZ 的電腦，基面上我會接受
 
  ![](https://github.com/daniel-qa/Network/raw/main/PIC5/Firewall-%E7%A4%BA%E6%84%8F%E5%9C%96.png?raw=true)
+
+假如要做到更細的話，我們就需要在這個條件上再加入額外的參數，比如加入 recent 這個參數就可以讓我們設定到最近的流量，
+
+
+比如，很多人會問，我的防火牆到底要不要開放 ICMP 讓 Intertnet 可以 ping 的到
