@@ -44,5 +44,9 @@ Intertnet 可以寄信給公司的 mail server
 
 * Linux iptable Drop
 
+```
+iptable -A FORWARD -i eth1 -o eth2 -j DROP
+```
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/Firewall%20linux%20iptable%20Drop.png?raw=true)
 
