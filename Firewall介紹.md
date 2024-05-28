@@ -102,3 +102,6 @@ recent 這個參數也可以用來封鎖 portscan 的攻擊行為，recent 的�
 
 這邊並不是要教如何下這個參數，**只要有正確的觀念，不管使用指令，或圖形介面的防火牆，只要搭配文件，應該都可以實作出來**
 
+* iptable string 的用法
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC5/iptable%20string%20%E7%9A%84%E7%94%A8%E6%B3%95.png?raw=true)
