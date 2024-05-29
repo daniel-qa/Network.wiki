@@ -17,5 +17,9 @@
 
 全雙工，指的是你和我兩方能同時傳送，全雙工速度是半雙工的兩倍
 
-
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/%E7%B6%B2%E8%B7%AF%E9%9B%99%E5%B7%A5.png?raw=true)
+
+802.11 WIFI 無線網路的傳輸，採用的就是半雙工的傳輸
+
+![](https://github.com/daniel-qa/Network/raw/main/PIC5/802.11%20WIFE%20%E7%84%A1%E7%B7%9A%E7%B6%B2%E8%B7%AF.png?raw=true)
+
