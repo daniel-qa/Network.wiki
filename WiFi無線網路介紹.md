@@ -11,4 +11,11 @@
 
 * 雙工
 
+指的是我能傳給你，你也能傳給我
+
+半雙工，指是是同時只有一方能傳送
+
+全雙工，指的是你和我兩方能同時傳送，全雙工速度是半雙工的兩倍
+
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/%E7%B6%B2%E8%B7%AF%E9%9B%99%E5%B7%A5.png?raw=true)
