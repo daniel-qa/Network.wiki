@@ -111,4 +111,12 @@ WI-FI 7 它的效率就會更好; 另外還有一個 MLO的特性，MultiLink Op
 
 它的頻寬可以達到 46G，將近5倍 WI-FI 6 的速度
 
+* Authentication (雙向) & Encryption
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/Authentication(%20%E9%9B%99%E5%90%91)%20&%20Encryption.png?raw=true)
+
+因為我們傳送的這個封包，是透過空氣來傳送，所以駭客只要在公司門口外面，就可以攔截到這個封包，為了安全，我們就會對這個封包做加密
+
+即使駭客攔截到，駭客打開，也都是亂碼，它也不知道裡面的內容是什麼，雖然駭客不可以看懂這個封包內容，但但駭客可以竄改封包內容，再送出去，
+
+達到竄改攻擊
