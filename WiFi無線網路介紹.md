@@ -73,3 +73,7 @@ WIFI 的傳播，就是我們在空氣傳輸的一種無線電波，英文叫 WA
 再上去有 紅外線，可見光，x 射線，Gamma 射線
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/2.4G%20%E5%92%8C%205GHz.png?raw=true)
+
+2.4 G 的 band (頻帶)，它是一個範圍的意思，2.400 ~ 2.4835 GHz 的這個範圍，相減後，它的帶寬是 0.835 GHz
+
+Wifi 還有另一個 5G 的頻帶，範圍是 5.150 ~ 5.825 GHz, 相減後，它的帶頻是 0.675 GHz
