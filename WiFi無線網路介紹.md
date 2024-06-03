@@ -58,3 +58,13 @@
 你也可以額外再去設路由，至少 guest 這個網段是被我隔離開來的，不會連入公司內部網路，
 
 因為這裡有三個網段，所以你可以想像，就像一台 Router，它有三個介面，所以會有 3個 BSSID 的 MAC Address
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC5/WIFI%20%E6%B3%A2(%20wave%20).png?raw=true)
+
+WIFI 的傳播，就是我們在空氣傳輸的一種無線電波，英文叫 WAVE, 類似於我們講話的聲波，
+
+我講一句話，就是傳送這種聲波到對方，對方收到，就可以聽到，這個波會有一個波長，就是一個週期(cycle)的長度，
+
+假如一秒鐘我們可以傳遞4個週期，那我們就稱為 4Hz
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC5/%E9%A0%BB%E8%AD%9C.png?raw=true)
