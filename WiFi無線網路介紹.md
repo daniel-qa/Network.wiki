@@ -109,4 +109,6 @@ Wifi 還有另一個 5G 的頻帶，範圍是 5.150 ~ 5.825 GHz, 相減後，它
 
 WI-FI 7 它的效率就會更好; 另外還有一個 MLO的特性，MultiLink Operation, 它可以同時使用 2.4G, 5G, 6G這三個頻帶，一起使用，一起傳輸，再一起作頻寬加總
 
-它的頻寬可以達到 46G，將近5倍 WI-FI 6 的速度，
+它的頻寬可以達到 46G，將近5倍 WI-FI 6 的速度
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC5/Authentication(%20%E9%9B%99%E5%90%91)%20&%20Encryption.png?raw=true)
