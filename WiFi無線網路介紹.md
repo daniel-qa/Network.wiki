@@ -98,3 +98,5 @@ Wifi 還有另一個 5G 的頻帶，範圍是 5.150 ~ 5.825 GHz, 相減後，它
 目前最新的標準
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/802.11%E8%A6%8F%E6%A0%BC2.png?raw=true)
+
+6E 是擴充的意思，是6的擴充，所以規格與6相同，一樣可以使用 2.4 和 5G，擴充的差別，它還可以使用 6G 的頻段
