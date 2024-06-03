@@ -25,4 +25,22 @@
 
 * 無線網路架構圖
 
+一般我們要連上 Internet,通常會跟中華電信電信 VDSL，或 Cable Modern, 這樣我們就可以透過有有限線線路，連到 ISP，接上 Internet, 
+
+目前不管  VDSL，Cable Moden, 都有無線AP 的功能
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/%E7%84%A1%E7%B7%9A%E7%B6%B2%E8%B7%AF%E6%9E%B6%E6%A7%8B%E5%9C%96.png?raw=true)
+
+在設置 AP時，都會需要設置一個  SSID, 也就是別人搜尋時連線時會看到的名稱
+
+一台 WIFI 的無線 AP，至少會有一個 BSSIS，就是 MAC Addres,  你就可以想像一台 Router，那個介面，就會有一個 Mac Address , AP 其實也是一台 Router
+
+一台手機或是電腦要連到外面，它就會把封包丟到 default gateway 的 mac Address, 那就是這台 AP 的 MAC Address, 
+
+當 AP 要把資料傳給這一台電腦，用的也是這個 MAC Address, 所以一台 AP，至少會有一個 BSSID 的 MAC Address
+
+一台 AP 透過訊號，構成了一個無線網路的範圍，就稱為 **BSS ( Basic Service Set)** , 假如我想要讓無線網路的範圍更大的話，
+
+我就可以採購多台無線 AP，把它們分散開來，只要它們的 SSID 設一樣的話，這樣子就可以做到漫游，
+
+我這台電腦，不管跑到什麼地方，它的無線網路都是通的，這樣子由多台 AP 構成更大的無線網路，這個我們就稱作 **ESS (Extended Service Set)**
