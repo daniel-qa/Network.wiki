@@ -44,3 +44,5 @@
 我就可以採購多台無線 AP，把它們分散開來，只要它們的 SSID 設一樣的話，這樣子就可以做到漫游，
 
 我這台電腦，不管跑到什麼地方，它的無線網路都是通的，這樣子由多台 AP 構成更大的無線網路，這個我們就稱作 **ESS (Extended Service Set)**
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC5/WIF%20%E5%A4%9A%E5%80%8BSSID.png?raw=true)
