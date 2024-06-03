@@ -46,3 +46,15 @@
 我這台電腦，不管跑到什麼地方，它的無線網路都是通的，這樣子由多台 AP 構成更大的無線網路，這個我們就稱作 **ESS (Extended Service Set)**
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/WIF%20%E5%A4%9A%E5%80%8BSSID.png?raw=true)
+
+有些 AP 可以讓我們設定多個 SSID，就好比多個 VLAN，多個網段，比如第一個 SSID 我設成 sales, 專門給業務部人員使用的網段，
+
+第二個 SSID 我設成 rd，專門給 rd 部門人員使用的網段，第3個 SSID, 我設成 guest，專門給來賓客戶使用
+
+那要連入 guest，它不需要密碼，就可以連入，sales 和 rd 的網段，我設定不同的密碼，只告訴對應的部門人員，
+
+這樣我就可以控制 rd 人員，和業務人員，在不同的網段，兩邊互相隔離，互不干擾，為了安全，假如你需要兩邊能夠互通的話，
+
+你也可以額外再去設路由，至少 guest 這個網段是被我隔離開來的，不會連入公司內部網路，
+
+因為這裡有三個網段，所以你可以想像，就像一台 Router，它有三個介面，所以會有 3個 BSSID 的 MAC Address
