@@ -8,7 +8,6 @@
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/%E5%96%AE%E5%B7%A5.png?raw=true)
 
-
 * 雙工
 
 指的是我能傳給你，你也能傳給我
@@ -68,3 +67,9 @@ WIFI 的傳播，就是我們在空氣傳輸的一種無線電波，英文叫 WA
 假如一秒鐘我們可以傳遞4個週期，那我們就稱為 4Hz
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/%E9%A0%BB%E8%AD%9C.png?raw=true)
+
+聲波是介於 20 - 20k 之間，上去有 AM, FM, 我們的 WIFI 是在 2.4G ~ 5GHz 這個範圍
+
+再上去有 紅外線，可見光，x 射線，Gamma 射線
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC5/2.4G%20%E5%92%8C%205GHz.png?raw=true)
