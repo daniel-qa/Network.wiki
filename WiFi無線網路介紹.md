@@ -160,3 +160,7 @@ WI-FI 7 它的效率就會更好; 另外還有一個 MLO的特性，MultiLink Op
 * WPA 是 Wi-Fi的認證
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC5/WPA%E6%98%AFWi-Fi%E7%9A%84%E8%AA%8D%E8%AD%89.png?raw=true)
+
+最後，我想介紹 AP裡，WPA 這個選項，很多人會說 WPA 是一種加密的通訊協定，我個人不覺得 WPA 是一種演算法，或是加密的通訊協定，
+
+個人覺得，WPA 只是一種包裝，比如 WPA 第一版，它包了這四個選項
