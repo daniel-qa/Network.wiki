@@ -8,8 +8,8 @@
 
 * Switch 和 Router 設備
 
-Switch Port, (設備接 Switch 的 Port)
+Switch Port, (設備接 Switch 的 Port，指 Switch 上的孔)
 
-Routing Port ( Switch 接 Router 的 Port) 
+Routing Port ( Switch 接到 Router 的 Port，指 Router 上的孔) 
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC6/Switch%20%E5%92%8C%20Router%20%E8%A8%AD%E5%82%99.png?raw=true)
