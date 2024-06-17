@@ -20,10 +20,22 @@ Switch Port 和 Routing Port 的差別，Routing Port 會有 IP, Switch Port 沒
 
 那這台 Router 我們還可以加模組，讓它有更多的 Routing Port，那它就可以切割更多的網段
 
+
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC6/Switch%20%E5%92%8C%20Router%20%E8%A8%AD%E5%82%99.png?raw=true)
 
 
 * L3 Switch
+
+那什麼是 L3 的 Switch，這個 Switch 的每一個 Port, 我們都可以定義它是 Switch Port, 或是 Routing Port
+
+假如，我們在這個 Port 上設一個 IP, 那它就是 Routing Port, 不然，預設它就是 Switch Port
+
+假如這個介面有設 IP, 它就具有 Router, 切割網段，ACL，動態，靜態路由...等功能。
+
+這樣的話，我只要買一台  L3的 switch, 把其中幾個 Port，定義為 Router Port, 剩下的是 Switch Port, 這樣的話
+
+我這台就同時具有 Switch 和 Router 的功能，我就不用買兩台設備，那當我的 Port 不夠用的，我還可以把擋版拆掉
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC6/L3%20Switch%20%E5%A4%96%E8%A7%80.png?raw=true)
 
