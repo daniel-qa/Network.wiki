@@ -53,3 +53,7 @@ Switch Port 和 Routing Port 的差別，Routing Port 會有 IP, Switch Port 沒
 假如這台可以買 L3的 Switch, 那我們又可以幫每一個 VLAN 的網段做路由，並設定 ACL，控制安全
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC6/VLAN%E5%8F%8AL3%20Switch.png?raw=true)
+
+* 延申  L3 Switch 架構
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC6/L3%20Switch%20%E6%9E%B6%E6%A7%8B.png?raw=true)
