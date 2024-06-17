@@ -58,4 +58,10 @@ Switch Port 和 Routing Port 的差別，Routing Port 會有 IP, Switch Port 沒
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC6/L3%20Switch%20%E6%9E%B6%E6%A7%8B.png?raw=true)
 
-我這裡有三棟大樓，
+我這裡有三棟大樓，左邊一棟，右邊第二棟，上面第三棟大樓，我們要把這個社區，或是這個企業的這三棟大樓的網路串接起來
+
+左邊，第一層樓，第一個 vlan1, 第二層樓，第二個valn2, vlan1, 1.0 的網段， vlan2，2.0 的網段
+
+第二棟大樓，一樣簡單畫，vlan3, vlan4, 3.0 和 4.0 的網段，第三棟，一樣簡單劃，vlan5, vlan6, 5.0 和 6.0 的網段，
+
+接著，我打算把這三棟大樓的網路串起來
