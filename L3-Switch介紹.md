@@ -57,3 +57,5 @@ Switch Port 和 Routing Port 的差別，Routing Port 會有 IP, Switch Port 沒
 * 延申  L3 Switch 架構
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC6/L3%20Switch%20%E6%9E%B6%E6%A7%8B.png?raw=true)
+
+我這裡有三棟大樓，
