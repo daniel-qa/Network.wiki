@@ -44,4 +44,12 @@ Switch Port 和 Routing Port 的差別，Routing Port 會有 IP, Switch Port 沒
 
 * VLAN  &  L3 Switch
 
+建議把前面 VLAN 先看完，會比較清楚，前面講，在這棟大樓，我們可以切割多個 VLAN, 多個網段，就可以同時有多個廣播，
+
+而且還可以切割安全，而且每一個 VLAN ，都可以跨地理區域，比如1樓的哪幾台，和20樓的哪幾台，是同一個 VLAN, 同一個網段，
+
+我們這裡用一台中型的 Switch 把它們串起來，這樣我們可以保證，任何一台電腦，不過超 3 個 Switch，3個 delay
+
+假如這台可以買 L3的 Switch, 那我們又可以幫每一個 VLAN 的網段做路由，並設定 ACL，控制安全
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC6/VLAN%E5%8F%8AL3%20Switch.png?raw=true)
