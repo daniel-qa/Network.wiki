@@ -8,8 +8,19 @@
 
 * Switch 和 Router 設備
 
-Switch Port, (設備接 Switch 的 Port，指 Switch 上的孔)
+Switch Port, (電腦接 Switch 的 Port，指 Switch 上的孔)
 
 Routing Port ( Switch 接到 Router 的 Port，指 Router 上的孔) 
+
+Switch Port 和 Routing Port 的差別，Routing Port 會有 IP, Switch Port 沒有 IP, 
+
+這些 Switch 接出來的電腦，我們是屬於同一個網段，但是每一個 Routing Port，我們會定義一個 IP, 代表它是一個網段，
+
+比如左邊的 Routing Port ，我們定義 1.1，代表左邊這邊是 1 的網段，右邊的 Routing Port ，我們定義 2.1，代表右邊這邊是 2 的網段，
+
+那這台 Router 我們還可以加模組，讓它有更多的 Routing Port，那它就可以切割更多的網段
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC6/L3%20Switch%20%E5%A4%96%E8%A7%80.png?raw=true)
+
 
 ![](https://github.com/daniel-qa/Network/blob/main/PIC6/Switch%20%E5%92%8C%20Router%20%E8%A8%AD%E5%82%99.png?raw=true)
