@@ -20,7 +20,10 @@ Switch Port 和 Routing Port 的差別，Routing Port 會有 IP, Switch Port 沒
 
 那這台 Router 我們還可以加模組，讓它有更多的 Routing Port，那它就可以切割更多的網段
 
+![](https://github.com/daniel-qa/Network/blob/main/PIC6/Switch%20%E5%92%8C%20Router%20%E8%A8%AD%E5%82%99.png?raw=true)
+
+
+* L3 Switch
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC6/L3%20Switch%20%E5%A4%96%E8%A7%80.png?raw=true)
 
-
-![](https://github.com/daniel-qa/Network/blob/main/PIC6/Switch%20%E5%92%8C%20Router%20%E8%A8%AD%E5%82%99.png?raw=true)
