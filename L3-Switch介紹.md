@@ -37,5 +37,11 @@ Switch Port 和 Routing Port 的差別，Routing Port 會有 IP, Switch Port 沒
 
 我這台就同時具有 Switch 和 Router 的功能，我就不用買兩台設備，那當我的 Port 不夠用的，我還可以把擋版拆掉
 
+再加模組，我就有更多的 Port 可以使用
+
 ![](https://github.com/daniel-qa/Network/blob/main/PIC6/L3%20Switch%20%E5%A4%96%E8%A7%80.png?raw=true)
 
+
+* VLAN  &  L3 Switch
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC6/VLAN%E5%8F%8AL3%20Switch.png?raw=true)
