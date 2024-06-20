@@ -75,3 +75,17 @@ Switch Port 和 Routing Port 的差別，Routing Port 會有 IP, Switch Port 沒
 但是還是有一個小缺點，假如網路沒有斷線，這個介面，它會把它 Block, 停用掉，那這條網路線就等於浪費掉，沒有在用，
 
 Switch 每一個 port，都是一個成本，而且這條網路線，它浪費的是左吾兩個 port
+
+* 我們修改一下架構，把左邊 switch 的這兩個 port 定義為 route port
+
+ 並定義其他的 route port，以這個架構圖，我們會定義 6 個 route port, 就會有 3 個網段，
+
+下面是 10 的網段，左邊是 20 的網段，右邊是 30 的網段
+
+![](https://github.com/daniel-qa/Network/blob/main/PIC6/L3%20Switch%20%E5%AE%9A%E7%BE%A9%20Rout%20Port.png?raw=true)
+
+route port 設定，10.1，20.1，20.2,30.2,30.1,10.2, 這樣三條網路線都會通，不體有　block port，浪費的問題
+
+而且我還可以在這3台 L3 的 switch 設定動態路由，比如使用 OSPF 動態路由，讓每一台 L3 的 Switch ，都有正確9個網段的路由表
+
+這樣子，我就可以讓這三棟大樓，任何兩點，都可以 ping 通
